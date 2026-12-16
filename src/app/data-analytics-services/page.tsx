@@ -59,7 +59,7 @@ export default async function DataAnalyticsPage() {
                     <T k="hero.primaryButton" />
                     {arrow}
                   </a>
-                  <a href="#capabilities" className={styles.ghostBtn}>
+                  <a href="#ai-capabilities" className={styles.ghostBtn}>
                     <T k="hero.secondaryButton" />
                   </a>
                 </div>
