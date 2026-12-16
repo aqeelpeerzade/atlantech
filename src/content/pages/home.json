@@ -173,51 +173,51 @@
     "items": [
       {
         "text": "AWS",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/aws.svg"
       },
       {
         "text": "Azure",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/azure.svg"
       },
       {
         "text": "Google Cloud",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/google-cloud.svg"
       },
       {
         "text": "Salesforce",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/salesforce.svg"
       },
       {
         "text": "Adobe",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/adobe.svg"
       },
       {
         "text": "Microsoft",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/microsoft.svg"
       },
       {
         "text": "Oracle",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/oracle.svg"
       },
       {
         "text": "SAP",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/sap.svg"
       },
       {
         "text": "Shopify",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/shopify.svg"
       },
       {
         "text": "HubSpot",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/hubspot.svg"
       },
       {
         "text": "Databricks",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/databricks.svg"
       },
       {
         "text": "Snowflake",
-        "iconImage": "/images/tech-ecosystem-icons.svg"
+        "iconImage": "/images/platforms/snowflake.svg"
       }
     ]
   },
