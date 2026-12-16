@@ -382,6 +382,42 @@
   color: rgba(255, 255, 255, 0.85);
 }
 
+/* Hover: the layer under the mouse takes the highlight; layer 04 keeps it when no layer is hovered. */
+.flow li,
+.flowNum,
+.flow .mono {
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+@media (hover: hover) {
+  .flow li {
+    cursor: default;
+  }
+  .flow li:hover {
+    border-color: transparent;
+    background: linear-gradient(90deg, #9333ea, #7c3aed);
+    color: #fff;
+  }
+  .flow li:hover .flowNum {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+  }
+  .flow li:hover .mono {
+    color: rgba(255, 255, 255, 0.85);
+  }
+  .flow:hover .flowFinal:not(:hover) {
+    border-color: var(--da-line);
+    background: #fff;
+    color: inherit;
+  }
+  .flow:hover .flowFinal:not(:hover) .flowNum {
+    background: #f3eeff;
+    color: var(--purple);
+  }
+  .flow:hover .flowFinal:not(:hover) .mono {
+    color: var(--da-text);
+  }
+}
+
 /* ---------- Capabilities ---------- */
 .capGrid {
   display: grid;
