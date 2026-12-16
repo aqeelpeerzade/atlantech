@@ -630,6 +630,13 @@
   border-radius: 18px;
   background: #fff;
 }
+.advCard {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.advCard:hover {
+  border: 1.5px solid #9b5cf0;
+  padding: calc(28px - 0.5px);
+}
 
 .advCard h3 {
   margin: 22px 0 12px;
@@ -838,6 +845,13 @@
   border: 1px solid var(--ai-line);
   border-radius: 18px;
   background: #fff;
+}
+.indCard {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.indCard:hover {
+  border: 1.5px solid #9b5cf0;
+  padding: calc(24px - 0.5px);
 }
 
 .indTag {
