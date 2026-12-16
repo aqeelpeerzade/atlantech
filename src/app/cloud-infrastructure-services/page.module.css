@@ -372,6 +372,45 @@
   color: var(--purple);
 }
 
+/* Hover: the layer under the mouse takes the highlight; layer 04 keeps it when no layer is hovered. */
+.flow li,
+.flowNum,
+.flowText b,
+.flowTag {
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+@media (hover: hover) {
+  .flow li:hover {
+    border-color: #7c3aed;
+  }
+  .flow li:hover .flowNum,
+  .flow li:nth-child(2):hover .flowNum {
+    background: #7c3aed;
+    color: #fff;
+  }
+  .flow li:hover .flowText b,
+  .flow li:hover .flowTag {
+    color: var(--purple);
+  }
+  .flow li:hover .flowTag {
+    font-weight: 700;
+  }
+  .flow:hover .flowFinal:not(:hover) {
+    border-color: var(--cl-line);
+  }
+  .flow:hover .flowFinal:not(:hover) .flowNum {
+    background: #f3eeff;
+    color: var(--purple);
+  }
+  .flow:hover .flowFinal:not(:hover) .flowText b {
+    color: inherit;
+  }
+  .flow:hover .flowFinal:not(:hover) .flowTag {
+    font-weight: 500;
+    color: #8b93a3;
+  }
+}
+
 /* ---------- Consulting explorer ---------- */
 .explorer {
   display: grid;
@@ -1192,6 +1231,7 @@
 .aicapCard:hover {
   border: 1.5px solid #9b5cf0;
   padding: calc(24px - 0.5px) calc(22px - 0.5px);
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.12);
 }
 
 .aicapNum {
