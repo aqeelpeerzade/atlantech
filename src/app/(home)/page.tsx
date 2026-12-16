@@ -201,7 +201,7 @@ export default async function HomePage() {
             {content.platforms.items.map((_, i) => (
               <li className={styles.platform} key={i}>
                 <span className={styles.platformIcon}>
-                  <img loading="lazy" decoding="async" src={asset("/images/tech-ecosystem-icons.svg")} alt="" width={18} height={18} />
+                  <CmsImg k={`platforms.items.${i}.iconImage`} alt="" width={18} height={18} loading="lazy" decoding="async" />
                 </span>
                 <T k={`platforms.items.${i}.text`} />
               </li>

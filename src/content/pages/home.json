@@ -172,40 +172,52 @@
     "text": "Certified partnerships and deep engineering expertise across the enterprise stack.",
     "items": [
       {
-        "text": "AWS"
+        "text": "AWS",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Azure"
+        "text": "Azure",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Google Cloud"
+        "text": "Google Cloud",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Salesforce"
+        "text": "Salesforce",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Adobe"
+        "text": "Adobe",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Microsoft"
+        "text": "Microsoft",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Oracle"
+        "text": "Oracle",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "SAP"
+        "text": "SAP",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Shopify"
+        "text": "Shopify",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "HubSpot"
+        "text": "HubSpot",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Databricks"
+        "text": "Databricks",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       },
       {
-        "text": "Snowflake"
+        "text": "Snowflake",
+        "iconImage": "/images/tech-ecosystem-icons.svg"
       }
     ]
   },
