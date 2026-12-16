@@ -1,0 +1,245 @@
+{
+  "hero": {
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Platforms",
+    "eyebrow": "TECHNOLOGY PLATFORMS",
+    "title": "Technology Platforms That Power Business Growth",
+    "text": "Discover new possibilities with our capabilities, leveraging the right technology platform to meet your business needs. We help businesses select, implement, integrate and optimize technology platforms to support digital experiences, streamline operations and enable scalable growth.",
+    "button": "EXPLORE OUR PLATFORMS",
+    "certNote": "Enterprise-grade certified engineering",
+    "imageLabel": "INTEGRATED ECOSYSTEM",
+    "imageTag": "COMMERCE · ERP · CLOUD · CRM",
+    "image": "/images/platform-page.webp",
+    "imageAlt": "Connected technology platforms across commerce, ERP, cloud and CRM",
+    "imageChip": "5 CORE ENGINES SYNCHRONIZED"
+  },
+  "alignment": {
+    "eyebrow": "CAPABILITY ALIGNMENT",
+    "title": "The Right Platforms for Your Business Goals",
+    "text": "Every business has different technology requirements. We help you identify and leverage platforms that align with your workflows, customer expectations and long-term objectives.",
+    "items": [
+      {
+        "title": "Business Applications",
+        "text": "Streamline processes and improve operational efficiency.",
+        "tag": "ALIGNED OPERATIONS"
+      },
+      {
+        "title": "Digital Commerce",
+        "text": "Create connected, flexible and scalable shopping experiences.",
+        "tag": "OMNICHANNEL SCOPE"
+      },
+      {
+        "title": "Customer Experience",
+        "text": "Deliver consistent and personalized digital interactions.",
+        "tag": "TOUCHPOINT FIDELITY"
+      },
+      {
+        "title": "Cloud Infrastructure",
+        "text": "Build secure, flexible and scalable digital environments.",
+        "tag": "SOVEREIGN CLOUD"
+      },
+      {
+        "title": "Business Automation",
+        "text": "Reduce repetitive tasks and improve productivity.",
+        "tag": "COGNITIVE LOOPS"
+      }
+    ],
+    "note": "Our focus is on making technology work together to deliver measurable business value."
+  },
+  "platforms": {
+    "eyebrow": "CORE PLATFORMS",
+    "title": "Explore Our Technology Platforms",
+    "capabilitiesLabel": "KEY CAPABILITIES:",
+    "items": [
+      {
+        "chip": "PLATFORM 01",
+        "title": "Adobe Commerce",
+        "subtitle": "Create flexible, scalable commerce experiences.",
+        "text": "Build and enhance digital storefronts with commerce capabilities designed to support product discovery, customer journeys, personalized experiences and evolving business needs.",
+        "capability1": "E-commerce Development",
+        "capability2": "Commerce Integration",
+        "capability3": "Storefront Optimization",
+        "capability4": "Customer Experience"
+      },
+      {
+        "chip": "PLATFORM 02",
+        "title": "Adobe Experience Platform",
+        "subtitle": "Connect data to create better customer experiences.",
+        "text": "Bring customer data together to support more consistent, personalized and data-informed experiences across digital touchpoints.",
+        "capability1": "Customer Data Integration",
+        "capability2": "Audience Insights",
+        "capability3": "Personalization",
+        "capability4": "Experience Optimization"
+      },
+      {
+        "chip": "PLATFORM 03",
+        "title": "ERPNext",
+        "subtitle": "Simplify business operations with connected ERP.",
+        "text": "Support core business processes through an integrated enterprise resource planning platform that helps connect workflows, improve visibility and manage operational data.",
+        "capability1": "ERP Implementation",
+        "capability2": "Workflow Configuration",
+        "capability3": "Business Process Integration",
+        "capability4": "Reporting"
+      },
+      {
+        "chip": "PLATFORM 04",
+        "title": "Google Cloud",
+        "subtitle": "Build and scale with cloud technology.",
+        "text": "Leverage cloud infrastructure, data capabilities and AI services to support application modernization, data-driven decisions and scalable digital solutions.",
+        "capability1": "Cloud Migration",
+        "capability2": "Data Analytics",
+        "capability3": "AI & Machine Learning",
+        "capability4": "Cloud Infrastructure"
+      },
+      {
+        "chip": "PLATFORM 05",
+        "title": "Zoho Workplace",
+        "subtitle": "Connect business workflows with smarter applications.",
+        "text": "Use integrated business applications to streamline customer relationship management, sales processes, collaboration and day-to-day operations.",
+        "capability1": "CRM Solutions",
+        "capability2": "Business Automation",
+        "capability3": "Application Integration",
+        "capability4": "Reporting & Analytics"
+      }
+    ]
+  },
+  "lifecycle": {
+    "eyebrow": "LIFECYCLE SERVICES",
+    "title": "How We Help You Get More from Technology Platforms",
+    "text": "Selecting a platform is only one part of the journey. We help align technology with your business requirements and existing systems.",
+    "listLabel": "Our platform services include:",
+    "phaseLabel": "PHASE",
+    "steps": [
+      {
+        "title": "Consulting & Platform Selection",
+        "text": "Identify suitable platforms based on your goals and requirements."
+      },
+      {
+        "title": "Implementation & Configuration",
+        "text": "Configure solutions around business processes and workflows."
+      },
+      {
+        "title": "Integration & Connectivity",
+        "text": "Connect platforms with existing applications, systems and data sources."
+      },
+      {
+        "title": "Customization & Development",
+        "text": "Extend platform capabilities to meet specific business needs."
+      },
+      {
+        "title": "Optimization & Support",
+        "text": "Improve performance, usability and operational effectiveness over time."
+      }
+    ]
+  },
+  "integration": {
+    "eyebrow": "INTEGRATION ARCHITECTURE",
+    "title": "Connect Your Platforms. Simplify Your Operations.",
+    "text": "Technology delivers greater value when your systems work together. We help create connected digital ecosystems that reduce information silos and improve visibility across business functions.",
+    "listLabel": "With the right platform integration, businesses can:",
+    "benefits": [
+      {
+        "text": "Connect customer, commerce and operational data."
+      },
+      {
+        "text": "Reduce manual work through workflow automation."
+      },
+      {
+        "text": "Improve reporting and decision-making."
+      },
+      {
+        "text": "Create more consistent customer experiences."
+      },
+      {
+        "text": "Scale systems as business requirements evolve."
+      }
+    ],
+    "button": "DISCUSS YOUR REQUIREMENTS",
+    "diagramLabel": "INTEGRATION TOPOLOGY",
+    "diagramTag": "REAL-TIME FABRIC",
+    "coreTitle": "CONNECTED CORE",
+    "coreSubtitle": "DATA FABRIC",
+    "nodes": [
+      {
+        "text": "ADOBE COMMERCE"
+      },
+      {
+        "text": "ZOHO APPS"
+      },
+      {
+        "text": "ADOBE EXPERIENCE"
+      },
+      {
+        "text": "GOOGLE CLOUD"
+      },
+      {
+        "text": "ERPNEXT"
+      }
+    ],
+    "caption": "Bespoke API adapters & event-driven orchestrations synchronize cross-platform intelligence seamlessly."
+  },
+  "matrix": {
+    "eyebrow": "PLATFORM MATRIX",
+    "title": "Choose the Right Platform for Your Needs",
+    "text": "The right platform depends on your business objectives, existing technology and future plans.",
+    "needHeading": "Business Requirement",
+    "platformHeading": "Relevant Platform",
+    "rows": [
+      {
+        "need": "Digital commerce and online stores",
+        "platform": "Adobe Commerce"
+      },
+      {
+        "need": "Customer data and digital experiences",
+        "platform": "Adobe Experience Platform"
+      },
+      {
+        "need": "Enterprise resource planning and workflows",
+        "platform": "ERPNext"
+      },
+      {
+        "need": "Cloud infrastructure, data and AI",
+        "platform": "Google Cloud"
+      },
+      {
+        "need": "CRM and business application automation",
+        "platform": "Zoho"
+      }
+    ],
+    "note": "Our approach considers your current systems, integration requirements, scalability needs and implementation priorities before recommending a platform."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "What are enterprise technology platforms?",
+        "answer": "Enterprise technology platforms are software systems that support core business functions such as commerce, customer data, enterprise resource planning, cloud infrastructure, and CRM. They give organizations a shared foundation to run operations, connect data, and scale."
+      },
+      {
+        "question": "What platform services does Atlantech Global offer?",
+        "answer": "We support the full platform lifecycle: consulting and platform selection, implementation and configuration, integration and connectivity, customization and development, and ongoing optimization and support, across Adobe Commerce, Adobe Experience Platform, ERPNext, Google Cloud, and Zoho."
+      },
+      {
+        "question": "How do I choose the right technology platform for my business?",
+        "answer": "Start from your business objectives, existing systems, integration requirements, scalability needs, and implementation priorities. A short assessment of these factors makes it clear which platform, or combination of platforms, fits best before any commitment is made."
+      },
+      {
+        "question": "Can different business platforms be integrated?",
+        "answer": "Yes. Platforms can be connected through APIs and event-driven integrations so that customer, commerce, and operational data flows between systems, reducing information silos and manual work."
+      },
+      {
+        "question": "What is the difference between Adobe Commerce and Adobe Experience Platform?",
+        "answer": "Adobe Commerce is an e-commerce platform for building and running online stores and shopping experiences. Adobe Experience Platform brings customer data together from across touchpoints to support more consistent, personalized experiences. They are often used together."
+      },
+      {
+        "question": "How can cloud platforms support business growth?",
+        "answer": "Cloud platforms such as Google Cloud provide scalable infrastructure, data and analytics capabilities, and AI services. They help businesses modernize applications, make data-driven decisions, and scale digital solutions as demand grows without large upfront hardware investment."
+      },
+      {
+        "question": "Can ERP and CRM platforms improve business efficiency?",
+        "answer": "Yes. ERP platforms such as ERPNext connect core business processes and operational data, while CRM platforms such as Zoho organize customer relationships and sales processes. Together they reduce manual work, improve visibility, and support better reporting and decisions."
+      }
+    ]
+  }
+}

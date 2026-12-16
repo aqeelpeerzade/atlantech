@@ -1,0 +1,322 @@
+{
+  "hero": {
+    "breadcrumbHome": "HOME",
+    "breadcrumbCurrent": "AI AUTOMATION SERVICES",
+    "title": "AI &",
+    "titleAccent": "Automation Services",
+    "titleAfter": "",
+    "subtitle": "AI-Powered Automation for Smarter Growth",
+    "text": "Drive intelligent automation with AI to optimize operations, improve efficiency, and scale business faster. Empowering your business with cutting-edge AI strategies, seamless automated workflows and LLM-driven intelligence, so your teams scale faster and think smarter.",
+    "primaryButton": "Start AI Automation",
+    "secondaryButton": "See capabilities",
+    "image": "/images/ai-automation-card.jpg",
+    "imageAlt": "Glowing purple neural network of connected nodes representing AI automation",
+    "badges": [
+      {
+        "label": "DATA THROUGHPUT",
+        "text": "9.8 TB/s Active Stream"
+      },
+      {
+        "label": "QUANTUM STATES",
+        "text": "4096 Qubits Synthesized"
+      }
+    ],
+    "stats": [
+      {
+        "value": "70%",
+        "label": "Manual Work Removed"
+      },
+      {
+        "value": "12 wk",
+        "label": "Pilot to Production"
+      },
+      {
+        "value": "30+",
+        "label": "Models in Production"
+      },
+      {
+        "value": "99.9%",
+        "label": "Pipeline Uptime"
+      }
+    ]
+  },
+  "why": {
+    "title": "Why Businesses Choose Our",
+    "titleAccent": "AI Automation Expertise?",
+    "titleAfter": "",
+    "text": "Drive intelligent automation with AI Consulting Services that streamline operations, enhance decision-making, and accelerate sustainable business growth.",
+    "cardLabel": "ARCH: 0X982-SYSTEM",
+    "cardBadge": "ACTIVE TELEMETRY",
+    "image": "/images/llm-based.jpg",
+    "imageAlt": "Glowing purple neural network of connected nodes representing AI automation",
+    "cardTitle": "Enterprise SLA Guaranteed",
+    "cardAccent": "Zero Cold Start",
+    "cardText": "Dynamic scaling microservices that natively interface with legacy Oracle, SAP, Salesforce, and custom RESTful stacks.",
+    "items": [
+      {
+        "title": "Intelligent Process Automation",
+        "text": "Automate repetitive tasks using AI, machine learning, and robotic process automation (RPA) to improve efficiency, reduce manual effort, and free teams to focus on strategic initiatives."
+      },
+      {
+        "title": "AI-Driven Decision Intelligence",
+        "text": "Help organizations leverage predictive analytics, intelligent insights, and data-driven recommendations to make faster, smarter business decisions."
+      },
+      {
+        "title": "Operational Efficiency at Scale",
+        "text": "Optimize business workflows with intelligent automation solutions that reduce operational costs, improve productivity, and enable seamless enterprise-wide process optimization."
+      },
+      {
+        "title": "Trusted AI Transformation Partner",
+        "text": "From strategy and implementation to continuous optimization, we deliver secure, scalable AI automation solutions that help businesses innovate, adapt, and achieve long-term digital transformation success."
+      }
+    ]
+  },
+  "capabilities": {
+    "title": "",
+    "titleAccent": "Intelligent AI Automation",
+    "titleAfter": "Capabilities for Every Business",
+    "text": "Where intelligence creates measurable value. Comprehensive enterprise capabilities designed to operationalize AI safely and profitably.",
+    "button": "Explore Our Services",
+    "items": [
+      {
+        "title": "AI Strategy & Engineering",
+        "text": "Develop a clear AI roadmap aligned with business goals, enabling secure, scalable, and future-ready AI adoption.",
+        "point1": "AI readiness & data maturity audit",
+        "point2": "Customised AI model development",
+        "point3": "MLOps & model lifecycle management",
+        "metricValue": "4.2×",
+        "metricLabel": "Return on pilots",
+        "link": "ai-strategy-enginnering"
+      },
+      {
+        "title": "LLM-Based Solutions",
+        "text": "Deliver intelligent automation through Generative AI Services, building tailored LLM solutions, chatbots, copilots, and content platforms.",
+        "point1": "Custom chatbots & virtual assistants",
+        "point2": "Automated content & document analysis",
+        "point3": "Prompt engineering & tuning",
+        "metricValue": "99.2%",
+        "metricLabel": "Semantic accuracy",
+        "link": "llm-based-solutions"
+      },
+      {
+        "title": "Process Automation",
+        "text": "Streamline workflows with Business Process Automation Services using AI, RPA, and intelligent automation to boost efficiency.",
+        "point1": "Robotic process automation (RPA)",
+        "point2": "Intelligent document processing",
+        "point3": "Seamless API & ERP connectivity",
+        "metricValue": "85%",
+        "metricLabel": "Faster cycle speed",
+        "link": "process-automation"
+      },
+      {
+        "title": "Intelligent Commerce",
+        "text": "Enhance digital commerce experiences with AI-powered personalization, intelligent recommendations, and automated customer journeys to increase engagement and conversions.",
+        "point1": "AI-powered product recommendations",
+        "point2": "Personalized shopping experiences",
+        "point3": "Intelligent pricing & commerce automation",
+        "metricValue": "3.5×",
+        "metricLabel": "Higher engagement",
+        "link": "intelligent-commerce"
+      }
+    ]
+  },
+  "advanced": {
+    "title": "Advanced AI Automation",
+    "titleAccent": "Capabilities for Enterprise Innovation",
+    "titleAfter": "",
+    "button": "Scale with Intelligent AI",
+    "items": [
+      {
+        "title": "Robotic Process Automation (RPA)",
+        "text": "Automate repetitive, rule-based tasks with intelligent RPA solutions that improve accuracy, reduce operational costs, and increase productivity across business functions."
+      },
+      {
+        "title": "Machine Learning (ML)",
+        "text": "Leverage predictive models, intelligent recommendations, and real-time analytics to uncover insights, improve forecasting, and enable faster, data-driven decisions."
+      },
+      {
+        "title": "Enterprise AI Automation",
+        "text": "Deploy scalable AI-powered automation across departments to streamline workflows, connect business systems, and accelerate enterprise-wide operational efficiency."
+      },
+      {
+        "title": "AI Automation Consulting & Roadmapping",
+        "text": "Create a strategic AI adoption roadmap by identifying high-impact automation opportunities, defining implementation priorities, and aligning AI initiatives with business goals."
+      },
+      {
+        "title": "Digital Transformation & Legacy Modernization",
+        "text": "Modernize legacy applications and infrastructure with AI-enabled technologies that improve agility, enhance performance, and support long-term digital innovation."
+      },
+      {
+        "title": "Continuous Optimization & Support",
+        "text": "Continuously monitor, optimize, and enhance AI solutions to maximize performance, improve reliability, and ensure your automation evolves with changing business needs."
+      }
+    ]
+  },
+  "impact": {
+    "title": "Business Impact of",
+    "titleAccent": "AI Automation",
+    "titleAfter": "",
+    "text": "Transform everyday operations with AI automation that increases productivity, reduces costs, and empowers faster, data-driven business decisions.",
+    "items": [
+      {
+        "title": "Greater Efficiency & Productivity",
+        "text": "Automate repetitive tasks and streamline workflows so teams can focus on innovation, strategic initiatives, and high-value business activities instead of manual processes.",
+        "meterLabel": "Throughput Velocity Increase",
+        "meterValue": "+82%",
+        "note": "Eliminates up to 70% of manual processing queues."
+      },
+      {
+        "title": "Lower Operational Costs",
+        "text": "Reduce manual effort, minimize errors, and optimize resource utilization through intelligent automation that delivers measurable cost savings and long-term operational efficiency.",
+        "meterLabel": "Direct Cost Reductions",
+        "meterValue": "−45%",
+        "note": "Typical payback achieved within 6 to 9 months of rollout."
+      },
+      {
+        "title": "Smarter Business Decisions",
+        "text": "Leverage AI-powered insights, predictive analytics, and real-time data to make faster, more accurate decisions that improve performance and accelerate business growth.",
+        "meterLabel": "Forecast Accuracy Lift",
+        "meterValue": "96.4%",
+        "note": "High-confidence ML telemetry with explainability traces."
+      }
+    ]
+  },
+  "framework": {
+    "title": "Our Proven AI Automation Implementation Framework",
+    "text": "From strategy to optimization, our proven approach combines AI Integration Services with intelligent automation to accelerate adoption, maximize ROI, and deliver measurable business outcomes.",
+    "steps": [
+      {
+        "title": "Assessment & Process Discovery",
+        "text": "We analyze your existing workflows, identify automation opportunities, and prioritize high-impact use cases that deliver the greatest business value.",
+        "time": "Weeks 1–2"
+      },
+      {
+        "title": "AI Strategy & Integration",
+        "text": "Our AI Integration Services connect AI models, enterprise applications, cloud platforms, and business systems to create a secure and scalable automation foundation.",
+        "time": "Weeks 3–6"
+      },
+      {
+        "title": "Pilot & Validation",
+        "text": "Launch targeted AI automation pilots to validate business value, measure performance, gather feedback, and ensure a smooth transition before enterprise-wide deployment.",
+        "time": "Weeks 7–10"
+      },
+      {
+        "title": "Scale & Optimize",
+        "text": "Expand AI automation across departments while continuously optimizing workflows, improving accuracy, monitoring performance, and maximizing operational efficiency.",
+        "time": "Weeks 11–12"
+      },
+      {
+        "title": "Continuous Innovation & Support",
+        "text": "Ensure long-term success with ongoing AI optimization, model enhancements, system maintenance, governance, and expert support to keep your automation future-ready.",
+        "time": "Ongoing SLA"
+      }
+    ]
+  },
+  "industries": {
+    "title": "AI Automation",
+    "titleAccent": "Across Every Industry",
+    "titleAfter": "",
+    "text": "AI Development Services deliver tailored automation, predictive analytics, and intelligent decision-making to improve efficiency, reduce costs, and accelerate growth.",
+    "button": "Transform Your Industry",
+    "metricLabel": "Key Metric:",
+    "items": [
+      {
+        "tag": "FINTECH & BANKING",
+        "title": "Financial Services",
+        "text": "Algorithmic fraud detection, automated KYC/AML verification, predictive portfolio risk balancing, and autonomous loan adjudication under strict regulatory regimes.",
+        "metric": "99.4% false-positive reduction"
+      },
+      {
+        "tag": "LIFE SCIENCES",
+        "title": "Healthcare",
+        "text": "HIPAA-compliant clinical note extraction, autonomous medical coding, smart triage routing, and diagnostic imaging predictive pipelines with patient privacy preservation.",
+        "metric": "4.8× faster chart reviews"
+      },
+      {
+        "tag": "INDUSTRY 4.0",
+        "title": "Manufacturing",
+        "text": "IoT telemetry ingestion for predictive equipment failure warnings, automated factory floor defect detection via computer vision, and dynamic raw material dispatch.",
+        "metric": "38% reduction in plant downtime"
+      },
+      {
+        "tag": "OMNICHANNEL",
+        "title": "Retail & eCommerce",
+        "text": "Real-time hyper-personalized purchase recommendations, dynamic algorithmic pricing adjustments, and autonomous customer support resolution agents.",
+        "metric": "+28% basket value expansion"
+      },
+      {
+        "tag": "FREIGHT & WAREHOUSING",
+        "title": "Logistics & Supply Chain",
+        "text": "Automated customs declaration parsing, real-time route weather and delay adjustments, and demand-sensing inventory restocking models.",
+        "metric": "61% speedup in customs clearance"
+      },
+      {
+        "tag": "CONSULTING & LEGAL",
+        "title": "Professional Services",
+        "text": "Cognitive legal contract auditing, automated RFP reply generation, timesheet reconciliation, and semantic cross-repository corporate knowledge search.",
+        "metric": "80% less time on contract audits"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's Build Intelligent",
+    "titleAccent": "AI Automation Together",
+    "titleAfter": "",
+    "text": "Turn automation opportunities into measurable outcomes with tailored AI solutions that improve efficiency, reduce costs, and accelerate transformation.",
+    "offerTitle": "Complimentary AI readiness audit",
+    "offerText": "A 45-minute review of your data, tooling and highest-value automation candidates conducted by our principal AI systems engineers.",
+    "assurances": [
+      {
+        "text": "Strict non-disclosure agreement (NDA) signed prior to engagement"
+      },
+      {
+        "text": "No platform vendor lock-in: open standard LLM orchestration"
+      },
+      {
+        "text": "Guaranteed human-supervised model safeguards"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions About",
+    "titleAccent": "AI Automation",
+    "titleAfter": "",
+    "items": [
+      {
+        "question": "What is AI automation and how does it help businesses?",
+        "answer": "AI automation uses artificial intelligence, machine learning, and automation technologies to perform repetitive tasks, optimize workflows, and improve decision-making with minimal human intervention.",
+        "listIntro": "Businesses use AI automation to:",
+        "listItems": "Automate repetitive business processes\nIncrease operational efficiency \nReduce manual errors \nImprove customer experiences  \nLower operating costs\nScale operations faster",
+        "outro": ""
+      },
+      {
+        "question": "What are AI automation solutions?",
+        "answer": "AI automation solutions are intelligent technologies that combine artificial intelligence, robotic process automation (RPA), machine learning, generative AI, and workflow automation to streamline business operations.",
+        "listIntro": "Common AI automation solutions include:",
+        "listItems": "Intelligent document processing\nAI chatbots and virtual assistants\nBusiness process automation\nPredictive analytics\nWorkflow automation\nAI-powered decision support\nProcess mining and optimization\nEnterprise system integration",
+        "outro": ""
+      },
+      {
+        "question": "How do I choose the right AI automation company?",
+        "answer": "When selecting an AI automation company, evaluate its technical expertise, industry experience, and ability to deliver scalable solutions.",
+        "listIntro": "Look for a partner that offers:",
+        "listItems": "AI consulting and strategy\nCustom AI development\nProcess automation expertise\nGenerative AI implementation\nMachine learning capabilities\nEnterprise AI integration\nCloud and API integration\nOngoing optimization and support",
+        "outro": ""
+      },
+      {
+        "question": "What is the difference between AI automation and robotic process automation (RPA)?",
+        "answer": "Robotic Process Automation (RPA) automates repetitive, rule-based tasks by following predefined instructions. AI automation goes beyond RPA by enabling systems to learn from data, understand language, recognize patterns, and make intelligent decisions.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How long does it take to implement AI automation?",
+        "answer": "The implementation timeline depends on project complexity, business processes, and system integrations.",
+        "listIntro": "Typical timelines are:",
+        "listItems": "2–4 weeks: AI assessment and automation roadmap\n4–8 weeks: Pilot implementation\n2–4 months: Department-level automation\n4–12 months: Enterprise-wide AI automation deployment",
+        "outro": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "hero": {
+    "breadcrumbHome": "HOME",
+    "breadcrumbCurrent": "PRODUCT ENGINEERING SERVICES",
+    "title": "Product",
+    "titleAccent": "Engineering Services",
+    "titleAfter": "",
+    "text": "Transform ideas into scalable digital products using AI, cloud, automation, and agile engineering to accelerate innovation and business growth.",
+    "primaryButton": "Talk to an Expert",
+    "secondaryButton": "See capabilities",
+    "image": "/images/digital-growth.png",
+    "imageAlt": "Product engineer building a digital product at a laptop",
+    "badges": [
+      {
+        "label": "PIPELINE UPTIME",
+        "text": "99.98% Active SLA"
+      },
+      {
+        "label": "MICROSERVICES",
+        "text": "Zero-Downtime Deployment"
+      }
+    ],
+    "stats": [
+      {
+        "value": "99.9%",
+        "label": "Uptime SLA Guaranteed"
+      },
+      {
+        "value": "3.5×",
+        "label": "Deployment Velocity"
+      },
+      {
+        "value": "1,400+",
+        "label": "CI/CD Automated Tests"
+      },
+      {
+        "value": "−40%",
+        "label": "Time-to-Market Accelerated"
+      }
+    ]
+  },
+  "intro": {
+    "cardLabel": "ARCH: ATLANTECH.CLOUD/SUITE",
+    "cardBadge": "ACTIVE NODES",
+    "velocityLabel": "Sprint Velocity",
+    "velocityValue": "+28%",
+    "tile1Label": "MICROSERVICES",
+    "tile1Value": "48 Active",
+    "tile1Note": "99.99% Uptime",
+    "tile2Label": "CI/CD TESTS",
+    "tile2Value": "1,420 Pass",
+    "tile2Note": "Auto-Triggered",
+    "rolloutTitle": "Zero-Downtime Deployment",
+    "rolloutText": "Autonomous Rollout Engine",
+    "cardTitle": "Enterprise SLA Guaranteed",
+    "cardAccent": "Zero Cold Start",
+    "cardText": "Dynamic scaling microservices that natively interface with cloud environments, container fabrics, and custom RESTful stacks.",
+    "title": "Engineering Innovative Products That Drive",
+    "titleAccent": "Business Growth",
+    "titleAfter": "",
+    "text": "At Atlantech Global, we deliver strategic product engineering that transforms ideas into scalable, secure, high-performance digital products built for long-term growth.",
+    "benefits": [
+      {
+        "text": "Accelerate product development with agile engineering, reducing time-to-market while ensuring quality, performance, and scalability."
+      },
+      {
+        "text": "We build cloud-native, AI-powered digital products that adapt to evolving customer needs and future business growth."
+      },
+      {
+        "text": "Modernize legacy applications with advanced technologies to improve security, user experience, and operational efficiency."
+      },
+      {
+        "text": "Manage the complete product lifecycle—from strategy and UX design to development, deployment, maintenance, and continuous optimization."
+      }
+    ],
+    "note": "As a",
+    "noteHighlight": "Product Engineering Company",
+    "noteAfter": ", Atlantech Global uses AI, cloud, DevOps, and automation to build innovative solutions, accelerate growth, and reduce risks.",
+    "button": "Book a Product Consultation"
+  },
+  "services": {
+    "title": "End-to-End",
+    "titleAccent": "Product Engineering Services for Every Stage of Innovation",
+    "titleAfter": "",
+    "text": "Explore our Product Engineering Services to build scalable, high-performance digital products through innovative design, software development, and quality assurance.",
+    "button": "Explore Our Services",
+    "items": [
+      {
+        "title": "Product Strategy & Consulting",
+        "text": "Define a clear product vision, validate ideas, and create a strategic roadmap that aligns technology investments with your business goals.",
+        "point1": "Product vision & strategy",
+        "point2": "Idea validation & feasibility",
+        "point3": "Strategic product roadmap",
+        "link": "product-strategy-consulting"
+      },
+      {
+        "title": "UI/UX Design & Prototyping",
+        "text": "Create intuitive user experiences with Product Design and Development that transform ideas into interactive prototypes, validate concepts, and deliver engaging, user-centric digital products.",
+        "point1": "User interface & experience design",
+        "point2": "Interactive prototypes",
+        "point3": "User-centric product validation",
+        "link": "ui-ux-prototyping"
+      },
+      {
+        "title": "API & Microservices",
+        "text": "Develop secure APIs and scalable microservices architectures that enable seamless system integration, improve application performance, and support flexible, cloud-native product ecosystems.",
+        "point1": "Secure API development",
+        "point2": "Scalable microservices architecture",
+        "point3": "System integration & performance",
+        "link": "api-microservices"
+      },
+      {
+        "title": "Testing & QA Automation",
+        "text": "Ensure reliable, high-quality software through automated testing, performance validation, security assessments, and continuous QA processes that accelerate releases and reduce defects.",
+        "point1": "Automated software testing",
+        "point2": "Performance & security validation",
+        "point3": "Continuous quality assurance",
+        "link": "testing-qa-automation"
+      },
+      {
+        "title": "Mobile, Web & SaaS",
+        "text": "Build scalable Mobile App Development and Web Application Development solutions, along with secure SaaS platforms, that deliver seamless user experiences across devices and support business growth.",
+        "point1": "Mobile app development",
+        "point2": "Web application development",
+        "point3": "Secure & scalable SaaS platforms",
+        "link": "mobile-web-saas-ecommerce"
+      }
+    ]
+  },
+  "solutions": {
+    "title": "Our Digital",
+    "titleAccent": "Product Engineering Solutions",
+    "titleAfter": "",
+    "text": "Intelligent platforms and QA frameworks engineered to elevate software quality and reduce maintenance overhead.",
+    "button": "Build Smarter Products",
+    "items": [
+      {
+        "title": "AI-Powered Quality Engineering",
+        "text": "Automate software testing with AI-driven frameworks that improve accuracy, reduce manual effort, and accelerate product releases while ensuring consistent quality across every development cycle.",
+        "metricLabel": "Accuracy Benchmark",
+        "metricValue": "99.4% Pass Rate"
+      },
+      {
+        "title": "Test Automation Solutions",
+        "text": "Streamline functional, regression, API, and performance testing with intelligent automation frameworks that increase testing speed, improve software reliability, and shorten time-to-market.",
+        "metricLabel": "Release Velocity",
+        "metricValue": "4× Faster Testing"
+      },
+      {
+        "title": "Predictive Product Sustenance",
+        "text": "Leverage AI, machine learning, and advanced analytics to monitor product health, predict issues before they occur, optimize maintenance, and maximize long-term product performance.",
+        "metricLabel": "Downtime Reduction",
+        "metricValue": "−65% Anomaly MTTR"
+      }
+    ]
+  },
+  "lifecycle": {
+    "title": "AI-Powered",
+    "titleAccent": "Product Development Lifecycle",
+    "titleAfter": "",
+    "text": "Accelerate product development with AI, automation, and agile engineering to build scalable, secure, high-performance software faster.",
+    "phaseLabel": "PHASE",
+    "button": "Future-Proof Your Product",
+    "steps": [
+      {
+        "title": "Research & Discovery",
+        "text": "Identify customer needs, evaluate market opportunities, validate product ideas, and leverage AI-driven insights to define a clear product roadmap that minimizes risk and maximizes business value."
+      },
+      {
+        "title": "Product Design & Architecture",
+        "text": "Transform concepts into scalable product architectures with AI-assisted design, rapid prototyping, and intuitive user experiences. We create future-ready solutions built for performance, flexibility, and growth."
+      },
+      {
+        "title": "Intelligent Development",
+        "text": "Build secure, cloud-native applications using AI-assisted coding, DevOps, automation, and continuous integration. Our engineering approach accelerates delivery, improves software quality, and enables continuous innovation."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions About",
+    "titleAccent": "Product Engineering",
+    "titleAfter": "",
+    "items": [
+      {
+        "question": "What are Product Engineering Services, and how do they benefit businesses?",
+        "answer": "Product Engineering Services streamline the entire product lifecycle, enabling faster launches, better quality, reduced costs, and scalable solutions.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How do I choose the right Product Engineering Company?",
+        "answer": "Choose a Product Engineering Company offering end-to-end expertise, agile development, cloud, AI, quality assurance, and continuous product support.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "What is the difference between Software Product Engineering and Software Development?",
+        "answer": "Software development builds applications, while Product Engineering manages the complete lifecycle - from strategy and design to development, testing, deployment, and continuous improvement.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "What technologies are used in modern Product Engineering?",
+        "answer": "",
+        "listIntro": "Modern Product Engineering Services leverage technologies such as:",
+        "listItems": "Artificial Intelligence (AI) & Machine Learning\nCloud Computing\nDevOps & CI/CD\nMicroservices Architecture\nAPI Development\nContainerization (Docker & Kubernetes)\nAutomation Testing\nData Analytics\nIoT Integration",
+        "outro": "These technologies accelerate development, improve scalability, strengthen security, and enable continuous innovation."
+      },
+      {
+        "question": "Can Product Engineering help modernize existing software products?",
+        "answer": "Product Engineering Services modernize legacy applications through cloud migration, improved security, AI, automation, modern APIs, and enhanced performance while reducing technical debt.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "Why should businesses invest in Product Design and Development?",
+        "answer": "Product Design and Development creates customer-focused solutions, improves user experience, accelerates innovation, reduces risks, speeds time-to-market, and supports long-term growth.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's Build Scalable",
+    "titleLine2": "Digital Products Together",
+    "text": "Discover how modern product engineering, cloud-native architectures, and automated QA can accelerate innovation across your organization.",
+    "offerTitle": "Complimentary Product Architecture & Cloud Readiness Audit",
+    "offerText": "A 45-minute technical review of your software architecture, microservices readiness, and testing pipeline conducted by our principal product architects.",
+    "assurances": [
+      {
+        "text": "Strict non-disclosure agreement (NDA) signed prior to engagement"
+      },
+      {
+        "text": "No platform vendor lock-in; open standard cloud & microservice frameworks"
+      },
+      {
+        "text": "Guaranteed enterprise security standards & continuous quality validation"
+      }
+    ]
+  }
+}

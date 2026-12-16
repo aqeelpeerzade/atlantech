@@ -1,0 +1,311 @@
+{
+  "hero": {
+    "breadcrumbHome": "HOME",
+    "breadcrumbCurrent": "DATA ANALYTICS SERVICES",
+    "title": "Data &",
+    "titleAccent": "Analytics Services",
+    "titleAfter": "",
+    "text": "Unlock smarter decisions with Data Quality Management, predictive intelligence, and trusted insights that drive measurable business growth.",
+    "primaryButton": "Talk to Our Analytics Experts",
+    "secondaryButton": "See Capabilities",
+    "image": "/images/dana.jpg",
+    "imageAlt": "Isometric illustration of an enterprise data platform powering sales, operational and financial analytics",
+    "badge1Label": "PIPELINE UPTIME",
+    "badge1Text": "99.9% Active SLA",
+    "badge2Label": "DATA VELOCITY",
+    "badge2Text": "98.5% Real-Time Flow",
+    "stats": [
+      {
+        "value": "1.2 PB",
+        "label": "Pipelines Operated"
+      },
+      {
+        "value": "99.9%",
+        "label": "Pipeline Reliability"
+      },
+      {
+        "value": "<5 min",
+        "label": "Data Freshness"
+      },
+      {
+        "value": "60%",
+        "label": "Reporting Time Saved"
+      }
+    ]
+  },
+  "intro": {
+    "title": "Data Analytics Services That Turn Data into",
+    "titleAccent": "Actionable Business Intelligence",
+    "titleAfter": "",
+    "text": "As a trusted data analytics company, Atlantech Global helps organizations transform complex data into strategic business value. We design scalable analytics ecosystems that unify data from multiple sources, improve governance, and provide real-time insights that drive faster, more confident decision-making across the enterprise.",
+    "chips": [
+      {
+        "text": "Multi-Source Ingestion"
+      },
+      {
+        "text": "Zero Data Loss Framework"
+      }
+    ],
+    "diagramTitle": "LIVE TELEMETRY ARCHITECTURE",
+    "diagramBadge": "Active Sync",
+    "layers": [
+      {
+        "title": "Data Sources",
+        "text": "APIs, ERP, IoT, Cloud DBs"
+      },
+      {
+        "title": "Data Platform",
+        "text": "Lakehouse (Snowflake, Databricks)"
+      },
+      {
+        "title": "Analytics & ML",
+        "text": "Predictive & Statistical Models"
+      },
+      {
+        "title": "Insights & Decisions",
+        "text": "Real-Time Executive Dashboards"
+      }
+    ]
+  },
+  "services": {
+    "title": "Data Analytics Services",
+    "titleAccent": "to Turn Data into Actionable Insights",
+    "titleAfter": "",
+    "text": "Transform enterprise data into strategic business value with scalable analytics, AI-powered insights, and modern data platforms that drive confident decision-making.",
+    "button": "Explore Our Services",
+    "items": [
+      {
+        "title": "Data Engineering",
+        "text": "Design scalable data pipelines, modern architectures, and automated workflows that collect, integrate, and prepare high-quality data from multiple sources. Our data engineering services ensure reliable, secure, and real-time data availability for analytics and AI initiatives.",
+        "point1": "Automated Schema Drift Guard",
+        "point2": "Sub-second Aggregation APIs",
+        "point3": "End-to-end Data Lineage",
+        "point4": "SOC2 Compliant Encryption",
+        "link": "data-engineering"
+      },
+      {
+        "title": "Analytics & BI",
+        "text": "Turn complex datasets into interactive dashboards, reports, and predictive insights. Our business intelligence solutions empower decision-makers with real-time visibility, KPI tracking, self-service analytics, and data-driven strategies that accelerate business growth.",
+        "point1": "Executive KPI Dashboards",
+        "point2": "Self-Service Report Catalog",
+        "point3": "Automated Report Distribution",
+        "point4": "Row-Level Security",
+        "link": "analytics-bi"
+      },
+      {
+        "title": "Data Governance",
+        "text": "Establish a trusted data ecosystem with standardized policies, metadata management, security controls, and compliance frameworks. We help improve data quality, consistency, accessibility, and regulatory compliance while enabling secure enterprise-wide data usage.",
+        "point1": "Business Glossary & Data Ownership",
+        "point2": "Data Quality Scorecards",
+        "point3": "GDPR & HIPAA Policy Controls",
+        "point4": "Access Audit Trails",
+        "link": "data-governance"
+      },
+      {
+        "title": "Modern Data Stack",
+        "text": "Modernize your analytics platform with cloud-native data warehouses, lakehouses, ELT pipelines, orchestration, and scalable analytics tools. We build flexible, future-ready data ecosystems that support AI, advanced analytics, and enterprise-wide digital transformation.",
+        "point1": "Cloud Migration Roadmap",
+        "point2": "Infrastructure as Code",
+        "point3": "Reverse ETL to Business Apps",
+        "point4": "FinOps Cost Guardrails",
+        "link": "modern-data-stack"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Build an Insight-Driven Enterprise with Data Analytics Services",
+    "text": "Leverage modern data engineering, business intelligence, and AI-powered analytics to accelerate innovation and deliver measurable business value.",
+    "button": "Speak with an Analytics Consultant"
+  },
+  "partner": {
+    "title": "Your Trusted",
+    "titleAccent": "Data Analytics Consulting",
+    "titleAfter": "Partner",
+    "text": "Transform enterprise data into actionable insights with advanced data analytics that drive smarter decisions, efficiency, governance, and innovation.",
+    "consoleStatus": "SYSTEM HEALTH: 100% OPTIMAL",
+    "consoleRegion": "REG: US-EAST-1",
+    "stat1Label": "QUERY VELOCITY",
+    "stat1Value": "42ms",
+    "stat1Note": "(-18%)",
+    "stat2Label": "ANOMALY RATE",
+    "stat2Value": "0.002%",
+    "stat2Note": "(Stable)",
+    "bars": [
+      {
+        "label": "Revenue Telemetry Ingest",
+        "value": "14.8M ops/sec"
+      },
+      {
+        "label": "Predictive Accuracy Score",
+        "value": "99.4%"
+      },
+      {
+        "label": "Model Drift Defense",
+        "value": "Automated Retrain"
+      }
+    ],
+    "consoleFooter": "Data Lineage Auditing: VERIFIED",
+    "consoleRefresh": "Auto-refresh 3s",
+    "items": [
+      {
+        "title": "Business-Driven Analytics",
+        "text": "Align analytics initiatives with business objectives to uncover growth opportunities, improve customer experiences, and enable faster, data-backed decisions across every function."
+      },
+      {
+        "title": "Analytics Center of Excellence",
+        "text": "Establish a centralized analytics framework with standardized governance, best practices, reusable models, and enterprise-wide collaboration to maximize the value of your data investments."
+      },
+      {
+        "title": "Data-Led Innovation",
+        "text": "Leverage predictive analytics, AI, and machine learning to identify emerging trends, optimize business processes, create innovative products, and unlock new revenue opportunities."
+      },
+      {
+        "title": "Cloud-Powered Data Engineering",
+        "text": "Build scalable cloud-native data platforms with automated pipelines, modern architectures, and real-time processing that deliver trusted, high-quality data for analytics and enterprise AI initiatives."
+      }
+    ]
+  },
+  "stories": {
+    "title": "Data Analytics Success Through",
+    "titleAccent": "Client Experiences",
+    "titleAfter": "",
+    "items": [
+      {
+        "quote": "Their analytics team helped us uncover trends we were completely missing. We now make faster decisions with confidence and measurable business impact.",
+        "name": "Rohan Mehta",
+        "role": "Director of Business Intelligence"
+      },
+      {
+        "quote": "The dashboards are intuitive, the insights are actionable, and our leadership team finally has a single source of truth for decision-making.",
+        "name": "Sarah Collins",
+        "role": "Chief Operating Officer"
+      },
+      {
+        "quote": "Working with their data experts transformed how we use information across departments. Reporting is faster, more accurate, and incredibly valuable.",
+        "name": "Ahmed Al-Farsi",
+        "role": "Head of Digital Transformation"
+      },
+      {
+        "quote": "They didn't just build analytics solutions—they understood our business challenges. The predictive insights have significantly improved planning and operational efficiency.",
+        "name": "Priya Nair",
+        "role": "VP – Strategy & Analytics"
+      },
+      {
+        "quote": "From data integration to interactive dashboards, the entire engagement was smooth. We now rely on real-time insights instead of manual spreadsheets.",
+        "name": "Daniel Thompson",
+        "role": "Senior Manager, Data & Insights"
+      }
+    ],
+    "scoreLabel": "GLOBAL SCORECARD",
+    "scoreValue": "4.9 / 5.0 Rating",
+    "scoreText": "Across 140+ enterprise data engagements spanning North America, Europe, APAC, and the Middle East.",
+    "scoreNote": "100% Client Renewal on SLA Contracts"
+  },
+  "industries": {
+    "title": "Industry-Focused Data Analytics Services for",
+    "titleAccent": "Modern Enterprises",
+    "titleAfter": "",
+    "text": "Every industry generates valuable data, but only the right strategy unlocks its potential. Our tailored data analytics solutions transform complex data into actionable insights, optimize operations, improve decision-making, and accelerate innovation to solve industry-specific business challenges and drive sustainable growth.",
+    "items": [
+      {
+        "tag": "INDUSTRIAL",
+        "title": "Manufacturing & Industrial",
+        "text": "Predictive maintenance, IoT telemetry, shop-floor yield optimization, and supply-chain failure prediction."
+      },
+      {
+        "tag": "FINANCE",
+        "title": "Banking & Insurance (BFSI)",
+        "text": "Real-time fraud detection, algorithmic risk analysis, customer credit scoring, and regulatory automated reporting."
+      },
+      {
+        "tag": "MEDICAL",
+        "title": "Healthcare & Life Sciences",
+        "text": "Patient outcome forecasting, clinical data lakes, diagnostic assistance, and strict HIPAA-compliant governance."
+      },
+      {
+        "tag": "COMMERCE",
+        "title": "Retail & eCommerce",
+        "text": "Dynamic pricing algorithms, customer churn reduction, multi-channel attribution, and market basket affinity analysis."
+      },
+      {
+        "tag": "LOGISTICS",
+        "title": "Supply Chain & Logistics",
+        "text": "Route optimization models, real-time fleet telematics, dynamic warehouse distribution, and freight ETA prediction."
+      },
+      {
+        "tag": "ENERGY",
+        "title": "Energy & Utilities",
+        "text": "Smart grid load balancing, consumption telemetry, outage forecasting, and carbon emissions accounting dashboards."
+      },
+      {
+        "tag": "TELECOM",
+        "title": "Telecommunications",
+        "text": "Network bandwidth bottleneck resolution, cell tower traffic routing, and proactive subscriber retention workflows."
+      },
+      {
+        "tag": "CIVIC",
+        "title": "Public Sector & Smart Gov",
+        "text": "Citizen service telemetry, public infrastructure resource allocation, traffic pattern modeling, and transparency portals."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's Build Your",
+    "titleAccent": "Intelligence Roadmap",
+    "titleAfter": "",
+    "text": "Let's find the hidden opportunities in your business data and build a scalable analytics ecosystem together.",
+    "offerTitle": "COMPLIMENTARY DATA INSIGHT AUDIT",
+    "offerText": "A 45-minute review of your data pipelines, tooling architecture, and highest-value automation candidates.",
+    "assurance1": "Average response time: under 2 hours",
+    "assurance2": "Strict Non-Disclosure Agreement (NDA) on request"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions About",
+    "titleAccent": "Data Analytics",
+    "titleAfter": "",
+    "items": [
+      {
+        "question": "What are Data Analytics Services?",
+        "answer": "Data Analytics Services help businesses collect, organize, analyze, and visualize data to uncover actionable insights. These services include data engineering, business intelligence, predictive analytics, data governance, and AI-powered analytics, enabling organizations to improve decision-making, optimize operations, reduce costs, and accelerate business growth.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How can Data Analytics Services benefit my business?",
+        "answer": "Data Analytics Services enable businesses to make faster, data-driven decisions by transforming raw data into meaningful insights. They help identify trends, forecast demand, improve customer experiences, optimize operations, manage risks, and increase profitability. Organizations across industries use analytics to gain a competitive advantage and support long-term digital transformation.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "What is the difference between Data Analytics, Data Science, and Business Intelligence?",
+        "answer": "",
+        "listIntro": "Data Analytics, Data Science, and Business Intelligence (BI) each serve different business purposes.",
+        "listItems": "Data Analytics examines historical and real-time data to identify trends, measure performance, and support business decisions.\nData Science uses machine learning, AI, and statistical modeling to predict future outcomes and solve complex business problems.\nBusiness Intelligence (BI) transforms business data into interactive dashboards, reports, and visualizations for operational monitoring.",
+        "outro": ""
+      },
+      {
+        "question": "What technologies are used in modern Data Analytics Solutions?",
+        "answer": "Modern Data Analytics Solutions combine cloud platforms, AI, machine learning, data engineering, data warehouses, data lakes, business intelligence tools, and real-time analytics. Technologies such as Microsoft Power BI, Tableau, Azure, AWS, Snowflake, Databricks, Python, SQL, and Apache Spark help organizations process large volumes of data efficiently and generate valuable business insights.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "What are the key components of a modern Data Analytics solution?",
+        "answer": "A modern Data Analytics solution includes data integration, data engineering, cloud storage, data governance, business intelligence (BI), data visualization, predictive analytics, and AI-driven insights. These components work together to collect, organize, analyze, and transform data into actionable intelligence, enabling businesses to make faster decisions, improve operational efficiency, and drive sustainable growth.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How do AI and Machine Learning improve Data Analytics?",
+        "answer": "AI and Machine Learning enhance Data Analytics by automatically identifying patterns, predicting future trends, detecting anomalies, and generating actionable insights from large datasets. They reduce manual analysis, improve forecasting accuracy, automate decision-making, and help businesses uncover opportunities, optimize operations, personalize customer experiences, and respond quickly to changing market conditions.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      }
+    ]
+  }
+}

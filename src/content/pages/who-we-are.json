@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "eyebrow": "ENTERPRISE ENGINEERING PARTNER",
+    "title": "Partnering Today. Building",
+    "titleAccent": "Tomorrow.",
+    "text": "We design, build and scale the digital core of growing enterprises — with clarity, precision and measurable outcomes.",
+    "button": "Start a conversation",
+    "image": "/images/atlantech-global-collaborating.webp",
+    "imageAlt": "Atlantech Global team collaborating"
+  },
+  "about": {
+    "image": "/images/engineer-working-on-laptop.webp",
+    "imageAlt": "Atlantech Global engineer at work",
+    "eyebrow": "WHO WE ARE",
+    "title": "Pioneering the next era of enterprise intelligence.",
+    "text": "At Atlantech Global, we believe technology should remove friction, not add to it. We pair deep engineering craft with commercial focus so every platform we ship serves a measurable business outcome.",
+    "text2": "Our teams operate at the intersection of AI, cloud infrastructure and human-centred design — turning today's hardest problems into tomorrow's standard."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "text": "To empower growing organisations with AI-driven technology that accelerates measurable impact, sustainable growth and meaningful progress.",
+    "point1": "Strategy Aligned",
+    "point2": "Engineering Excellence",
+    "point3": "Global Perspective"
+  },
+  "vision": {
+    "title": "Our Vision",
+    "text": "To be the most trusted partner for high-stakes digital transformation, defining the standard where technology and real value meet.",
+    "point1": "Innovation Leadership",
+    "point2": "Sustainable Delivery",
+    "point3": "Trust-First Mentality"
+  },
+  "future": {
+    "eyebrow": "FUTURE-READY BY DESIGN",
+    "title": "Built to outlast the next platform shift.",
+    "items": [
+      { "title": "Scalable Foundations", "text": "Architecture that grows with demand, without rewrites or downtime." },
+      { "title": "Enterprise Security", "text": "Zero-trust controls embedded at every layer of the delivery lifecycle." },
+      { "title": "Intelligence First", "text": "AI woven into the workflows your teams already rely on every day." },
+      { "title": "Optimised Workflows", "text": "Removing friction between engineering, operations and the business." }
+    ],
+    "image": "/images/engineer-monitoring-live-operations.webp",
+    "imageAlt": "Engineer monitoring live operational dashboards",
+    "imageTag": "ALWAYS ON",
+    "imageCaption": "24/7 observability across every environment we operate."
+  },
+  "compliance": {
+    "title": "Compliance without the drag",
+    "text": "SOC 2, GDPR and ISO-aligned delivery baked into the pipeline.",
+    "button": "See how we work"
+  },
+  "approach": {
+    "eyebrow": "OUR APPROACH",
+    "title": "Four moves, one trajectory.",
+    "steps": [
+      { "title": "Understand", "text": "We immerse in your business challenges, constraints and the outcomes that actually matter." },
+      { "title": "Engineer", "text": "Small senior teams ship high-performance, secure systems on short, predictable cycles." },
+      { "title": "Scale", "text": "We harden, automate and hand over platforms built to absorb growth without rework." },
+      { "title": "Optimise", "text": "Continuous engineering and measurement that compounds returns long after launch." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "LET'S TALK STRATEGY",
+    "title": "Schedule a Consultation",
+    "text": "Let's discuss your transformation roadmap and identify the growth opportunities hiding in your current architecture.",
+    "benefitTitle": "Complimentary Digital Audit",
+    "benefitText": "Every engagement starts with a high-level digital audit — free of charge."
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "hero": {
+    "eyebrow": "CAREERS AT ATLANTECH GLOBAL",
+    "title": "Build technology.",
+    "titleLine2": "Build your career.",
+    "titleAccent": "Live your life.",
+    "text": "Join a forward-looking digital engineering and consulting collective designed around technical mastery, radical ownership, and intentional human balance.",
+    "primaryButton": "EXPLORE OPEN ROLES",
+    "resumeButton": "SEND YOUR RESUME",
+    "tag1": "AI, Cloud & Contemporary Systems",
+    "tag2": "Hybrid & Global Projects",
+    "image": "/images/careers-page.webp",
+    "imageAlt": "Atlantech Global team collaborating around a conference table",
+    "cards": [
+      {
+        "label": "AI + CLOUD",
+        "text": "Future-ready engineering"
+      },
+      {
+        "label": "GLOBAL",
+        "text": "International exposure"
+      },
+      {
+        "label": "PEOPLE",
+        "text": "Life beyond work"
+      }
+    ]
+  },
+  "way": {
+    "eyebrow": "THE ATLANTECH WAY",
+    "title": "Your career matters. So does your life.",
+    "text": "We don't believe building a great career means sacrificing everything outside of work. We want ambitious people to do meaningful work, grow continuously and still have time for the people, passions and experiences that matter.",
+    "quote": "Great work should fit into a great life — not replace it.",
+    "quoteCaption": "CORE ATLANTECH PHILOSOPHY",
+    "principlesEyebrow": "CULTURE PRINCIPLES",
+    "principlesTitle": "Foundations of our everyday collaboration",
+    "items": [
+      {
+        "tag": "FLEXIBILITY",
+        "title": "Work your way.",
+        "text": "Flexible and hybrid working opportunities wherever the role allows."
+      },
+      {
+        "tag": "LEARNING",
+        "title": "Stay curious.",
+        "text": "Modern technologies, challenging projects and continuous skill development."
+      },
+      {
+        "tag": "OWNERSHIP",
+        "title": "Make an impact.",
+        "text": "Small teams, fewer layers and real ownership of what you build."
+      },
+      {
+        "tag": "PEOPLE",
+        "title": "Be human.",
+        "text": "A culture built around performance, trust, respect and collaboration."
+      }
+    ]
+  },
+  "reasons": {
+    "eyebrow": "WHY ATLANTECH",
+    "title": "More than a job. A place to build.",
+    "text": "Work alongside people solving real business problems through AI, cloud, engineering, data and digital transformation.",
+    "items": [
+      {
+        "tag": "TECHNOLOGY",
+        "title": "AI-first thinking.",
+        "text": "Build intelligent products, automations and digital experiences around emerging technology."
+      },
+      {
+        "tag": "EXPOSURE",
+        "title": "Think globally.",
+        "text": "Get exposure to customers, markets and projects across India and international regions."
+      },
+      {
+        "tag": "ENGINEERING",
+        "title": "Build modern.",
+        "text": "Work across cloud, SaaS, APIs, data, automation and contemporary architectures."
+      },
+      {
+        "tag": "TEAM",
+        "title": "Stay close.",
+        "text": "Small, high-impact teams where your work is visible and ideas can move quickly."
+      },
+      {
+        "tag": "GROWTH",
+        "title": "Keep moving.",
+        "text": "Take on bigger challenges and grow from contributor to owner to leader."
+      },
+      {
+        "tag": "BALANCE",
+        "title": "Live fully.",
+        "text": "Recharge, explore, spend time with family and bring your best self back to work."
+      }
+    ]
+  },
+  "growth": {
+    "eyebrow": "YOUR GROWTH",
+    "title": "Don't just take a job. Build a career.",
+    "text": "Whether you're starting out or bringing years of experience, Atlantech gives you room to learn, own, lead and create.",
+    "items": [
+      {
+        "tag": "JOIN",
+        "title": "Bring curiosity and ambition.",
+        "text": "Step in with your distinct perspective and desire to make a tangible difference."
+      },
+      {
+        "tag": "LEARN",
+        "title": "Develop new capabilities.",
+        "text": "Upskill alongside seasoned architects and real production environments."
+      },
+      {
+        "tag": "OWN",
+        "title": "Take responsibility.",
+        "text": "Champion critical features and client roadmaps from inception to delivery."
+      },
+      {
+        "tag": "LEAD",
+        "title": "Grow into bigger challenges.",
+        "text": "Guide pods, mentor peers, and steer complex technological decisions."
+      },
+      {
+        "tag": "BUILD",
+        "title": "Create work that matters.",
+        "text": "Leave lasting footprints on international enterprise systems and product lines."
+      }
+    ]
+  },
+  "roles": {
+    "eyebrow": "CURRENT OPPORTUNITIES",
+    "title": "Find your next opportunity.",
+    "text": "We're looking for curious minds, builders and problem solvers who want to work at the intersection of technology and business."
+  },
+  "cta": {
+    "eyebrow": "DON'T SEE YOUR ROLE?",
+    "title": "Maybe your role hasn't been created yet.",
+    "text": "We're always interested in meeting talented people who believe they can make a difference. Tell us what you can build, improve or bring to Atlantech Global.",
+    "button": "SEND YOUR RESUME"
+  }
+}

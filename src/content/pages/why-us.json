@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "eyebrow": "WHY ATLANTECH GLOBAL",
+    "title": "Engineering Confidence.",
+    "titleLine2": "Delivering",
+    "titleAccent": "Outcomes.",
+    "text": "Atlantech Global empowers enterprises with precision engineering, scalable digital architecture, and data-driven insights.",
+    "badges": [{ "text": "Global Delivery" }, { "text": "Enterprise Trusted" }]
+  },
+  "strengths": {
+    "title": "Core Strengths",
+    "items": [
+      { "title": "Innovation First", "text": "We leverage cutting-edge technology stacks to build products that define the future." },
+      { "title": "Scalable Architecture", "text": "Infrastructure designed to grow seamlessly with your business and peak loads." },
+      { "title": "Security by Design", "text": "Enterprise-grade security embedded at every layer of the software lifecycle." },
+      { "title": "Agile Execution", "text": "Rapid delivery cycles that guarantee faster time-to-market without compromise." }
+    ],
+    "image": "/images/why-us.webp",
+    "imageAlt": "Atlantech Global engineer reviewing performance dashboards"
+  },
+  "impact": {
+    "title": "Built for Scale.",
+    "titleAccent": "Trusted for Impact.",
+    "text": "Numbers that speak to our commitment to engineering excellence.",
+    "items": [
+      { "value": "15", "label": "Years Experience" },
+      { "value": "200", "label": "Clients Globally" },
+      { "value": "12", "label": "Industries Served" },
+      { "value": "99%", "label": "Client Retention" }
+    ]
+  },
+  "process": {
+    "title": "How We Work",
+    "steps": [
+      { "title": "Understand & Assess", "text": "Deep dive into business goals and existing technical landscape." },
+      { "title": "Engineer & Execute", "text": "Precision development using agile methodologies and top-tier talent." },
+      { "title": "Measure & Optimize", "text": "Continuous monitoring and scaling to ensure long-term success." }
+    ]
+  },
+  "quote": {
+    "quote": "We don't just build technology — we build measurable business outcomes.",
+    "initials": "CS",
+    "name": "Chief Strategy Officer",
+    "company": "ATLANTECH GLOBAL"
+  },
+  "cta": {
+    "title": "Ready to engineer your next advantage?",
+    "text": "Book a complimentary digital audit and get a high-level architecture assessment free of charge.",
+    "button": "Get in touch"
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "hero": {
+    "breadcrumbHome": "HOME",
+    "breadcrumbCurrent": "DIGITAL TRANSFORMATION SERVICES",
+    "title": "Digital",
+    "titleLine2": "Transformation",
+    "titleAccent": "Services",
+    "text": "Accelerating enterprise success through digital transformation innovation.",
+    "button": "Unlock Digital Growth",
+    "image": "/images/digital-transformation.jpg",
+    "imageAlt": "Business leader walking through a modern glass enterprise lobby lit in purple",
+    "chip1": "Enterprise-Grade Architecture",
+    "chip2": "Zero-Downtime Migration",
+    "stats": [
+      {
+        "value": "40+",
+        "label": "Transformation Programmes",
+        "text": "Delivered globally"
+      },
+      {
+        "value": "3×",
+        "label": "Faster Releases",
+        "text": "Agile CI/CD acceleration"
+      },
+      {
+        "value": "100%",
+        "label": "Zero Downtime",
+        "text": "Continuous operational SLA"
+      },
+      {
+        "value": "18+ yr",
+        "label": "Enterprise Delivery",
+        "text": "Proven Fortune-class expertise"
+      }
+    ]
+  },
+  "intro": {
+    "title": "Driving Digital Transformation for Future-Ready Enterprises",
+    "highlights": [
+      {
+        "text": "Modular microservices & decoupled architectures"
+      },
+      {
+        "text": "Enterprise AI models & real-time predictive analytics"
+      },
+      {
+        "text": "Hybrid & multi-cloud governance frameworks"
+      }
+    ],
+    "text": "Digital transformation goes beyond adopting new technologies—it reimagines how businesses operate, innovate, and deliver value. Atlantech Global helps organizations modernize legacy systems, optimize processes, and build intelligent digital ecosystems using AI, cloud, automation, data analytics, and enterprise technologies. Our tailored strategies combine technology consulting, digital engineering, and agile execution to improve efficiency, enhance customer experiences, accelerate innovation, and build resilient, future-ready enterprises.",
+    "tags": [
+      {
+        "text": "Cloud Optimization"
+      },
+      {
+        "text": "AI Automation"
+      },
+      {
+        "text": "Modern Engineering"
+      },
+      {
+        "text": "Enterprise Security"
+      }
+    ]
+  },
+  "services": {
+    "title": "Digital Transformation",
+    "titleAccent": "Services for Business Growth",
+    "titleAfter": "",
+    "text": "Accelerate business growth through intelligent digital transformation and enterprise innovation.",
+    "button": "Explore Our Services",
+    "items": [
+      {
+        "title": "Consulting & Strategy",
+        "text": "Our Digital Transformation Consulting Services align technology with business goals, enabling AI, cloud, automation, modernization, efficiency, and sustainable growth.",
+        "point1": "Agile Delivery",
+        "point2": "Scalable Cloud",
+        "point3": "Continuous ROI",
+        "link": "consulting-strategy"
+      },
+      {
+        "title": "Application Modernization",
+        "text": "Modernize legacy applications into secure, scalable cloud-native platforms, reducing technical debt, enhancing performance, accelerating deployment, and improving user experience.",
+        "point1": "Cloud-Native Design",
+        "point2": "Microservices & APIs",
+        "point3": "Zero-Downtime Migration",
+        "link": "application-modernization"
+      },
+      {
+        "title": "Enterprise Applications & ERP",
+        "text": "Enterprise application and ERP solutions streamline operations, improve visibility, automate workflows, enable data-driven decisions, enhance productivity, and support scalable growth.",
+        "point1": "ERP Implementation",
+        "point2": "System Integration",
+        "point3": "Unified Data",
+        "link": "enterprise-applications-erp"
+      },
+      {
+        "title": "Digital Experience & Digital Commerce",
+        "text": "Create intuitive websites, portals, mobile apps, and digital platforms using modern UX and technology to boost engagement, satisfaction, and loyalty.",
+        "point1": "UX & Design",
+        "point2": "Omnichannel Delivery",
+        "point3": "Experience Analytics",
+        "link": "digital-experience-commerce"
+      },
+      {
+        "title": "Digital Growth",
+        "text": "Drive measurable business growth through digital marketing, SEO, performance campaigns, and data-driven strategies to increase visibility, generate leads, and maximize conversions.",
+        "point1": "SEO & Content Strategy",
+        "point2": "Performance Marketing",
+        "point3": "Growth Analytics",
+        "link": "digital-growth"
+      }
+    ]
+  },
+  "technologies": {
+    "title": "Technologies Powering Digital Transformation",
+    "text": "Leverage next-generation technologies to modernize operations, accelerate innovation, and build intelligent, future-ready enterprises.",
+    "items": [
+      {
+        "title": "Cloud Computing",
+        "text": "Accelerate digital transformation with secure, scalable cloud infrastructure, cloud migration, and cloud-native applications that improve agility, performance, and business continuity."
+      },
+      {
+        "title": "Artificial Intelligence & Machine Learning",
+        "text": "Unlock intelligent automation with AI and Machine Learning to streamline workflows, enhance decision-making, personalize customer experiences, and improve operational efficiency."
+      },
+      {
+        "title": "Data Analytics & Business Intelligence",
+        "text": "Transform enterprise data into actionable insights through advanced analytics, real-time reporting, predictive intelligence, and data-driven strategies that fuel business growth."
+      },
+      {
+        "title": "Internet of Things (IoT)",
+        "text": "Connect devices, assets, and operations with IoT solutions that enable real-time monitoring, predictive maintenance, and smarter business decisions."
+      },
+      {
+        "title": "Robotic Process Automation (RPA)",
+        "text": "Automate repetitive business processes with intelligent RPA solutions that reduce manual effort, improve accuracy, and increase operational productivity."
+      },
+      {
+        "title": "Cybersecurity",
+        "text": "Protect your digital ecosystem with enterprise-grade cybersecurity, identity management, threat detection, compliance, and proactive risk mitigation."
+      },
+      {
+        "title": "DevOps & Automation",
+        "text": "Accelerate software delivery through DevOps practices, CI/CD pipelines, infrastructure automation, and continuous monitoring for faster, reliable deployments."
+      },
+      {
+        "title": "API & System Integration",
+        "text": "Integrate enterprise applications, cloud platforms, and third-party systems to create connected digital ecosystems that improve collaboration and business efficiency."
+      }
+    ]
+  },
+  "approach": {
+    "title": "Our Digital Transformation Solutions Approach",
+    "text": "From assessment to execution, our digital transformation approach delivers agility, efficiency, innovation, and measurable business value.",
+    "steps": [
+      {
+        "title": "Strategy",
+        "text": "Develop a clear digital transformation roadmap aligned with your business objectives, technology landscape, and long-term growth vision."
+      },
+      {
+        "title": "Modernization",
+        "text": "Transform legacy applications, infrastructure, and business processes into agile, cloud-ready, and scalable digital ecosystems."
+      },
+      {
+        "title": "Integration",
+        "text": "Connect enterprise applications, data, and workflows to improve collaboration, streamline operations, and enable real-time decision-making."
+      },
+      {
+        "title": "Optimization",
+        "text": "Continuously enhance performance, security, and customer experiences through AI, automation, analytics, and ongoing innovation."
+      }
+    ]
+  },
+  "why": {
+    "title": "Why Choose Atlantech Global for Digital Transformation?",
+    "text": "Digital Transformation Solutions combine AI, cloud, and modernization to create smarter, faster, and resilient businesses. At Atlantech Global, we streamline operations, enhance customer experiences, and improve efficiency.",
+    "items": [
+      {
+        "title": "Accelerate Business Innovation",
+        "text": "Deploy forward-looking digital frameworks and AI workflows that turn ideas into production capabilities 3× faster.",
+        "metricLabel": "Target Velocity",
+        "metricValue": "+65% Accelerated Feature Velocity"
+      },
+      {
+        "title": "Optimize Operational Efficiency",
+        "text": "Eliminate manual friction points and redundant processes with automated enterprise orchestration and cloud economics.",
+        "metricLabel": "Operational Savings",
+        "metricValue": "Up to 40% Overhead Reduction"
+      },
+      {
+        "title": "Enhance Customer Experiences",
+        "text": "Deliver frictionless, personalized multi-channel user experiences with micro-services reliability and instant response times.",
+        "metricLabel": "User Satisfaction",
+        "metricValue": "95%+ CSAT Retention"
+      },
+      {
+        "title": "Reduce Time-to-Market",
+        "text": "Shorten deployment cycles from months to days via continuous integration pipelines and pre-engineered cloud building blocks.",
+        "metricLabel": "Release Velocity",
+        "metricValue": "4× Deployment Frequency"
+      }
+    ]
+  },
+  "strategy": {
+    "title": "Digital Transformation Strategy That Delivers Measurable Results",
+    "text": "At Atlantech Global, we create strategic digital transformation roadmaps using AI, cloud, automation, and data to drive innovation and sustainable growth.",
+    "steps": [
+      {
+        "text": "Analyzes enterprise systems to identify transformation opportunities"
+      },
+      {
+        "text": "Creates customized Digital Transformation strategies"
+      },
+      {
+        "text": "Modernizes legacy infrastructure with future-ready technologies"
+      },
+      {
+        "text": "Accelerates cloud, AI, and automation adoption"
+      },
+      {
+        "text": "Supports organizational change and technology adoption"
+      },
+      {
+        "text": "Delivers measurable business outcomes through continuous optimization"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Start Your",
+    "titleAccent": "Digital Transformation",
+    "titleAfter": "",
+    "text": "Let's build a transformation roadmap tailored to your business goals, systems and growth plans.",
+    "offerTitle": "Complimentary digital maturity assessment",
+    "offerText": "Book a call today and receive a free review of your current systems, processes and the quickest wins for modernization.",
+    "assurances": [
+      {
+        "text": "Average response time: under 2 hours"
+      },
+      {
+        "text": "Strict Non-Disclosure Agreement (NDA) on request"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions About Digital Transformation",
+    "items": [
+      {
+        "question": "What are Digital Transformation Services?",
+        "answer": "Digital Transformation Services help organizations modernize business operations using technologies like AI, cloud computing, automation, data analytics, and enterprise software. These services improve operational efficiency, customer experiences, scalability, and decision-making while enabling businesses to adapt quickly to changing market demands and achieve long-term digital growth.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "Why is digital transformation important for businesses?",
+        "answer": "Digital transformation is important because it helps businesses improve productivity, reduce operational costs, automate manual processes, enhance customer experiences, and make data-driven decisions. By adopting modern technologies, organizations become more agile, competitive, and better prepared for future market changes and evolving customer expectations.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "What technologies are used in digital transformation?",
+        "answer": "Digital transformation typically includes Artificial Intelligence (AI), Machine Learning (ML), cloud computing, automation, IoT, data analytics, cybersecurity, enterprise applications, APIs, and modern software platforms. These technologies work together to streamline operations, optimize workflows, improve collaboration, and accelerate business innovation.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How do Digital Transformation Services improve business performance?",
+        "answer": "Digital Transformation Services improve business performance by automating repetitive tasks, modernizing legacy systems, integrating enterprise applications, and providing real-time business insights. These improvements increase operational efficiency, reduce costs, enhance employee productivity, and enable organizations to deliver better customer experiences while supporting sustainable business growth.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How do I choose the right Digital Transformation partner?",
+        "answer": "Choose a Digital Transformation partner with expertise in consulting, cloud, AI, application modernization, enterprise software, and managed services. The right partner should understand your industry, provide scalable technology solutions, follow proven implementation methodologies, and offer continuous support to ensure measurable business outcomes and long-term success.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      }
+    ]
+  }
+}

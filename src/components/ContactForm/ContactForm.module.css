@@ -1,0 +1,35 @@
+.form {
+  --field-bg: #faf9ff;
+  --field-border: var(--gray-300);
+  --field-radius: 999px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cell { display: grid; gap: 6px; align-content: start; }
+
+.row { display: grid; align-items: start; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid var(--gray-300);
+  border-radius: 999px;
+  background: #faf9ff;
+  font-size: 15px;
+  color: var(--ink);
+}
+.form textarea { border-radius: 22px; resize: vertical; }
+.form input::placeholder,
+.form textarea::placeholder { color: var(--gray-500); }
+.form input:focus,
+.form textarea:focus { outline: none; border-color: var(--purple); background: #fff; }
+
+.submit { align-self: flex-start; margin-top: 6px; }
+
+@media (max-width: 560px) {
+  .row { grid-template-columns: 1fr; }
+  .submit { align-self: stretch; }
+}

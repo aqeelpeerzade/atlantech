@@ -1,0 +1,215 @@
+{
+  "hero": {
+    "eyebrow": "INDUSTRIES WE SERVE",
+    "title": "Technology built",
+    "titleLine2": "for your industry.",
+    "text": "We combine AI, cloud, data, engineering and digital transformation expertise to solve the challenges that matter most in your industry.",
+    "primaryButton": "EXPLORE INDUSTRIES",
+    "secondaryButton": "DISCUSS YOUR CHALLENGE",
+    "image": "/images/industry-image.webp",
+    "imageAlt": "Illustration of a central technology node connected to industry systems",
+    "nodeChip": "CENTRAL NODE",
+    "industryChip": "INDUSTRY",
+    "imageBar": "AI • CLOUD • DATA • ENGINEERING",
+    "trust": [
+      {
+        "text": "Global Delivery"
+      },
+      {
+        "text": "ISO 27001 Certified"
+      },
+      {
+        "text": "Enterprise Security"
+      },
+      {
+        "text": "AI • CLOUD • DATA • ENGINEERING"
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "INDUSTRY EXPERTISE",
+    "title": "Deep context. Better technology.",
+    "text": "Every industry has different customers, regulations, workflows and growth pressures. Our solutions start with that context — then apply the right technology.",
+    "items": [
+      {
+        "chip": "01 / HEALTHCARE",
+        "kicker": "01 / HEALTHCARE & LIFE SCIENCES",
+        "title": "Build better connected care.",
+        "text": "Modernize healthcare operations, patient experiences and data ecosystems with secure, scalable digital platforms.",
+        "tag1": "Digital Health",
+        "tag2": "Patient Experience",
+        "tag3": "Healthcare",
+        "tag4": "Data Automation",
+        "image": "/images/health-care.jpg",
+        "imageAlt": "Isometric illustration of connected digital healthcare technology"
+      },
+      {
+        "chip": "02 / EDUCATION",
+        "kicker": "02 / EDUCATION",
+        "title": "Create smarter learning experiences.",
+        "text": "Connect students, educators and institutions through digital learning platforms, intelligent applications and data-driven education systems.",
+        "tag1": "EdTech Solutions",
+        "tag2": "Digital Learning",
+        "tag3": "Student Platforms",
+        "tag4": "Learning Analytics",
+        "image": "/images/educationnew.jpg",
+        "imageAlt": "Isometric illustration of connected digital education and learning platforms"
+      },
+      {
+        "chip": "03 / MANUFACTURING",
+        "kicker": "03 / MANUFACTURING",
+        "title": "Connect the intelligent enterprise.",
+        "text": "Optimize production, assets and supply chains through industrial IoT, connected systems, predictive analytics and intelligent automation.",
+        "tag1": "Industry 4.0",
+        "tag2": "Industrial IoT",
+        "tag3": "ERP Integration",
+        "tag4": "Predictive Analytics",
+        "image": "/images/manufacturingnew.jpg",
+        "imageAlt": "Illustration of an intelligent manufacturing line with a robotic arm"
+      },
+      {
+        "chip": "04 / RETAIL",
+        "kicker": "04 / RETAIL & E-COMMERCE",
+        "title": "Make every interaction smarter.",
+        "text": "Build connected commerce experiences across digital channels, inventory, customer engagement and personalized shopping journeys.",
+        "tag1": "Omnichannel",
+        "tag2": "E-Commerce Customer",
+        "tag3": "Data Retail",
+        "tag4": "Automation",
+        "image": "/images/retailecommercenew.jpg",
+        "imageAlt": "Isometric illustration of connected retail and commerce operations"
+      },
+      {
+        "chip": "05 / HOSPITALITY",
+        "kicker": "05 / HOSPITALITY",
+        "title": "Deliver seamless guest experiences.",
+        "text": "Transform guest journeys and hospitality operations with connected booking platforms, personalized services and intelligent workflow automation.",
+        "tag1": "Guest Experience",
+        "tag2": "Booking Platforms",
+        "tag3": "Smart Operations",
+        "tag4": "Personalization",
+        "image": "/images/hospitalitynew.jpg",
+        "imageAlt": "Isometric illustration of connected hospitality and guest services"
+      },
+      {
+        "chip": "06 / REAL ESTATE",
+        "kicker": "06 / REAL ESTATE",
+        "title": "Turn property into a digital experience.",
+        "text": "Connect properties, people and operations through intelligent platforms that simplify discovery, transactions and asset management.",
+        "tag1": "Property Platforms",
+        "tag2": "Customer Portals",
+        "tag3": "Workflow Automation",
+        "tag4": "Property Analytics",
+        "image": "/images/realestate.jpg",
+        "imageAlt": "Isometric illustration of a connected digital real estate portfolio"
+      },
+      {
+        "chip": "07 / TELECOM",
+        "kicker": "07 / TELECOMMUNICATIONS",
+        "title": "Build smarter connected networks.",
+        "text": "Enhance network operations, service delivery and customer experiences with data-driven platforms, intelligent automation and scalable infrastructure.",
+        "tag1": "Network Analytics",
+        "tag2": "5G Solutions",
+        "tag3": "Service Automation",
+        "tag4": "Connected Systems",
+        "image": "/images/telecommunications.jpg",
+        "imageAlt": "Isometric illustration of connected telecommunications networks"
+      },
+      {
+        "chip": "08 / ENERGY",
+        "kicker": "08 / ENERGY & UTILITIES",
+        "title": "Power a more intelligent future.",
+        "text": "Improve energy operations, asset performance and resource management through connected infrastructure, real-time data and predictive insights.",
+        "tag1": "Smart Grids",
+        "tag2": "Renewable Energy",
+        "tag3": "IoT Monitoring",
+        "tag4": "Predictive Analytics",
+        "image": "/images/energyutilitiesnew.jpg",
+        "imageAlt": "Isometric illustration of smart energy infrastructure and connected utilities"
+      },
+      {
+        "chip": "09 / LOGISTICS",
+        "kicker": "09 / LOGISTICS & SUPPLY CHAIN",
+        "title": "Keep global operations moving.",
+        "text": "Improve visibility across transportation, inventory and logistics workflows with connected platforms, real-time tracking and intelligent analytics.",
+        "tag1": "Fleet Management",
+        "tag2": "Supply Chain Visibility",
+        "tag3": "Route Optimization",
+        "tag4": "Logistics Analytics",
+        "image": "/images/logisticsnew.jpg",
+        "imageAlt": "Isometric illustration of connected logistics and supply chain operations"
+      },
+      {
+        "chip": "10 / FINTECH",
+        "kicker": "10 / FINTECH",
+        "title": "Modernize finance with confidence.",
+        "text": "Build secure financial platforms and data-driven applications that streamline transactions, strengthen risk management and improve customer experiences.",
+        "tag1": "FinTech Platforms",
+        "tag2": "Data Analytics",
+        "tag3": "AI & Automation",
+        "tag4": "Security",
+        "image": "/images/fintech.jpg",
+        "imageAlt": "Isometric illustration of secure fintech payment flows"
+      }
+    ]
+  },
+  "help": {
+    "eyebrow": "HOW WE HELP",
+    "title": "Industry knowledge.",
+    "titleLine2": "Technology depth.",
+    "text": "We bring strategy and engineering together so technology investments translate into measurable business outcomes.",
+    "capabilitiesLabel": "KEY CAPABILITIES",
+    "items": [
+      {
+        "kicker": "DIGITAL TRANSFORMATION",
+        "title": "Modernize the way you operate.",
+        "text": "Assess legacy systems, redesign workflows and create a practical roadmap toward scalable digital operations.",
+        "capability1": "Application modernization",
+        "capability2": "Enterprise applications & ERP",
+        "capability3": "Digital experience platforms",
+        "capability4": "Process digitalization"
+      },
+      {
+        "kicker": "AI & INTELLIGENT AUTOMATION",
+        "title": "Turn data into decisions.",
+        "text": "Embed AI into products and workflows to reduce manual effort, improve decisions and unlock new customer experiences.",
+        "capability1": "Generative AI & LLM solutions",
+        "capability2": "Intelligent process automation",
+        "capability3": "Predictive analytics",
+        "capability4": "AI-powered customer experiences"
+      }
+    ]
+  },
+  "outcomes": {
+    "eyebrow": "BUILT AROUND OUTCOMES",
+    "title": "Technology that moves the business.",
+    "text": "Our goal isn't simply to deliver software. It's to create measurable improvement across growth, efficiency, customer experience and resilience.",
+    "items": [
+      {
+        "title": "Accelerate growth",
+        "text": "Launch new digital products and experiences faster.",
+        "linkText": "Execution path"
+      },
+      {
+        "title": "Reduce complexity",
+        "text": "Modernize systems and simplify fragmented workflows.",
+        "linkText": "Streamlined core"
+      },
+      {
+        "title": "Improve experience",
+        "text": "Create better customer and employee journeys.",
+        "linkText": "Unified touchpoints"
+      },
+      {
+        "title": "Scale securely",
+        "text": "Build resilient platforms ready for tomorrow's demand.",
+        "linkText": "Enterprise grade"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Let's build what comes next.",
+    "text": "Tell us what you're trying to improve, modernize or build. We'll bring the right technology and engineering perspective to the conversation.",
+    "button": "Start Conversation"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "hero": {
+    "breadcrumbHome": "HOME",
+    "breadcrumbCurrent": "MANAGED IT SERVICES",
+    "title": "Simplify IT Operations with",
+    "titleAccent": "Intelligent Managed Services",
+    "titleAfter": "",
+    "text": "Focus on growing your business while we manage your IT infrastructure with proactive monitoring, cloud management, cybersecurity, end-user support, and 24/7 maintenance.",
+    "button": "Talk to Our IT Experts",
+    "image": "/images/live-operations.jpg",
+    "imageAlt": "Isometric illustration of a 24/7 network operations centre managing cloud servers",
+    "badge1": "LIVE OPERATIONS: 24/7 ACTIVE NOC",
+    "badge2": "INCIDENT SLA: 15 MIN P1 RESPONSE",
+    "stats": [
+      {
+        "value": "24/7",
+        "label": "Monitoring Coverage"
+      },
+      {
+        "value": "15 min",
+        "label": "P1 Response Time"
+      },
+      {
+        "value": "99.95%",
+        "label": "Uptime Delivered"
+      },
+      {
+        "value": "120+",
+        "label": "Engineers on Call"
+      }
+    ]
+  },
+  "infrastructure": {
+    "title": "Infrastructure Managed Services That",
+    "titleAccent": "Drive Business Performance",
+    "titleAfter": "",
+    "text": "Streamline IT operations with proactive managed services that improve resilience, availability, automation, and performance while reducing complexity.",
+    "items": [
+      {
+        "title": "Tailored Infrastructure Solutions",
+        "image": "/images/tis.svg"
+      },
+      {
+        "title": "Industry-Focused Expertise",
+        "image": "/images/ife.svg"
+      },
+      {
+        "title": "Reliable Service Delivery",
+        "image": "/images/rsd.svg"
+      },
+      {
+        "title": "Continuous Infrastructure Optimization",
+        "image": "/images/cio.svg"
+      },
+      {
+        "title": "Flexible Resource Scaling",
+        "image": "/images/frs.svg"
+      },
+      {
+        "title": "Intelligent Operations & Insights",
+        "image": "/images/ioi.svg"
+      }
+    ]
+  },
+  "expertise": {
+    "title": "Expertise That Powers",
+    "titleAccent": "Reliable IT Managed Services",
+    "titleAfter": "",
+    "text": "IT Managed Services deliver proactive support, secure infrastructure, cybersecurity, compliance, and optimized operations to reduce risks, improve efficiency, and drive growth.",
+    "button": "Schedule an IT Strategy Review",
+    "items": [
+      {
+        "title": "Cybersecurity",
+        "text": "Protect your business with proactive security strategies that safeguard infrastructure, applications, and critical business data."
+      },
+      {
+        "title": "Technology Management",
+        "text": "Optimize your IT ecosystem with expert management, automation, and continuous infrastructure improvement."
+      },
+      {
+        "title": "Risk & Compliance",
+        "text": "Minimize operational risks while ensuring compliance with industry regulations and security standards."
+      },
+      {
+        "title": "Business Operations",
+        "text": "Improve operational efficiency with technology-driven services that streamline day-to-day IT management."
+      },
+      {
+        "title": "Financial Optimization",
+        "text": "Control IT spending while maximizing infrastructure performance and long-term business value."
+      }
+    ]
+  },
+  "services": {
+    "title": "Intelligent Managed Services",
+    "titleAccent": "Capabilities for Every Business",
+    "titleAfter": "",
+    "text": "Explore specialized capabilities that combine intelligent automation, proactive IT management, and scalable enterprise solutions to improve operational efficiency.",
+    "button": "Explore Our Services",
+    "items": [
+      {
+        "title": "Application Maintenance",
+        "text": "Keep your applications reliable, secure, and up to date with continuous monitoring, bug fixes, performance optimisation, and ongoing technical support.",
+        "point1": "Bug fixes & application updates",
+        "point2": "Performance monitoring & optimisation",
+        "point3": "Security patches & technical support",
+        "link": "application-maintenance"
+      },
+      {
+        "title": "IT Operations Support",
+        "text": "Ensure smooth day-to-day IT operations with proactive infrastructure monitoring, incident management, troubleshooting, and dependable technical support.",
+        "point1": "Infrastructure monitoring & management",
+        "point2": "Incident response & troubleshooting",
+        "point3": "System reliability & IT support",
+        "link": "it-operations-support"
+      },
+      {
+        "title": "Offshore Development Teams",
+        "text": "Extend your engineering capabilities with dedicated offshore developers who work alongside your team to build, maintain, and scale digital solutions.",
+        "point1": "Dedicated developers & engineers",
+        "point2": "Flexible team scaling",
+        "point3": "Collaborative development & delivery",
+        "link": "offshore-development-teams"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Reduce IT Complexity and Focus on Business Growth?",
+    "button": "Speak with an Analytics Consultant"
+  },
+  "delivery": {
+    "title": "Our Managed",
+    "titleAccent": "Service Delivery Approach",
+    "titleAfter": "",
+    "text": "Our service delivery model ensures proactive management, continuous monitoring, rapid issue resolution, and ongoing optimization to maximize business continuity.",
+    "stepLabel": "STEP",
+    "steps": [
+      {
+        "title": "Assess Existing IT Environment",
+        "text": "We evaluate infrastructure, cloud resources, applications, security posture, and operational processes."
+      },
+      {
+        "title": "Create a Managed Services Strategy",
+        "text": "Develop a roadmap aligned with business priorities and technology goals."
+      },
+      {
+        "title": "Transition & Knowledge Transfer",
+        "text": "Migrate operations without disrupting business activities."
+      },
+      {
+        "title": "Monitor & Optimize",
+        "text": "Deliver continuous monitoring, automation, reporting, and performance improvements."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Benefits of Choosing the",
+    "titleAccent": "Right Managed Services Provider",
+    "titleAfter": "",
+    "text": "Our managed services model focuses on delivering measurable business value through proactive operations, automation, and enterprise-grade support.",
+    "items": [
+      {
+        "title": "Increased Uptime",
+        "text": "Reduce outages through proactive monitoring and preventive maintenance."
+      },
+      {
+        "title": "Faster Issue Resolution",
+        "text": "Resolve incidents quickly using experienced support engineers."
+      },
+      {
+        "title": "Improved Security",
+        "text": "Protect systems with continuous monitoring and compliance best practices."
+      },
+      {
+        "title": "Predictable IT Costs",
+        "text": "Reduce unexpected operational expenses with fixed service models."
+      },
+      {
+        "title": "Better User Experience",
+        "text": "Provide faster support and higher service availability."
+      },
+      {
+        "title": "Business Scalability",
+        "text": "Expand IT resources as your organization grows."
+      }
+    ]
+  },
+  "challenges": {
+    "title": "Overcoming Critical IT Challenges Through",
+    "titleAccent": "Proactive Management",
+    "titleAfter": "",
+    "text": "Organizations often face growing IT complexity, security concerns, and resource shortages. Our managed services address these operational challenges with proactive support and automation.",
+    "challengeLabel": "CHALLENGE",
+    "solutionLabel": "ATLANTECH SOLUTION:",
+    "items": [
+      {
+        "challenge": "Frequent Unexpected Downtime",
+        "solution": "Proactive Monitoring",
+        "text": "Continuous telemetry flags micro-anomalies before they escalate into service-impacting outages."
+      },
+      {
+        "challenge": "Uncontrolled Rising IT Costs",
+        "solution": "Resource Optimization",
+        "text": "Automated right-sizing and continuous FinOps governance prevent wasteful over-provisioning."
+      },
+      {
+        "challenge": "Unpatched Security & Compliance Risks",
+        "solution": "Continuous Security Management",
+        "text": "Zero-Trust controls, automated patching, and real-time vulnerability scanning with audit trails."
+      },
+      {
+        "challenge": "Overburdened Internal Engineering Squads",
+        "solution": "Dedicated Managed Squads",
+        "text": "Elastic squads of L1–L3 certified engineers acting as an always-on extension of your team."
+      },
+      {
+        "challenge": "Slow Incident Triage & Escalation Delays",
+        "solution": "24/7 ITIL Service Desk",
+        "text": "Round-the-clock rapid response runbooks achieving verifiable 15-minute P1 triage."
+      },
+      {
+        "challenge": "Sprawling Multi-Cloud Complexity",
+        "solution": "Centralized Cloud Plane",
+        "text": "Single-pane-of-glass governance across hybrid, AWS, Azure, and private cloud fabrics."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Operationalize",
+    "titleAccent": "Your Excellence",
+    "titleAfter": "",
+    "text": "Let's build a managed services plan tailored to your enterprise reliability and scalability needs.",
+    "offerTitle": "Complimentary operational audit",
+    "offerText": "Book a call today and receive a free review of your operational posture, SLA benchmarks, and cost optimization levers.",
+    "assurances": [
+      {
+        "text": "Average response time: under 2 hours"
+      },
+      {
+        "text": "Strict Non-Disclosure Agreement (NDA) on request"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions About",
+    "titleAccent": "Managed Services",
+    "titleAfter": "",
+    "items": [
+      {
+        "question": "What are Managed IT Services?",
+        "answer": "Managed IT Services outsource IT monitoring, management, maintenance, and support to improve performance, security, uptime, and cost efficiency.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How do Managed IT Services improve business security?",
+        "answer": "Managed IT Services improve security through continuous infrastructure monitoring, threat detection, vulnerability management, patch updates, identity and access management, data backup, disaster recovery planning, and compliance support.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How do Managed IT Services reduce IT costs?",
+        "answer": "Managed IT Services reduce downtime, automate maintenance, optimize resources, and provide predictable costs while minimizing in-house IT staffing needs.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "Can Managed IT Services support cloud infrastructure?",
+        "answer": "Yes. Managed IT Services support public, private, hybrid, and multi-cloud environments through monitoring, security, optimization, backups, and disaster recovery.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "Are Managed IT Services worth it for growing businesses?",
+        "answer": "Yes. Managed IT Services provide expert support, 24/7 monitoring, security, and scalable resources without the cost of a large in-house IT team.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      },
+      {
+        "question": "How do Managed Services ensure application availability? ",
+        "answer": "Managed Services ensure application availability through continuous monitoring, proactive maintenance, performance optimization, patch management, automated backups, disaster recovery planning, and rapid incident response.",
+        "listIntro": "",
+        "listItems": "",
+        "outro": ""
+      }
+    ]
+  }
+}

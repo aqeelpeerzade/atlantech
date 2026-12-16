@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "eyebrow": "CONTACT US",
+    "title": "Let's Build the",
+    "titleAccent": "Future Together",
+    "text": "At Atlantech Global, we turn bold ideas into powerful digital realities. Together, let's build a future defined by innovation, clarity, and flawless execution."
+  },
+  "details": {
+    "heading": "Contact Information",
+    "officesLabel": "Offices"
+  },
+  "form": {
+    "eyebrow": "SEND A MESSAGE",
+    "title": "Tell us what you're building."
+  },
+  "benefits": {
+    "items": [
+      { "title": "Response in 24 hours", "text": "Every enquiry reaches a senior engineer, never a queue." },
+      { "title": "Free digital audit", "text": "A high-level review of your stack, risks and quickest wins." },
+      { "title": "Two hubs, one team", "text": "Delivery centres in India and Kuwait covering overlapping time zones." }
+    ]
+  }
+}

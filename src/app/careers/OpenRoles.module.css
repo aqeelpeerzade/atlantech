@@ -1,0 +1,76 @@
+/* Open roles read from the ERP: loading / empty notice, job description and the CV field. */
+.notice {
+  display: grid;
+  justify-items: start;
+  gap: 18px;
+  margin-top: clamp(32px, 5vw, 48px);
+  padding: 28px 32px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 2px 10px -6px rgba(60, 30, 140, 0.2);
+  font-size: 15px;
+  color: var(--cr-text);
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--gray-700);
+}
+
+.description ul,
+.description ol {
+  padding-left: 1.3em;
+}
+
+.description ul {
+  list-style: disc;
+}
+
+.description ol {
+  list-style: decimal;
+}
+
+.description p + p,
+.description p + ul,
+.description ul + p {
+  margin-top: 10px;
+}
+
+.description img {
+  max-width: 100%;
+  height: auto;
+}
+
+.applyTitle {
+  margin-top: 8px;
+  padding-top: 18px;
+  border-top: 1px solid var(--gray-300);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.cvField {
+  display: grid;
+  gap: 8px;
+  padding: 14px 20px;
+  border: 1px dashed var(--gray-300);
+  border-radius: 22px;
+  background: #faf9ff;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gray-700);
+}
+
+.cvField input[type="file"] {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 14px;
+}
+
+@media (max-width: 560px) {
+  .notice {
+    padding: 22px 20px;
+  }
+}
