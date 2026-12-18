@@ -179,7 +179,6 @@ export default function HeroScroll() {
 
     return (
         <section ref={heroRef} className={styles.hero} style={{ height: "calc(100svh + 85px)" }}>
-            <h1 className="sr-only">{texts.h1}</h1>
             <div ref={stageRef} className={styles.heroStage}>
                 <LazyVideo
                     src={asset(texts.video || "/videos/hero.mp4")}
@@ -189,9 +188,12 @@ export default function HeroScroll() {
 
                 <div className={styles.heroOverlay} />
 
+                <div className={styles.heroContent}>
+                {/* The page's H1, over the video from the start; the sub-line and buttons fade in under it. */}
+                <h1 className={styles.heroTitle}>{texts.h1}</h1>
+
                 {/* always rendered, only fades: no mount/unmount jank */}
                 <div
-                    className={styles.heroContent}
                     aria-hidden={!showHeroContent}
                     style={{
                         opacity: showHeroContent ? 1 : 0,
@@ -215,6 +217,7 @@ export default function HeroScroll() {
                             {texts.secondaryButton}
                         </Link>
                     </div>
+                </div>
                 </div>
             </div>
         </section>

@@ -114,6 +114,18 @@
 
 }
 
+/* The H1 over the hero video (shown from the start); the sub-line that fades in sits right under it. */
+.heroContent .heroTitle {
+  max-width: 900px;
+  margin: 15rem auto 18px;
+  font-size: clamp(26px, 3.8vw, 52px);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+
+.heroTitle + div .heroSub {
+  margin-top: 0;
+}
+
 /* ---------- Trusted by ---------- */
 .trusted {
   /* padding-bottom: clamp(40px, 6vw, 72px);
