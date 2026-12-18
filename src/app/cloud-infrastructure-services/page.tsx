@@ -12,7 +12,7 @@ export const generateMetadata = () =>
     title: { absolute: "Cloud Infrastructure Services US & UK | Atlantech Global" },
     description:
       "Cloud infrastructure services for US & UK businesses: AWS cloud services, migration, managed cloud, security and DevOps. Book a free cloud readiness audit.",
-    alternates: { canonical: "/cloud-infrastructure-services/" },
+    alternates: { canonical: "/cloud-infrastructure/" },
     openGraph: {
       title: "Cloud Infrastructure Services for US & UK Businesses",
       description:

@@ -13,7 +13,7 @@ export const generateMetadata = () =>
     title: { absolute: "Data Analytics Services US & UK | Atlantech Global" },
     description:
       "Data analytics services for US & UK businesses: data engineering, BI dashboards, data quality management and advanced analytics. Book a free data audit.",
-    alternates: { canonical: "/data-analytics-services/" },
+    alternates: { canonical: "/data-analytics/" },
     openGraph: {
       title: "Data Analytics Services for US & UK Businesses",
       description:

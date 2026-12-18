@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { absolute: "Application Modernization Services | US & UK | Atlantech" },
     description:
         "Application modernization services for US & UK enterprises. Rehost, refactor or rebuild legacy apps with less risk, lower costs and cloud-ready architecture.",
-    alternates: { canonical: "/digital-transformation-services/application-modernization/" },
+    alternates: { canonical: "/digital-transformation/application-modernization/" },
     openGraph: { ...(await siteOpenGraph()), title: OG_TITLE, description: OG_DESCRIPTION },
     twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION },
   };

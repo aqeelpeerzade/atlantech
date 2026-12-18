@@ -204,10 +204,10 @@
       },
       {
         "question": "What technologies are used in modern product engineering?",
-        "answer": "",
-        "listIntro": "Modern product engineering combines:",
-        "listItems": "AI and machine learning\nCloud platforms\nDevOps and CI/CD pipelines\nMicroservices and APIs\nContainers such as Docker and Kubernetes\nTest automation\nData analytics\nIoT",
-        "outro": "For web application development, teams often use React, Angular, Node.js, Python or .NET. The right stack always depends on your product, budget and growth plans."
+        "answer": "Modern product engineering combines AI and machine learning, cloud platforms, DevOps and CI/CD pipelines, microservices, APIs, containers such as Docker and Kubernetes, test automation, data analytics and IoT. For web application development, teams often use React, Angular, Node.js, Python or .NET. The right stack always depends on your product, budget and growth plans.",
+        "listIntro": "​",
+        "listItems": "​",
+        "outro": "​"
       },
       {
         "question": "Can product engineering help modernize existing software products?",

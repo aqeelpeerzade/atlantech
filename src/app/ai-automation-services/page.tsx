@@ -12,7 +12,7 @@ export const generateMetadata = () =>
     title: { absolute: "AI Automation Services in the US & UK | Atlantech Global" },
     description:
       "AI automation services for US and UK businesses: generative AI, machine learning and intelligent process automation that cut manual work and costs.",
-    alternates: { canonical: "/ai-automation-services/" },
+    alternates: { canonical: "/ai-automation/" },
     openGraph: {
       title: "AI Automation Services for US & UK Businesses | Atlantech Global",
       description:

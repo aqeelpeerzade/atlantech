@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { absolute: "Enterprise Application Services & ERP | US & UK | Atlantech" },
     description:
         "Enterprise application services for US & UK businesses: custom application development, ERP integration and modernization that connect your systems and data.",
-    alternates: { canonical: "/digital-transformation-services/enterprise-applications-erp/" },
+    alternates: { canonical: "/digital-transformation/enterprise-applications-erp/" },
     openGraph: { ...(await siteOpenGraph()), title: OG_TITLE, description: OG_DESCRIPTION },
     twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION },
   };

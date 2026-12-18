@@ -298,8 +298,8 @@
       },
       {
         "question": "How do I choose the right AI automation company?",
-        "answer": "Pick a partner that can take you from strategy to production and keep supporting you afterwards.",
-        "listIntro": "The right AI automation company for a US or UK business should offer:",
+        "answer": "The right AI automation company for a US or UK business should offer:",
+        "listIntro": "​",
         "listItems": "Proven case studies in your industry\nA clear, business-first AI strategy\nStrong data security and UK GDPR or CCPA compliance\nHands-on experience with LLMs, ML and RPA\nIntegration with your existing systems\nTransparent pricing and timelines\nNo vendor lock-in\nOngoing support and model monitoring",
         "outro": ""
       },
@@ -312,8 +312,8 @@
       },
       {
         "question": "How long does it take to implement AI automation?",
-        "answer": "Most AI automation projects move from pilot to production in about 12 weeks.",
-        "listIntro": "A typical timeline:",
+        "answer": "Most AI automation projects move from pilot to production in about 12 weeks:",
+        "listIntro": "​",
         "listItems": "Weeks 1–2: assessment and process discovery\nWeeks 3–6: AI strategy and integration\nWeeks 7–10: pilot and validation\nWeeks 11–12: scale and optimize",
         "outro": "Larger enterprise rollouts across several departments can take longer."
       }

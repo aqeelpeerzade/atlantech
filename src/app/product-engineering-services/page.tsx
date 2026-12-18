@@ -12,7 +12,7 @@ export const generateMetadata = () =>
     title: { absolute: "Product Engineering Services in US & UK | Atlantech Global" },
     description:
       "Product engineering services for US and UK businesses. We design, build and scale software products with AI, cloud and agile engineering. Talk to an expert.",
-    alternates: { canonical: "/product-engineering-services/" },
+    alternates: { canonical: "/product-engineering/" },
     openGraph: {
       title: "Product Engineering Services for US & UK Businesses",
       description:

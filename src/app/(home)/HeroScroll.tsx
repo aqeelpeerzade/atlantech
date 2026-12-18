@@ -10,6 +10,28 @@ import styles from "./page.module.css";
 
 const DURATION = 500; // ms. Lower = faster
 
+/** Hyphens drawn in a font whose "-" is short (the site font draws it almost as long as a dash). */
+function shortHyphens(text: string) {
+    const parts = text.split("-");
+    return parts.flatMap((part, i) =>
+        i === 0 ? [part] : [<span key={i} className={styles.heroHyphen}>-</span>, part],
+    );
+}
+
+/** The H1: up to "US & UK" on the first line, the rest on a purple second line (the text as is without "US & UK"). */
+function heroHeading(text: string) {
+    const word = "US & UK";
+    const at = text.indexOf(word);
+    if (at < 0) return shortHyphens(text);
+    const rest = text.slice(at + word.length).trim();
+    return (
+        <>
+            {shortHyphens(text.slice(0, at + word.length))}
+            {rest && <span className={styles.heroTitleAccent}> {shortHyphens(rest)}</span>}
+        </>
+    );
+}
+
 
 /** The home page's video hero (texts: hero). */
 export default function HeroScroll() {
@@ -188,12 +210,9 @@ export default function HeroScroll() {
 
                 <div className={styles.heroOverlay} />
 
-                <div className={styles.heroContent}>
-                {/* The page's H1, over the video from the start; the sub-line and buttons fade in under it. */}
-                <h1 className={styles.heroTitle}>{texts.h1}</h1>
-
                 {/* always rendered, only fades: no mount/unmount jank */}
                 <div
+                    className={styles.heroContent}
                     aria-hidden={!showHeroContent}
                     style={{
                         opacity: showHeroContent ? 1 : 0,
@@ -204,6 +223,7 @@ export default function HeroScroll() {
                         willChange: "opacity, transform",
                     }}
                 >
+                    <h1 className={styles.heroTitle}>{heroHeading(texts.h1)}</h1>
                     <p className={styles.heroSub}>
                         {texts.text}
                     </p>
@@ -217,7 +237,6 @@ export default function HeroScroll() {
                             {texts.secondaryButton}
                         </Link>
                     </div>
-                </div>
                 </div>
             </div>
         </section>

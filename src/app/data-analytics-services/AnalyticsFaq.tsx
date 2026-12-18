@@ -67,7 +67,7 @@ export default function AnalyticsFaq({ items }: { items: AnalyticsFaqItem[] }) {
                   ))}
                   {item.list && (
                     <>
-                      <p>{item.list.intro}</p>
+                      {item.list.intro && <p>{item.list.intro}</p>}
                       <ul>
                         {item.list.items.map((li) => (
                           <li key={li}>{li}</li>

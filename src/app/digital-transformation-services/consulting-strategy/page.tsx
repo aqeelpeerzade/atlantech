@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { absolute: "Digital Transformation Consulting | US & UK | Atlantech" },
     description:
         "Digital transformation consulting for US & UK enterprises. Assess your technology, prioritize high-impact initiatives and build a roadmap that delivers results.",
-    alternates: { canonical: "/digital-transformation-services/consulting-strategy/" },
+    alternates: { canonical: "/digital-transformation/consulting-strategy/" },
     openGraph: { ...(await siteOpenGraph()), title: OG_TITLE, description: OG_DESCRIPTION },
     twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION },
   };
