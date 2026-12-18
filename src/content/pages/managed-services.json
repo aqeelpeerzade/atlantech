@@ -3,12 +3,12 @@
     "breadcrumbHome": "HOME",
     "breadcrumbCurrent": "MANAGED IT SERVICES",
     "title": "Simplify IT Operations with",
-    "titleAccent": "Intelligent Managed Services",
+    "titleAccent": "Managed IT Services",
     "titleAfter": "",
-    "text": "Focus on growing your business while we manage your IT infrastructure with proactive monitoring, cloud management, cybersecurity, end-user support, and 24/7 maintenance.",
+    "text": "Focus on growing your business while our managed IT services team keeps your systems secure, monitored and running 24/7 for companies across the US and UK.",
     "button": "Talk to Our IT Experts",
     "image": "/images/live-operations.jpg",
-    "imageAlt": "Isometric illustration of a 24/7 network operations centre managing cloud servers",
+    "imageAlt": "Isometric illustration of a 24/7 NOC delivering managed IT services",
     "badge1": "LIVE OPERATIONS: 24/7 ACTIVE NOC",
     "badge2": "INCIDENT SLA: 15 MIN P1 RESPONSE",
     "stats": [
@@ -31,10 +31,10 @@
     ]
   },
   "infrastructure": {
-    "title": "Infrastructure Managed Services That",
-    "titleAccent": "Drive Business Performance",
+    "title": "Managed IT Support Services That Keep",
+    "titleAccent": "US & UK Businesses Running",
     "titleAfter": "",
-    "text": "Streamline IT operations with proactive managed services that improve resilience, availability, automation, and performance while reducing complexity.",
+    "text": "Managed IT support services give you a dedicated team that monitors, fixes and improves your infrastructure around the clock. We look after servers, networks, endpoints and managed cloud services on AWS, Azure and Google Cloud, so US and UK businesses get fewer outages, faster fixes and predictable monthly costs.",
     "items": [
       {
         "title": "Tailored Infrastructure Solutions",
@@ -49,7 +49,7 @@
         "image": "/images/rsd.svg"
       },
       {
-        "title": "Continuous Infrastructure Optimization",
+        "title": "Ongoing Performance Tuning",
         "image": "/images/cio.svg"
       },
       {
@@ -63,60 +63,60 @@
     ]
   },
   "expertise": {
-    "title": "Expertise That Powers",
-    "titleAccent": "Reliable IT Managed Services",
+    "title": "Managed IT Services Expertise",
+    "titleAccent": "for US & UK Enterprises",
     "titleAfter": "",
-    "text": "IT Managed Services deliver proactive support, secure infrastructure, cybersecurity, compliance, and optimized operations to reduce risks, improve efficiency, and drive growth.",
-    "button": "Schedule an IT Strategy Review",
+    "text": "Managed IT services hand the day-to-day running of your technology to a specialist team for a predictable monthly fee. Our engineers cover cybersecurity, technology and database management, compliance, business operations and cost control, giving US and UK leaders one accountable partner instead of a patchwork of vendors.",
+    "button": "Book an IT Strategy Review",
     "items": [
       {
         "title": "Cybersecurity",
-        "text": "Protect your business with proactive security strategies that safeguard infrastructure, applications, and critical business data."
+        "text": "24/7 threat monitoring, endpoint protection, patching and incident response that keep attackers out and support SOC 2, Cyber Essentials and UK GDPR requirements."
       },
       {
         "title": "Technology Management",
-        "text": "Optimize your IT ecosystem with expert management, automation, and continuous infrastructure improvement."
+        "text": "Day-to-day management of servers, networks, devices and database management services, kept patched, backed up and current."
       },
       {
         "title": "Risk & Compliance",
-        "text": "Minimize operational risks while ensuring compliance with industry regulations and security standards."
+        "text": "Policies, audits and controls that keep you aligned with HIPAA, SOC 2, UK GDPR and ISO 27001."
       },
       {
         "title": "Business Operations",
-        "text": "Improve operational efficiency with technology-driven services that streamline day-to-day IT management."
+        "text": "Reliable IT processes, ITIL service management and clear reporting that keep every team productive."
       },
       {
-        "title": "Financial Optimization",
-        "text": "Control IT spending while maximizing infrastructure performance and long-term business value."
+        "title": "IT Cost Control",
+        "text": "Right-size cloud spend, retire unused tools and turn unpredictable IT bills into one predictable monthly cost."
       }
     ]
   },
   "services": {
-    "title": "Intelligent Managed Services",
-    "titleAccent": "Capabilities for Every Business",
+    "title": "Enterprise Managed Services Capabilities",
+    "titleAccent": "for Every US & UK Business",
     "titleAfter": "",
-    "text": "Explore specialized capabilities that combine intelligent automation, proactive IT management, and scalable enterprise solutions to improve operational efficiency.",
+    "text": "Our enterprise managed services cover the three areas most teams struggle to staff in-house: keeping applications healthy, running IT operations around the clock and adding skilled engineers on demand. Each one works alone or alongside your own IT team, on-premises or on AWS, Azure and Google Cloud.",
     "button": "Explore Our Services",
     "items": [
       {
         "title": "Application Maintenance",
-        "text": "Keep your applications reliable, secure, and up to date with continuous monitoring, bug fixes, performance optimisation, and ongoing technical support.",
+        "text": "Keep business applications fast, secure and up to date with planned updates, bug fixes, performance tuning and security patches backed by clear SLAs.",
         "point1": "Bug fixes & application updates",
-        "point2": "Performance monitoring & optimisation",
+        "point2": "Performance monitoring & tuning",
         "point3": "Security patches & technical support",
         "link": "application-maintenance"
       },
       {
         "title": "IT Operations Support",
-        "text": "Ensure smooth day-to-day IT operations with proactive infrastructure monitoring, incident management, troubleshooting, and dependable technical support.",
-        "point1": "Infrastructure monitoring & management",
+        "text": "Managed IT support services that watch your infrastructure, databases and cloud 24/7, resolve incidents fast and escalate through an ITIL-aligned service desk.",
+        "point1": "Infrastructure & database monitoring",
         "point2": "Incident response & troubleshooting",
-        "point3": "System reliability & IT support",
+        "point3": "AWS & Azure managed operations",
         "link": "it-operations-support"
       },
       {
-        "title": "Offshore Development Teams",
-        "text": "Extend your engineering capabilities with dedicated offshore developers who work alongside your team to build, maintain, and scale digital solutions.",
+        "title": "Dedicated Development Teams",
+        "text": "Add vetted developers and engineers who work your hours (9 am to 6 pm), follow your processes, and scale up or down as projects change, without long hiring cycles.",
         "point1": "Dedicated developers & engineers",
         "point2": "Flexible team scaling",
         "point3": "Collaborative development & delivery",
@@ -126,115 +126,115 @@
   },
   "cta": {
     "title": "Ready to Reduce IT Complexity and Focus on Business Growth?",
-    "button": "Speak with an Analytics Consultant"
+    "button": "Talk to a Managed IT Services Expert"
   },
   "delivery": {
-    "title": "Our Managed",
-    "titleAccent": "Service Delivery Approach",
+    "title": "How Does Our",
+    "titleAccent": "Managed IT Services Onboarding Work?",
     "titleAfter": "",
-    "text": "Our service delivery model ensures proactive management, continuous monitoring, rapid issue resolution, and ongoing optimization to maximize business continuity.",
+    "text": "Our enterprise managed services start with a four-step onboarding: we assess your current IT, agree on a strategy and SLAs, transfer knowledge from your team or previous provider, then monitor and improve continuously. Each step has clear owners and sign-off, so the switch happens without disrupting your users.",
     "stepLabel": "STEP",
     "steps": [
       {
         "title": "Assess Existing IT Environment",
-        "text": "We evaluate infrastructure, cloud resources, applications, security posture, and operational processes."
+        "text": "Audit your infrastructure, applications, databases, security and support tickets to find risks and quick wins."
       },
       {
         "title": "Create a Managed Services Strategy",
-        "text": "Develop a roadmap aligned with business priorities and technology goals."
+        "text": "Agree scope, SLAs, escalation paths and a roadmap that fits your goals."
       },
       {
         "title": "Transition & Knowledge Transfer",
-        "text": "Migrate operations without disrupting business activities."
+        "text": "Document systems and take over support without disrupting users."
       },
       {
-        "title": "Monitor & Optimize",
-        "text": "Deliver continuous monitoring, automation, reporting, and performance improvements."
+        "title": "Monitor & Improve",
+        "text": "24/7 monitoring, monthly reporting and continuous improvement against agreed SLAs."
       }
     ]
   },
   "benefits": {
     "title": "Benefits of Choosing the",
-    "titleAccent": "Right Managed Services Provider",
+    "titleAccent": "Right Managed Services Provider for US & UK Businesses",
     "titleAfter": "",
-    "text": "Our managed services model focuses on delivering measurable business value through proactive operations, automation, and enterprise-grade support.",
+    "text": "The right managed services provider can pay for itself through fewer outages, faster fixes and lower risk. Instead of reacting to problems, your IT is watched 24/7, patched on schedule and planned, so your people stay productive and your costs stay predictable as you grow.",
     "items": [
       {
         "title": "Increased Uptime",
-        "text": "Reduce outages through proactive monitoring and preventive maintenance."
+        "text": "Proactive monitoring catches problems before they take systems offline."
       },
       {
         "title": "Faster Issue Resolution",
-        "text": "Resolve incidents quickly using experienced support engineers."
+        "text": "A 24/7 service desk resolves incidents within agreed SLAs."
       },
       {
         "title": "Improved Security",
-        "text": "Protect systems with continuous monitoring and compliance best practices."
+        "text": "Continuous patching and threat detection close gaps before attackers find them."
       },
       {
         "title": "Predictable IT Costs",
-        "text": "Reduce unexpected operational expenses with fixed service models."
+        "text": "One monthly fee replaces surprise repair bills and overtime."
       },
       {
         "title": "Better User Experience",
-        "text": "Provide faster support and higher service availability."
+        "text": "Fast, friendly support keeps staff productive on every device."
       },
       {
         "title": "Business Scalability",
-        "text": "Expand IT resources as your organization grows."
+        "text": "Add users, sites and cloud capacity without hiring more IT staff."
       }
     ]
   },
   "challenges": {
     "title": "Overcoming Critical IT Challenges Through",
-    "titleAccent": "Proactive Management",
+    "titleAccent": "Proactive IT Management",
     "titleAfter": "",
-    "text": "Organizations often face growing IT complexity, security concerns, and resource shortages. Our managed services address these operational challenges with proactive support and automation.",
+    "text": "Most IT problems are predictable: systems go down, costs creep up, patches slip and internal teams burn out. Proactive managed IT services fix the root cause rather than the symptom. Here are the six challenges US and UK businesses bring to us most often and how we solve each one.",
     "challengeLabel": "CHALLENGE",
     "solutionLabel": "ATLANTECH SOLUTION:",
     "items": [
       {
         "challenge": "Frequent Unexpected Downtime",
         "solution": "Proactive Monitoring",
-        "text": "Continuous telemetry flags micro-anomalies before they escalate into service-impacting outages."
+        "text": "24/7 monitoring and automated alerts spot failing hardware and services before users notice anything."
       },
       {
         "challenge": "Uncontrolled Rising IT Costs",
-        "solution": "Resource Optimization",
-        "text": "Automated right-sizing and continuous FinOps governance prevent wasteful over-provisioning."
+        "solution": "Right-Sized Resources",
+        "text": "We remove idle cloud resources, unused software seats and duplicate tools, and report savings monthly."
       },
       {
         "challenge": "Unpatched Security & Compliance Risks",
         "solution": "Continuous Security Management",
-        "text": "Zero-Trust controls, automated patching, and real-time vulnerability scanning with audit trails."
+        "text": "Scheduled patching, vulnerability scans and audit-ready reporting keep you protected and compliant year round."
       },
       {
         "challenge": "Overburdened Internal Engineering Squads",
         "solution": "Dedicated Managed Squads",
-        "text": "Elastic squads of L1–L3 certified engineers acting as an always-on extension of your team."
+        "text": "Our engineers take on routine support so your in-house team can focus on strategic projects."
       },
       {
         "challenge": "Slow Incident Triage & Escalation Delays",
         "solution": "24/7 ITIL Service Desk",
-        "text": "Round-the-clock rapid response runbooks achieving verifiable 15-minute P1 triage."
+        "text": "A tiered ITIL service desk triages, fixes and escalates incidents within agreed response times."
       },
       {
         "challenge": "Sprawling Multi-Cloud Complexity",
-        "solution": "Centralized Cloud Plane",
-        "text": "Single-pane-of-glass governance across hybrid, AWS, Azure, and private cloud fabrics."
+        "solution": "Single Cloud Control Plane",
+        "text": "Managed cloud services and AWS managed services bring every account, cost and alert into one view."
       }
     ]
   },
   "contact": {
-    "title": "Operationalize",
-    "titleAccent": "Your Excellence",
+    "title": "Let's Build Your",
+    "titleAccent": "Managed IT Services Plan",
     "titleAfter": "",
-    "text": "Let's build a managed services plan tailored to your enterprise reliability and scalability needs.",
+    "text": "Tell us about your IT, and we'll map where managed IT services help most.",
     "offerTitle": "Complimentary operational audit",
-    "offerText": "Book a call today and receive a free review of your operational posture, SLA benchmarks, and cost optimization levers.",
+    "offerText": "Book a call and get a free operational audit covering uptime, security, support tickets and cloud costs, with clear next steps for your US or UK team.",
     "assurances": [
       {
-        "text": "Average response time: under 2 hours"
+        "text": "Average response time: under 2 hours, 9 am to 6 pm"
       },
       {
         "text": "Strict Non-Disclosure Agreement (NDA) on request"
@@ -242,48 +242,48 @@
     ]
   },
   "faq": {
-    "title": "Frequently Asked Questions About",
-    "titleAccent": "Managed Services",
+    "title": "Managed IT Services FAQs",
+    "titleAccent": "for US & UK Businesses",
     "titleAfter": "",
     "items": [
       {
-        "question": "What are Managed IT Services?",
-        "answer": "Managed IT Services outsource IT monitoring, management, maintenance, and support to improve performance, security, uptime, and cost efficiency.",
+        "question": "What are managed IT services?",
+        "answer": "Managed IT services are an outsourced model where a specialist provider runs and supports your technology for a predictable monthly fee. That usually covers 24/7 monitoring, service desk support, cybersecurity, cloud and database management, patching and backups, so your business gets enterprise-grade IT without building a large in-house team.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "How do Managed IT Services improve business security?",
-        "answer": "Managed IT Services improve security through continuous infrastructure monitoring, threat detection, vulnerability management, patch updates, identity and access management, data backup, disaster recovery planning, and compliance support.",
+        "question": "How do managed IT services improve business security?",
+        "answer": "Managed IT services improve security by watching your systems around the clock, applying patches on schedule and responding to threats in minutes rather than days. Providers also enforce multi-factor authentication, endpoint protection and backups, and map controls to standards such as SOC 2 and HIPAA in the US or Cyber Essentials and UK GDPR in the UK.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "How do Managed IT Services reduce IT costs?",
-        "answer": "Managed IT Services reduce downtime, automate maintenance, optimize resources, and provide predictable costs while minimizing in-house IT staffing needs.",
+        "question": "How do managed IT services reduce IT costs?",
+        "answer": "Managed IT services reduce costs by replacing unpredictable repair bills, overtime and hiring with one monthly fee. Proactive maintenance prevents expensive outages, cloud spend is right-sized, and you get a full team of specialists for less than the cost of hiring several senior IT staff in the US or UK.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "Can Managed IT Services support cloud infrastructure?",
-        "answer": "Yes. Managed IT Services support public, private, hybrid, and multi-cloud environments through monitoring, security, optimization, backups, and disaster recovery.",
+        "question": "Can managed IT services support cloud infrastructure?",
+        "answer": "Yes. Managed cloud services cover AWS, Microsoft Azure and Google Cloud, including setup, monitoring, security, backups and cost control. AWS managed services, for example, can include account governance, patching, scaling and 24/7 incident response, so your cloud stays secure and efficient without a dedicated in-house cloud team.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "Are Managed IT Services worth it for growing businesses?",
-        "answer": "Yes. Managed IT Services provide expert support, 24/7 monitoring, security, and scalable resources without the cost of a large in-house IT team.",
+        "question": "Are managed IT services worth it for growing US and UK businesses?",
+        "answer": "For most growing businesses, yes. A managed services provider gives you 24/7 cover, security expertise and room to scale without hiring a full IT department. As you add staff, offices or cloud workloads, the service scales with you, so IT supports growth instead of slowing it down.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "How do Managed Services ensure application availability? ",
-        "answer": "Managed Services ensure application availability through continuous monitoring, proactive maintenance, performance optimization, patch management, automated backups, disaster recovery planning, and rapid incident response.",
+        "question": "How do managed services ensure application availability?",
+        "answer": "Managed services keep applications available through 24/7 monitoring, automated failover, regular backups and tested disaster recovery. Database management services keep data layers tuned and healthy, while uptime SLAs, such as 99.95%, set a clear standard your provider is measured against every month.",
         "listIntro": "",
         "listItems": "",
         "outro": ""

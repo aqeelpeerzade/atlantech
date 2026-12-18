@@ -3,7 +3,7 @@
     "h1": "IT Consulting Services in the US & UK for AI-Ready Enterprises",
     "video": "/videos/hero.mp4",
     "webm": "/videos/hero.webm",
-    "text": "Leading IT Solutions Company delivering AI, Digital Transformation, and Product Engineering worldwide.",
+    "text": "A trusted IT Solutions Company helping US and UK enterprises grow with AI, Digital Transformation and Product Engineering.",
     "primaryButton": "Talk to Our Experts",
     "primaryLink": "/contact",
     "secondaryButton": "Explore Our Services",
@@ -11,39 +11,39 @@
   },
   "about": {
     "eyebrow": "WHO WE ARE",
-    "title": "Accelerating Digital Innovation for",
-    "titleAccent": "Modern Enterprises Worldwide",
+    "title": "A Technology Consulting Company Powering Enterprises",
+    "titleAccent": "Across the US & UK",
     "titleAfter": "",
-    "text": "Atlantech Global partners with organizations worldwide to design, build, and scale intelligent digital solutions that create measurable business impact. As a Trusted IT Solutions Provider, we help businesses modernize operations through AI & Automation, Product Engineering, Cloud & Infrastructure, Data & Analytics, and Managed Services.",
-    "text2": "Our mission is to deliver Future-Ready Enterprise Solutions that enable innovation, improve operational efficiency, and support sustainable growth in an evolving digital landscape.",
+    "text": "Atlantech Global is a technology consulting firm that helps businesses across the US and UK plan, build and run smarter technology. Our IT consulting services cover five practice areas: AI and automation, digital transformation, product engineering, cloud and infrastructure, and data analytics, all delivered by one accountable team.",
+    "text2": "Our mission is simple: give every client future-ready enterprise solutions that cut costs, reduce risk and keep delivering value long after go-live.",
     "image": "/images/who-are-we.webp",
-    "imageAlt": "Atlantech Global team in a strategy meeting",
+    "imageAlt": "Atlantech Global technology consulting team planning an enterprise IT project",
     "statValue": "100+",
-    "statLabel": "Successful digital transformation projects delivered.",
+    "statLabel": "Digital transformation projects delivered for growing enterprises.",
     "button": "Learn About Our Approach",
     "highlights": [
       {
         "title": "Enterprise-Grade Delivery Excellence",
-        "text": "Agile delivery, rigorous quality assurance, and scalable Enterprise IT Solutions that deliver secure, reliable, and measurable business outcomes consistently."
+        "text": "Agile delivery, rigorous QA and secure engineering give you predictable releases and outcomes you can measure, report on and trust."
       },
       {
         "title": "Global Expertise. Dedicated Partnership.",
-        "text": "Our global experts deliver seamless technology solutions with dedicated support, transparent communication, and efficient execution aligned to your business goals."
+        "text": "Experienced consultants act as an extension of your team, with open communication, shared goals and hours that overlap with US and UK offices."
       },
       {
         "title": "Focused on Long-Term Business Success",
-        "text": "We build lasting technology partnerships by optimizing digital ecosystems with Future-Ready Enterprise Solutions that accelerate innovation, growth, and long-term success."
+        "text": "We measure success by your growth, not project sign-off, building partnerships that support you through every stage of change."
       }
     ]
   },
   "impact": {
     "eyebrow": "BUILT FOR SCALE",
-    "title": "Our Impact in Numbers",
+    "title": "Our Impact as an IT Solutions Company",
     "items": [
       {
         "value": "10+",
         "title": "Years of Industry Experience",
-        "text": "Consistent enterprise excellence"
+        "text": "Enterprise delivery you can rely on"
       },
       {
         "value": "100+",
@@ -53,60 +53,60 @@
       {
         "value": "20+",
         "title": "Global Enterprise Clients",
-        "text": "Long-term partnerships"
+        "text": "Long-term partnerships worldwide"
       },
       {
         "value": "98%",
         "title": "Project Delivery Success Rate",
-        "text": "Global delivery network"
+        "text": "Backed by a global delivery network"
       }
     ]
   },
   "services": {
     "eyebrow": "SERVICES",
-    "title": "Comprehensive IT Services Designed for",
-    "titleAccent": "Future-Ready Enterprises",
+    "title": "A Full-Service IT Services Company for",
+    "titleAccent": "Future-Ready US & UK Enterprises",
     "titleAfter": "",
-    "text": "Atlantech Global delivers innovative Enterprise Technology Solutions, combining strategic consulting, AI-driven automation, and scalable Enterprise IT Solutions to accelerate business growth.",
+    "text": "As a full-service IT services company, Atlantech Global brings consulting, AI automation and hands-on engineering together under one roof. US and UK businesses use our six core services to modernize legacy systems, make better use of their data and grow without adding complexity or juggling multiple vendors.",
     "items": [
       {
         "title": "Digital Transformation",
-        "text": "Transform legacy systems into agile, connected digital ecosystems with innovative strategies that improve efficiency, customer experiences, and business agility.",
+        "text": "Rethink processes, systems and customer journeys with a clear roadmap that turns legacy operations into connected, digital-first businesses.",
         "button": "Explore Digital Transformation",
         "image": "/images/1.webp",
         "link": "digital-transformation-services"
       },
       {
         "title": "AI & Automation",
-        "text": "Leverage Artificial Intelligence, Machine Learning, and intelligent automation to streamline operations, optimize workflows, and unlock smarter business decisions.",
+        "text": "Put AI to work on real business problems, from generative AI assistants to intelligent automation that removes repetitive manual work.",
         "button": "Discover AI Solutions",
         "image": "/images/2.webp",
         "link": "ai-automation-services"
       },
       {
         "title": "Product Engineering",
-        "text": "Design, develop, and modernize scalable digital products with agile engineering, user-centric design, and enterprise-grade performance.",
+        "text": "Design, build and scale secure web, mobile and SaaS products that customers genuinely enjoy using.",
         "button": "Build Digital Products",
         "image": "/images/3.webp",
         "link": "product-engineering-services"
       },
       {
         "title": "Cloud & Infrastructure",
-        "text": "Accelerate cloud adoption with secure, scalable, and high-performance cloud infrastructure, migration, modernization, and managed cloud services.",
+        "text": "Migrate, modernize and manage cloud environments on AWS, Azure or Google Cloud, with security and cost control built in.",
         "button": "Modernize Your Cloud",
         "image": "/images/4.webp",
         "link": "cloud-infrastructure-services"
       },
       {
         "title": "Data & Analytics",
-        "text": "Transform enterprise data into actionable insights with advanced analytics, business intelligence, predictive modeling, and real-time reporting.",
+        "text": "Turn scattered data into trusted dashboards, forecasts and insights your leadership team can act on with confidence.",
         "button": "Unlock Data Insights",
         "image": "/images/5.webp",
         "link": "data-analytics-services"
       },
       {
         "title": "Managed Services",
-        "text": "Ensure maximum uptime and operational efficiency with proactive monitoring, infrastructure management, application support, cybersecurity, and continuous optimization.",
+        "text": "Keep applications, cloud and infrastructure running smoothly with proactive monitoring, maintenance and round-the-clock support.",
         "button": "Explore Managed Services",
         "image": "/images/6.webp",
         "link": "managed-services"
@@ -118,59 +118,65 @@
     "title": "Turn Technology Into",
     "titleAccent": "Your Competitive Advantage",
     "titleAfter": "",
-    "text": "Modernize operations, optimize performance, and unlock innovation with enterprise technology solutions tailored to your business objectives.",
+    "text": "Partner with a technology consultancy that modernizes your operations, unlocks innovation and turns every technology investment into measurable business value.",
     "button": "Schedule a Consultation"
   },
   "technologies": {
-    "title": "Innovative Technologies Driving",
-    "titleAccent": "Enterprise Transformation",
+    "title": "Enterprise IT Solutions Powered by",
+    "titleAccent": "Innovative Technologies",
     "titleAfter": "",
-    "text": "We leverage cutting-edge technologies to build intelligent, secure, and scalable digital solutions that accelerate innovation, improve operational efficiency, and drive long-term business growth.",
+    "text": "Modern enterprise IT solutions rely on six core technologies: AI, data analytics, IoT, cloud, digital engineering and cybersecurity. We combine them to build intelligent, secure and scalable systems that help US and UK organizations work faster, make better decisions and stay protected as they grow.",
     "items": [
       {
         "title": "Artificial Intelligence & Automation",
-        "text": "Harness AI, Generative AI, and intelligent automation to streamline operations, enhance decision-making, automate workflows, and create smarter customer experiences.",
+        "text": "Machine learning, generative AI and intelligent automation that speed up decisions and free your people for higher-value work.",
         "image": "/images/genetarive-ai-and-llms.webp",
-        "iconImage": "/images/cc-ai.svg"
+        "iconImage": "/images/cc-ai.svg",
+        "imageAlt": "Enterprise AI and automation solutions for US and UK businesses"
       },
       {
         "title": "Cloud Computing",
-        "text": "Build secure, scalable, and resilient cloud environments with cloud migration, modernization, hybrid infrastructure, and cloud-native application development.",
+        "text": "Secure, scalable cloud platforms that lower infrastructure costs and let you launch new services in days, not months.",
         "image": "/images/cloud.webp",
-        "iconImage": "/images/cc-ai.svg"
+        "iconImage": "/images/cc-ai.svg",
+        "imageAlt": "Cloud computing and migration services"
       },
       {
         "title": "Data Analytics & Business Intelligence",
-        "text": "Transform enterprise data into actionable insights through advanced analytics, real-time dashboards, predictive modeling, and business intelligence solutions.",
+        "text": "Modern data platforms and BI dashboards that give every team one reliable, real-time view of performance.",
         "image": "/images/data.webp",
-        "iconImage": "/images/da-de.svg"
+        "iconImage": "/images/da-de.svg",
+        "imageAlt": "Data analytics and business intelligence dashboard"
       },
       {
         "title": "Digital Engineering",
-        "text": "Accelerate product innovation with modern software engineering, application modernization, DevOps, API integration, and scalable digital platforms.",
+        "text": "Modern software engineering, APIs and microservices that turn complex business needs into reliable, scalable digital products.",
         "image": "/images/5.webp",
-        "iconImage": "/images/da-de.svg"
+        "iconImage": "/images/da-de.svg",
+        "imageAlt": "Digital engineering team building enterprise software"
       },
       {
         "title": "Internet of Things (IoT)",
-        "text": "Connect devices, systems, and operations with intelligent IoT solutions that improve monitoring, automation, efficiency, and real-time decision-making.",
+        "text": "Connected devices and sensors that stream live data from factories, buildings, fleets and products straight into your systems.",
         "image": "/images/6.webp",
-        "iconImage": "/images/iot-cs.svg"
+        "iconImage": "/images/iot-cs.svg",
+        "imageAlt": "IoT solutions connecting enterprise devices and systems"
       },
       {
         "title": "Cybersecurity",
-        "text": "Protect critical business assets with enterprise-grade cybersecurity, identity management, threat detection, risk assessment, and compliance-driven security solutions.",
+        "text": "Layered protection, threat monitoring and compliance support aligned with UK GDPR, CCPA, ISO 27001 and SOC 2 requirements.",
         "image": "/images/engineer-monitoring-live-operations.webp",
-        "iconImage": "/images/iot-cs.svg"
+        "iconImage": "/images/iot-cs.svg",
+        "imageAlt": "Engineer monitoring live cybersecurity operations"
       }
     ]
   },
   "platforms": {
     "eyebrow": "TECHNOLOGY ECOSYSTEM",
-    "title": "Engineered on the",
-    "titleAccent": "world's leading platforms.",
+    "title": "A Technology Solutions Company Engineered on the",
+    "titleAccent": "World's Leading Platforms",
     "titleAfter": "",
-    "text": "Certified partnerships and deep engineering expertise across the enterprise stack.",
+    "text": "An enterprise software company fluent in the platforms US and UK businesses trust.",
     "items": [
       {
         "text": "AWS",
@@ -224,79 +230,79 @@
   },
   "process": {
     "eyebrow": "OUR PROCESS",
-    "title": "A proven path from ambition to",
-    "titleAccent": "measurable outcome.",
+    "title": "Our Technology Consultancy Process: From Ambition to",
+    "titleAccent": "Measurable Outcome",
     "titleAfter": "",
     "steps": [
       {
         "title": "Discover",
-        "text": "Deep-dive discovery, opportunity mapping and value framing."
+        "text": "Understand your goals, systems and users."
       },
       {
         "title": "Strategy",
-        "text": "Business-aligned roadmap, target state and investment case."
+        "text": "Build a prioritized roadmap with clear ROI."
       },
       {
         "title": "Architecture",
-        "text": "Reference architectures, platform and data blueprints."
+        "text": "Design secure, scalable, compliant technology foundations."
       },
       {
         "title": "Development",
-        "text": "Agile squads engineering scalable, production-grade systems."
+        "text": "Build in agile sprints with automated testing."
       },
       {
         "title": "Deployment",
-        "text": "Zero-downtime rollouts, migration and enterprise change."
+        "text": "Launch smoothly with zero-downtime release practices."
       },
       {
-        "title": "Optimization",
-        "text": "Continuous engineering, FinOps and outcome measurement."
+        "title": "Optimisation",
+        "text": "Monitor, measure and improve performance continuously."
       }
     ]
   },
   "why": {
-    "eyebrow": "WHY ATLANTECH",
-    "title": "The consulting partner",
-    "titleAccent": "enterprises choose to scale with.",
+    "eyebrow": "WHY ATLANTECH GLOBAL",
+    "title": "The AI Consulting Company",
+    "titleAccent": "US & UK Enterprises Choose to Scale With",
     "titleAfter": "",
     "button": "Talk to an expert",
     "items": [
       {
         "title": "Innovation First",
-        "text": "AI-native design thinking woven into every engagement.",
+        "text": "New ideas tested quickly, proven before they scale.",
         "iconImage": "/images/inovation.svg"
       },
       {
         "title": "Enterprise Security",
-        "text": "Zero-trust, SOC 2, ISO 27001 and HIPAA-ready delivery.",
+        "text": "Security and data privacy built into every layer.",
         "iconImage": "/images/enterprice.svg"
       },
       {
         "title": "AI Native",
-        "text": "In-house applied AI practice, from foundation models to agents.",
+        "text": "AI built into how we plan, build and run.",
         "iconImage": "/images/AI-native.svg"
       },
       {
         "title": "Global Delivery",
-        "text": "Distributed squads across the US, Europe, LATAM and APAC.",
+        "text": "Delivery teams covering US and UK working hours.",
         "iconImage": "/images/global-delivery.svg"
       },
       {
         "title": "Certified Experts",
-        "text": "500+ certified cloud, data and platform engineers.",
+        "text": "Certified cloud, data, AI and security specialists.",
         "iconImage": "/images/certified.svg"
       },
       {
         "title": "24×7 Support",
-        "text": "Global SRE and managed operations for mission-critical systems.",
+        "text": "Round-the-clock support, whenever and wherever you need it.",
         "iconImage": "/images/247.svg"
       }
     ]
   },
   "insights": {
     "eyebrow": "INSIGHTS",
-    "title": "Latest Insights on Enterprise Technology &",
-    "titleAccent": "Digital Innovation",
+    "title": "Latest Insights from Our",
+    "titleAccent": "Technology Consulting Company",
     "titleAfter": "",
     "featuredImage": "/images/featured.webp",
     "featuredTag": "FEATURED · TRANSFORMATION",
@@ -318,7 +324,7 @@
       {
         "image": "/images/data.webp",
         "category": "DATA",
-        "title": "Building a data platform your regulators will actually approve",
+        "title": "Building a data platform US and UK regulators will actually approve",
         "readTime": "10 min read"
       }
     ]
@@ -328,46 +334,46 @@
     "title": "Ready to engineer your",
     "titleAccent": "next chapter of growth?",
     "titleAfter": "",
-    "text": "Partner with a consulting team that ships enterprise outcomes — not slide decks.",
+    "text": "A technology consulting partner focused on real outcomes, not slide decks.",
     "primaryButton": "Start Your Transformation",
     "secondaryButton": "Book a Discovery Call"
   },
   "faq": {
-    "title": "Frequently Asked",
-    "titleAccent": "Questions",
+    "title": "Frequently Asked Questions About",
+    "titleAccent": "IT Consulting Services in the US & UK",
     "titleAfter": "",
     "items": [
       {
-        "question": "What does an Enterprise Technology Solutions company do?",
-        "answer": "An Enterprise Technology Solutions company helps businesses improve operations, increase efficiency, and accelerate digital transformation through integrated technology services. These services typically include AI & Automation, Digital Transformation, Product Engineering, Cloud & Infrastructure, Data Analytics, and Managed Services. Atlantech Global delivers customized technology solutions that enable organizations to innovate, scale, and achieve long-term business growth.",
+        "question": "What does an enterprise IT solutions provider do?",
+        "answer": "An enterprise IT solutions provider plans, builds and manages the technology a business runs on. That includes strategy, software, cloud, data, cybersecurity and ongoing support. For US and UK companies, a good provider acts as one accountable partner, linking every technology decision to clear business goals such as growth, efficiency and lower risk.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
         "question": "How can digital transformation benefit my business?",
-        "answer": "Digital transformation helps businesses modernize legacy systems, automate manual processes, improve customer experiences, and make data-driven decisions. By adopting technologies such as AI, cloud computing, and advanced analytics, organizations can reduce operational costs, increase productivity, and respond more quickly to market changes. Atlantech Global develops tailored digital transformation strategies that align technology with your business objectives.",
+        "answer": "Digital transformation replaces slow, manual and disconnected processes with modern, connected systems. Businesses typically see lower operating costs, faster decisions from better data and a smoother customer experience. It also makes it easier to adopt AI, meet UK GDPR or US privacy rules and scale into new markets without rebuilding your technology every few years.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "Why should businesses invest in AI and automation?",
-        "answer": "AI and automation help organizations streamline workflows, reduce repetitive tasks, improve decision-making, and enhance operational efficiency. Businesses use AI to automate customer support, analyze data, forecast demand, and optimize business processes. Atlantech Global implements AI-powered solutions that improve productivity while enabling organizations to innovate faster and scale efficiently.",
+        "question": "Why should US and UK businesses invest in AI and automation?",
+        "answer": "AI and automation handle repetitive work, spot patterns in data and support faster, better-informed decisions. The result is lower costs, fewer errors and more time for your people to focus on customers. Working with an experienced AI consulting company helps you choose the right use cases, protect your data and prove ROI before scaling.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
         "question": "What services does Atlantech Global provide?",
-        "answer": "Atlantech Global provides end-to-end Enterprise Technology Solutions designed to support digital transformation and business growth. Our core services include:",
+        "answer": "Atlantech Global is a technology consulting and enterprise software company offering six core services to businesses in the US and UK:",
         "listIntro": "",
-        "listItems": "Digital Transformation\nAI & Automation\nProduct Engineering\nCloud & Infrastructure\nData Analytics\nManaged Services",
-        "outro": "These solutions help businesses modernize technology, improve efficiency, strengthen security, and accelerate innovation across industries."
+        "listItems": "AI & Automation\nDigital Transformation\nProduct Engineering\nCloud & Infrastructure\nData & Analytics\nManaged Services",
+        "outro": "Each can be delivered on its own or as part of a complete transformation roadmap."
       },
       {
         "question": "Why choose Atlantech Global as your technology partner?",
-        "answer": "Atlantech Global combines industry expertise, innovative technologies, and a customer-first approach to deliver scalable Enterprise Technology Solutions. We help organizations adopt AI, modernize applications, optimize cloud infrastructure, and unlock the value of data through customized solutions. Our focus on quality, security, and long-term partnerships enables businesses to accelerate digital transformation and achieve sustainable growth.",
+        "answer": "Atlantech Global combines senior consultants with hands-on engineers, so strategy and delivery never drift apart. As a software solutions company with 10+ years of experience and 100+ transformation projects, we offer transparent pricing, NDA-backed confidentiality, full ownership of your code and support that covers US and UK business hours.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
@@ -379,19 +385,19 @@
     "title": "Schedule a",
     "titleAccent": "Consultation.",
     "titleAfter": "",
-    "text": "Let's discuss your transformation roadmap and identify key growth opportunities for your enterprise infrastructure.",
+    "text": "Talk to our consultants about your transformation roadmap, AI plans and the growth opportunities ahead.",
     "benefits": [
       {
         "title": "Complimentary Digital Audit",
-        "text": "A no-cost strategic assessment of your current architecture and roadmap."
+        "text": "A no-cost review of your architecture, systems and roadmap."
       },
       {
         "title": "Senior Advisory Team",
-        "text": "Direct engagement with practice leads, not junior sales reps."
+        "text": "Speak directly with practice leads, not a sales team."
       },
       {
         "title": "Response within 24 hours",
-        "text": "Global coverage across five time zones."
+        "text": "Including US and UK business hours."
       }
     ],
     "officesLabel": "OFFICES",

@@ -10,10 +10,15 @@ import styles from "./page.module.css";
 
 export const generateMetadata = () =>
   pageMetadata("data-analytics-services", {
-    title: "Data & Analytics Services",
+    title: { absolute: "Data Analytics Services US & UK | Atlantech Global" },
     description:
-      "Unlock smarter decisions with data engineering, business intelligence, data governance and modern data stack services from Atlantech Global.",
-    alternates: { canonical: "/data-analytics/" },
+      "Data analytics services for US & UK businesses: data engineering, BI dashboards, data quality management and advanced analytics. Book a free data audit.",
+    alternates: { canonical: "/data-analytics-services/" },
+    openGraph: {
+      title: "Data Analytics Services for US & UK Businesses",
+      description:
+        "Data analytics consulting for the US & UK: data engineering, BI, governance and AI-ready platforms from one data analytics company.",
+    },
   });
 
 /** Fill (%) of the health bars on the dashboard card, in order (texts: partner.bars). */

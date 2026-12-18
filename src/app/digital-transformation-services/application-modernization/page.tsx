@@ -1,15 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { asset } from "@/lib/asset";
+import { siteOpenGraph } from "@/lib/cms/server";
 import ModernFaq, { type ModernFaqItem } from "./modernfaq";
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
-    title: "Application Modernization Services",
+const OG_TITLE = "Application Modernization Services for US & UK Enterprises";
+const OG_DESCRIPTION = "Modernize legacy applications with the right approach, from rehosting to a full rebuild, with Atlantech Global.";
+
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    title: { absolute: "Application Modernization Services | US & UK | Atlantech" },
     description:
-        "Application Modernization Services for scalable enterprise systems: rehost, replatform, refactor, rearchitect or rebuild legacy applications into scalable, flexible and maintainable systems.",
-    alternates: { canonical: "/digital-transformation/application-modernization/" },
-};
+        "Application modernization services for US & UK enterprises. Rehost, refactor or rebuild legacy apps with less risk, lower costs and cloud-ready architecture.",
+    alternates: { canonical: "/digital-transformation-services/application-modernization/" },
+    openGraph: { ...(await siteOpenGraph()), title: OG_TITLE, description: OG_DESCRIPTION },
+    twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION },
+  };
+}
 
 /** Where the "Digital Transformation Services" breadcrumb links. Change if your parent page lives elsewhere. */
 const PARENT_HREF = "/digital-transformation-services";
@@ -56,29 +64,32 @@ function Ic({ name }: { name: IconName }) {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
+const LEGACY_INTRO =
+    "Legacy application modernization fixes the problems that build up when core systems outgrow their original design. Across US and UK enterprises, we see the same five issues again and again, and each one has a clear, practical fix that reduces cost and risk:";
+
 const approaches: { icon: IconName; title: string; desc: string }[] = [
-    { icon: "cloudUp", title: "Rehost", desc: "Move applications to a modern infrastructure with minimal changes." },
-    { icon: "upload", title: "Replatform", desc: "Move applications to a newer platform with targeted improvements." },
-    { icon: "codeBox", title: "Refactor", desc: "Improve the application's code and architecture while retaining core functionality." },
-    { icon: "tree", title: "Rearchitect", desc: "Redesign the application architecture for scalability and flexibility." },
-    { icon: "tools", title: "Rebuild", desc: "Develop a modern application when the existing system cannot support future requirements." },
+    { icon: "cloudUp", title: "Rehost", desc: "Move applications to cloud infrastructure with minimal code change." },
+    { icon: "upload", title: "Replatform", desc: "Shift to a newer platform for targeted performance and cost gains." },
+    { icon: "codeBox", title: "Refactor", desc: "Restructure and clean up code while keeping core features intact." },
+    { icon: "tree", title: "Rearchitect", desc: "Redesign applications as microservices for greater scale and flexibility." },
+    { icon: "tools", title: "Rebuild", desc: "Replace the old system through enterprise application development when it can no longer meet business needs." },
 ];
 
 const challenges = [
-    { problem: "High maintenance costs", solution: "Modernize outdated technology components." },
-    { problem: "Limited scalability", solution: "Introduce architectures designed for changing workloads." },
-    { problem: "Disconnected applications", solution: "Enable APIs and modern integrations." },
-    { problem: "Slow development cycles", solution: "Adopt modern development practices." },
-    { problem: "Technology constraints", solution: "Create a foundation for newer digital capabilities." },
+    { problem: "High maintenance costs", fix: "Retire costly, outdated components.", solution: "Retire outdated components that are expensive to support." },
+    { problem: "Limited scalability", fix: "Build architectures that flex with demand.", solution: "Scalable, cloud-ready architectures built for changing workloads." },
+    { problem: "Disconnected applications", fix: "Connect systems through APIs and modern integrations.", solution: "API-led integration that connects every core system." },
+    { problem: "Slow development cycles", fix: "Adopt DevOps, CI/CD and agile delivery.", solution: "Modern DevOps and CI/CD practices for faster releases." },
+    { problem: "Technology constraints", fix: "Create a foundation for cloud, data and AI.", solution: "A flexible foundation ready for cloud, data and AI." },
 ];
 
 const steps = [
-    { title: "Assess", desc: "Understand applications, dependencies and technology risks." },
-    { title: "Plan", desc: "Select the right modernization approach." },
-    { title: "Design", desc: "Define the target architecture." },
-    { title: "Modernize", desc: "Transform applications in planned phases." },
-    { title: "Test", desc: "Validate functionality, security and performance." },
-    { title: "Optimize", desc: "Continuously improve the modernized environment." },
+    { title: "Assess", desc: "Map applications, dependencies, risks and costs." },
+    { title: "Plan", desc: "Choose the right path per application." },
+    { title: "Design", desc: "Define the target cloud-ready architecture." },
+    { title: "Modernize", desc: "Transform in phases to limit disruption." },
+    { title: "Test", desc: "Validate functionality, security, performance and compliance." },
+    { title: "Optimize", desc: "Monitor, tune and keep improving after launch." },
 ];
 
 const benefits: { icon: IconName; text: string }[] = [
@@ -88,21 +99,21 @@ const benefits: { icon: IconName; text: string }[] = [
     { icon: "scales", text: "Reduced technical debt" },
     { icon: "wrench", text: "Improved maintainability" },
     { icon: "sliders", text: "Greater technology flexibility" },
-    { icon: "cloudSync", text: "Better readiness for cloud and emerging technologies" },
+    { icon: "cloudSync", text: "Better readiness for cloud, AI and emerging technologies" },
 ];
 
 const faqs: ModernFaqItem[] = [
     {
-        q: "What are Application Modernization Services?",
-        a: "They help organizations transform legacy applications using modern architectures, technologies, platforms and development practices.",
+        q: "What are application modernization services?",
+        a: "Application modernization services update legacy software so it runs on modern platforms, architectures and delivery practices. Depending on the system, that can mean moving it to the cloud, restructuring its code, breaking it into microservices or rebuilding it entirely. In the UK the term is often spelled application modernisation; the goal is the same.",
     },
     {
         q: "Does application modernization mean replacing legacy applications?",
-        a: "No. Organizations can choose approaches such as rehosting, replatforming, refactoring, rearchitecting or rebuilding based on their requirements.",
+        a: "No. Replacing an application is only one of five options. Many systems can be rehosted, replatformed or refactored, keeping the business logic your teams rely on while cutting cost and risk. A full rebuild through enterprise application development makes sense only when the existing application can no longer meet business needs.",
     },
     {
         q: "Why should enterprises modernize applications?",
-        a: "Modernization can address limitations around scalability, performance, integration, maintenance and technology flexibility.",
+        a: "Enterprises modernize applications to cut maintenance costs, reduce technical debt and remove the limits legacy systems put on growth. Modern applications scale more easily, integrate through APIs, are simpler to secure and support, and give US and UK businesses a ready foundation for cloud, data and AI initiatives.",
     },
 ];
 
@@ -158,12 +169,13 @@ export default function ApplicationModernizationPage() {
                                 APPLICATION MODERNIZATION
                             </span>
                             <h1 className={styles.heroTitle}>
-                                Application Modernization Services for <span className={styles.gradText}>Scalable Enterprise Systems</span>
+                                Application Modernization Services for <span className={styles.gradText}>Scalable Enterprise Systems in the US &amp; UK</span>
                             </h1>
                             <p className={styles.heroCopy}>
-                                Legacy applications can slow innovation, increase maintenance requirements and make integration
-                                difficult. Our Application Modernization Services help enterprises transform existing applications into
-                                more scalable, flexible and maintainable systems.
+                                Legacy applications drain budgets and slow every new initiative. Atlantech Global's application
+                                modernization services help US and UK enterprises update, migrate or rebuild core systems so they scale,
+                                integrate and perform the way the business needs, without disrupting the operations that depend on them
+                                today.
                             </p>
                             <Link href="/contact" className={styles.solidBtn}>
                                 Modernize Your Applications
@@ -175,7 +187,7 @@ export default function ApplicationModernizationPage() {
                                 <img
                                     className={styles.heroImg}
                                     src={asset(HERO_IMAGE)}
-                                    alt="Glass cube transforming into a connected cloud-native architecture"
+                                    alt="Cloud-native application modernization architecture for US and UK enterprises"
                                     width={892}
                                     height={558}
                                     fetchPriority="high"
@@ -193,9 +205,13 @@ export default function ApplicationModernizationPage() {
                 <section className={`${styles.section} ${styles.white}`}>
                     <div className={styles.head}>
                         <p className={styles.eyebrow}>STRATEGIC PATHWAYS</p>
-                        <h2 className={styles.title}>Choose the Right Modernization Approach</h2>
-                        <p className={styles.leadInk}>Not every application needs to be rebuilt from scratch.</p>
-                        <p className={styles.leadSm}>Depending on your business needs, we help with:</p>
+                        <h2 className={styles.title}>Choose the Right Application Modernization Approach</h2>
+                        <p className={styles.leadInk}>
+                            The right application modernization approach depends on each application's business value, technical
+                            health and risk. Not every system needs a full rebuild; some simply need a new home, while others need
+                            deeper change to their code or architecture.
+                        </p>
+                        <p className={styles.leadSm}>We match each application to one of five proven paths:</p>
                     </div>
                     <ol className={styles.approachGrid}>
                         {approaches.map((a, i) => (
@@ -222,8 +238,8 @@ export default function ApplicationModernizationPage() {
                 <section className={`${styles.section} ${styles.pale}`}>
                     <div className={`${styles.head} ${styles.headCenter}`}>
                         <p className={styles.eyebrow}>TRANSFORMATION BLUEPRINT</p>
-                        <h2 className={styles.title}>Enterprise Modernization Services for Legacy Environments</h2>
-                        <p className={styles.lead}>We address common legacy challenges:</p>
+                        <h2 className={styles.title}>Enterprise Application Modernization for Legacy Environments in the US &amp; UK</h2>
+                        <p className={styles.lead}>{LEGACY_INTRO}</p>
                     </div>
                     <ul className={styles.blueprint}>
                         {challenges.map((ch, i) => (
@@ -237,7 +253,7 @@ export default function ApplicationModernizationPage() {
                                 </span>
                                 <span className={styles.bpRight}>
                                     <Ic name="checkCircle" />
-                                    {ch.solution}
+                                    {ch.fix}
                                 </span>
                             </li>
                         ))}
@@ -248,8 +264,8 @@ export default function ApplicationModernizationPage() {
                 <section className={`${styles.section} ${styles.white}`}>
                     <div className={`${styles.head} ${styles.headCenter}`}>
                         <p className={styles.eyebrow}>RADIAL ARCHITECTURE MATRIX</p>
-                        <h2 className={styles.title}>Enterprise Modernization Services for Legacy Environments</h2>
-                        <p className={styles.lead}>We address common legacy challenges:</p>
+                        <h2 className={styles.title}>Enterprise Application Modernization for Legacy Environments in the US &amp; UK</h2>
+                        <p className={styles.lead}>{LEGACY_INTRO}</p>
                     </div>
                     <div className={styles.radial}>
                         <div className={styles.radialLeft}>
@@ -299,7 +315,7 @@ export default function ApplicationModernizationPage() {
                 <section className={`${styles.section} ${styles.pale}`}>
                     <div className={`${styles.head} ${styles.headWide}`}>
                         <p className={styles.eyebrow}>EXECUTION METHODOLOGY</p>
-                        <h2 className={styles.title}>Our Application Modernization Process</h2>
+                        <h2 className={styles.title}>Our Application Modernization Process for US &amp; UK Enterprises</h2>
                     </div>
                     <ol className={styles.stepGrid}>
                         {steps.map((s, i) => (
@@ -319,7 +335,7 @@ export default function ApplicationModernizationPage() {
                     <div className={`${styles.head} ${styles.headSplit}`}>
                         <div>
                             <p className={styles.eyebrow}>STRATEGIC OUTCOMES</p>
-                            <h2 className={styles.title}>Business Benefits</h2>
+                            <h2 className={styles.title}>Business Benefits of Application Modernization Services</h2>
                         </div>
                         <p className={styles.tagline}>Modernize today. Prepare for tomorrow.</p>
                     </div>
@@ -343,9 +359,9 @@ export default function ApplicationModernizationPage() {
                                 <Ic name="help" />
                                 ARCHITECTURE ADVISORY
                             </span>
-                            <h2 className={`${styles.title} ${styles.faqTitle}`}>Frequently Asked Questions About Application Modernization</h2>
+                            <h2 className={`${styles.title} ${styles.faqTitle}`}>Frequently Asked Questions About Application Modernization Services</h2>
                             <p className={styles.faqLead}>
-                                Key considerations and strategic insights for planning your enterprise systems roadmap.
+                                What US and UK leaders ask before planning a modernization roadmap.
                             </p>
                             <aside className={styles.desk}>
                                 <div className={styles.deskHead}>
@@ -354,7 +370,7 @@ export default function ApplicationModernizationPage() {
                                     </span>
                                     <h3>Modernization Advisory</h3>
                                 </div>
-                                <p>Our solution architects provide structured legacy assessment frameworks tailored to enterprise compliance standards.</p>
+                                <p>Our architects provide assessment frameworks aligned with US and UK compliance requirements.</p>
                             </aside>
                         </div>
                         <ModernFaq items={faqs} />

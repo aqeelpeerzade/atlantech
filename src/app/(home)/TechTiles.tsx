@@ -6,13 +6,14 @@ import { cmsImageUrl } from "@/lib/cms/urls";
 import type content from "@/content/pages/home.json";
 import styles from "./page.module.css";
 
-type Tech = { icon: string; image: string; title: string; desc: string };
+type Tech = { icon: string; image: string; imageAlt: string; title: string; desc: string };
 
 /** The technology tiles of the home page (texts: technologies.items), in two columns: 1st, 3rd, 5th… and 2nd, 4th, 6th…. */
 export default function TechTiles() {
   const items: Tech[] = usePageContent<typeof content>().technologies.items.map((t) => ({
     icon: t.iconImage,
     image: t.image,
+    imageAlt: t.imageAlt || t.title,
     title: t.title,
     desc: t.text,
   }));
@@ -30,7 +31,7 @@ export default function TechTiles() {
           <img
             key={item.title}
             src={cmsImageUrl(item.image)}
-            alt={item.title}
+            alt={item.imageAlt}
             width={600}
             height={800}
             loading={i === 0 ? "eager" : "lazy"}

@@ -9,10 +9,15 @@ import styles from "./page.module.css";
 
 export const generateMetadata = () =>
   pageMetadata("managed-services", {
-    title: "Managed IT Services",
+    title: { absolute: "Managed IT Services US & UK | Atlantech Global" },
     description:
-      "Simplify IT operations with intelligent managed services: 24/7 proactive monitoring, cloud management, cybersecurity, end-user support and maintenance from Atlantech Global.",
+      "Managed IT services for US & UK businesses: 24/7 monitoring, managed IT support, AWS managed services and database management. Get a free IT audit.",
     alternates: { canonical: "/managed-services/" },
+    openGraph: {
+      title: "Managed IT Services for US & UK Businesses",
+      description:
+        "24/7 managed IT services in the US & UK: cloud, security, database management and IT support from one managed services provider.",
+    },
   });
 
 /** Icons of the expertise cards, in order (texts: expertise.items). */

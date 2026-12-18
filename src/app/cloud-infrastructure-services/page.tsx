@@ -9,10 +9,15 @@ import styles from "./page.module.css";
 
 export const generateMetadata = () =>
   pageMetadata("cloud-infrastructure-services", {
-    title: "Cloud Infrastructure Services",
+    title: { absolute: "Cloud Infrastructure Services US & UK | Atlantech Global" },
     description:
-      "Secure, scalable cloud infrastructure services: cloud strategy and migration, multi-cloud and hybrid solutions, cloud security and compliance, and DevOps consulting from Atlantech Global.",
-    alternates: { canonical: "/cloud-infrastructure/" },
+      "Cloud infrastructure services for US & UK businesses: AWS cloud services, migration, managed cloud, security and DevOps. Book a free cloud readiness audit.",
+    alternates: { canonical: "/cloud-infrastructure-services/" },
+    openGraph: {
+      title: "Cloud Infrastructure Services for US & UK Businesses",
+      description:
+        "Secure, scalable cloud infrastructure services in the US & UK: strategy, migration, cloud managed services, security and DevOps from one partner.",
+    },
   });
 
 /** Badges on the hero image, in order (texts: hero.badges). */

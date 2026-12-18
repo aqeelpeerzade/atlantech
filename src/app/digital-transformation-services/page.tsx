@@ -10,10 +10,15 @@ import styles from "./page.module.css";
 
 export const generateMetadata = () =>
   pageMetadata("digital-transformation-services", {
-    title: "Digital Transformation Services",
+    title: { absolute: "Digital Transformation Services USA & UK | Atlantech Global" },
     description:
-      "Accelerating enterprise success through digital transformation: consulting, business process transformation, application modernization, enterprise applications and ERP, and digital experience from Atlantech Global.",
-    alternates: { canonical: "/digital-transformation/" },
+      "Digital transformation services for US and UK enterprises: consulting, strategy, application modernisation, ERP and AI solutions. Get a free assessment.",
+    alternates: { canonical: "/digital-transformation-services/" },
+    openGraph: {
+      title: "Digital Transformation Company for USA & UK Enterprises",
+      description:
+        "Modernize legacy systems, automate operations and scale with AI and cloud. Digital transformation consulting for US and UK businesses.",
+    },
   });
 
 /** Icons of the technology cards, in order (texts: technologies.items). */

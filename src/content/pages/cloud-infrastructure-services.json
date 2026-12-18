@@ -5,37 +5,37 @@
     "title": "Cloud",
     "titleAccent": "Infrastructure Services",
     "titleAfter": "",
-    "text": "Empower growth with secure, scalable cloud computing services that optimize performance, resilience, and business agility.",
-    "primaryButton": "Optimize Your Infrastructure",
+    "text": "Secure, scalable cloud computing services for US and UK businesses, built for performance, resilience and growth.",
+    "primaryButton": "Book Your Cloud Audit",
     "secondaryButton": "Explore Architecture",
     "image": "/images/ai-automation-card.jpg",
-    "imageAlt": "Enterprise data center aisle lined with illuminated server racks",
+    "imageAlt": "Illuminated server racks powering cloud infrastructure services",
     "badges": [
       {
         "label": "DATA THROUGHPUT",
         "text": "9.8 TB/s Active Stream"
       },
       {
-        "label": "QUANTUM STATES",
-        "text": "4096 Qubits Synthesized"
+        "label": "SUPPORT HOURS",
+        "text": "9 am–6 pm"
       }
     ]
   },
   "intro": {
-    "title": "Powering Business Growth with Future-Ready Cloud Infrastructure",
-    "text": "Cloud Computing Services modernize infrastructure with secure, scalable, and high-performing cloud ecosystems. We enable seamless migration, automation, security, and optimization across hybrid and multi-cloud environments. Our solutions improve performance, control costs, strengthen resilience, and accelerate digital transformation.",
+    "title": "Future-Ready Cloud Infrastructure Solutions for US & UK Businesses",
+    "text": "Cloud infrastructure services give US and UK businesses the compute, storage, networking and security they need to run applications in the cloud instead of their own server rooms. Atlantech Global designs, migrates and runs these environments across AWS, Microsoft Azure and Google Cloud, so you get better performance, predictable costs, stronger resilience and faster digital transformation.",
     "diagramTitle": "UNIFIED CLOUD ARCHITECTURE FLOW",
-    "diagramText": "Autonomous telemetry & dynamic tier routing",
+    "diagramText": "Real-time telemetry & smart workload routing",
     "diagramBadge": "Active Real-time",
     "layers": [
       {
         "title": "[Applications]",
-        "text": "Modernized Microservices, Legacy Workloads & APIs",
+        "text": "Microservices, Legacy Workloads & APIs",
         "tag": "Layer 01"
       },
       {
         "title": "[Cloud Platform]",
-        "text": "Kubernetes Clusters, Hyperscaler Fabric (AWS / Azure / GCP)",
+        "text": "Kubernetes Clusters on AWS, Azure & Google Cloud",
         "tag": "Layer 02"
       },
       {
@@ -51,51 +51,51 @@
     ]
   },
   "services": {
-    "title": "Cloud Consulting Services for",
-    "titleAccent": "Modern, Secure & Scalable Infrastructure",
+    "title": "Cloud Consulting & Cloud Managed Services",
+    "titleAccent": "for US and UK Enterprises",
     "titleAfter": "",
-    "text": "Modernize infrastructure with expert Cloud Consulting Services for secure migration, optimized workloads, enhanced performance, and scalable digital transformation success.",
+    "text": "Our cloud consulting services help US and UK teams plan, move and run workloads with less risk. From AWS cloud services to Azure and Google Cloud, we handle strategy, migration, security, DevOps and day-to-day cloud managed services under one accountable team.",
     "button": "Explore Our Services",
     "items": [
       {
         "title": "Cloud Strategy & Migration",
-        "text": "Expert Cloud Migration Services and Data Migration Services seamlessly migrate applications, workloads, infrastructure, minimizing downtime, reducing risk, maximizing business agility efficiently.",
+        "text": "Our cloud migration and data migration services move applications and workloads to AWS, Azure or Google Cloud with a clear roadmap, near-zero downtime and lower risk.",
         "point1": "Lift-and-shift & automated replatforming",
         "point2": "Kubernetes container orchestration",
         "point3": "Zero-downtime database migration",
-        "point4": "Automated CI/CD pipeline implementation",
-        "point5": "Zero-trust network security model",
+        "point4": "Cloud readiness assessment & cost forecast",
+        "point5": "Secure landing zone & account setup",
         "point6": "Continuous FinOps cost governance",
         "link": "cloud-migration"
       },
       {
         "title": "Multi-Cloud & Hybrid Cloud Solutions",
-        "text": "Design, deploy, and manage hybrid and multi-cloud environments that improve flexibility, optimize costs, ensure high availability, and simplify operations across cloud platforms.",
+        "text": "Design, deploy and manage hybrid and multi-cloud environments that improve flexibility, cut costs, keep services available and simplify operations across every cloud platform.",
         "point1": "Hybrid connectivity & workload placement",
         "point2": "Cross-cloud Kubernetes orchestration",
-        "point3": "Centralized identity & policy governance",
+        "point3": "Unified identity & policy governance",
         "point4": "High-availability & failover design",
-        "point5": "Unified monitoring & observability",
+        "point5": "Single-pane monitoring & observability",
         "point6": "Cross-cloud cost visibility & FinOps",
         "link": "multi-cloud-environments"
       },
       {
         "title": "Cloud Security & Compliance",
-        "text": "Protect environments with comprehensive Cloud Security Services, ensuring encryption, compliance, continuous monitoring, threat detection, identity management, and secure operations.",
+        "text": "Protect data and workloads with encryption, identity controls, continuous threat detection and compliance support for SOC 2, HIPAA, PCI DSS, UK GDPR and ISO 27001.",
         "point1": "Zero-trust network & identity architecture",
         "point2": "Encryption for data at rest and in transit",
         "point3": "SIEM threat detection & response",
-        "point4": "Automated compliance & audit evidence",
+        "point4": "Audit evidence for SOC 2, HIPAA & UK GDPR",
         "point5": "Secrets, keys & privileged access management",
         "point6": "Continuous vulnerability scanning",
         "link": "secure-cloud-architecture"
       },
       {
         "title": "DevOps Consulting Services",
-        "text": "Modernize legacy infrastructure using cloud-native technologies, automation, containerization, and DevOps practices to improve performance, scalability, and operational efficiency.",
+        "text": "Speed up releases with cloud-native tooling, automation, containers and proven DevOps practices that improve performance, scalability and day-to-day operational efficiency.",
         "point1": "Automated CI/CD pipeline implementation",
         "point2": "Infrastructure as Code with Terraform",
-        "point3": "Containerization & Kubernetes adoption",
+        "point3": "Container & Kubernetes adoption",
         "point4": "GitOps release workflows",
         "point5": "Observability & automated self-healing",
         "point6": "Developer platform & runbook automation",
@@ -104,16 +104,16 @@
     ]
   },
   "journey": {
-    "title": "How Atlantech Global Accelerates Your Cloud Transformation?",
-    "text": "As a trusted Cloud Consulting Company, Atlantech Global delivers secure, scalable, and future-ready cloud solutions. We specialize in cloud strategy, migration, architecture, security, automation, and hybrid or multi-cloud management. Our solutions optimize performance, reduce costs, strengthen resilience, and accelerate digital transformation.",
+    "title": "How Does Atlantech Global Deliver Cloud Transformation Services in the US & UK?",
+    "text": "As a cloud consulting company working with US and UK businesses, Atlantech Global runs every cloud transformation through six stages: strategy, migration, architecture, security, automation and FinOps. Each stage has clear owners, timelines and success measures, so you see progress early, keep risk low and only pay for the cloud you actually use.",
     "steps": [
       {
         "title": "Strategy",
-        "text": "Readiness audit, cloud TCO modeling, and migration roadmap."
+        "text": "Readiness audit, total cost of ownership forecast and migration roadmap."
       },
       {
         "title": "Migration",
-        "text": "Zero-downtime workload transition and data synchronizations."
+        "text": "Zero-downtime workload moves with continuous data sync."
       },
       {
         "title": "Architecture",
@@ -125,115 +125,115 @@
       },
       {
         "title": "Automation",
-        "text": "Terraform IaC, GitOps workflows, and automated self-healing."
+        "text": "Terraform IaC, GitOps workflows and automated self-healing."
       },
       {
-        "title": "Optimization",
-        "text": "Continuous FinOps telemetry, cost shaving, and scale-tuning."
+        "title": "FinOps",
+        "text": "Ongoing cost tracking, rightsizing and autoscaling tuned to demand."
       }
     ]
   },
   "outcomes": {
-    "title": "Cloud Infrastructure That Powers Business Transformation",
-    "text": "Build secure, scalable cloud infrastructure that accelerates innovation, resilience, operational efficiency, and sustainable business growth.",
+    "title": "What Results Can Cloud Infrastructure Management Deliver?",
+    "text": "Well-run cloud infrastructure management lowers spend, speeds up releases and keeps services online. For US and UK clients, we combine automated rightsizing, FinOps reporting and CI/CD pipelines so teams ship code more often, waste less on idle resources and recover quickly when something fails.",
     "metric1Value": "45%",
     "metric1Label": "CLOUD SPEND SAVED",
-    "metric1Text": "Achieved through automated workload right-sizing and FinOps.",
+    "metric1Text": "From automated workload rightsizing and FinOps reviews.",
     "metric2Value": "12×",
     "metric2Label": "DEPLOY VELOCITY",
-    "metric2Text": "Automated CI/CD pipelines shipping high-frequency code safely.",
+    "metric2Text": "Faster, safer releases through automated CI/CD pipelines.",
     "items": [
       {
-        "text": "Accelerate modernization with cloud transformation services tailored to your business goals and evolving infrastructure needs."
+        "text": "Accelerate change with cloud transformation services shaped around your business goals and changing infrastructure needs."
       },
       {
-        "text": "Build secure, scalable cloud environments that improve performance, availability, and operational resilience."
+        "text": "Build secure, scalable cloud environments that improve performance, availability and operational resilience."
       },
       {
-        "text": "Modernize legacy applications and workloads with minimal disruption and faster deployment cycles."
+        "text": "Move legacy applications and workloads to the cloud with minimal disruption and faster release cycles."
       },
       {
-        "text": "Optimize cloud resources to reduce infrastructure costs while maximizing performance and efficiency."
+        "text": "Cut infrastructure costs by rightsizing cloud resources while keeping performance and efficiency high."
       },
       {
-        "text": "Strengthen business continuity through disaster recovery, backup strategies, and high-availability architecture."
+        "text": "Protect business continuity with disaster recovery, tested backups and high-availability architecture."
       },
       {
-        "text": "Enable faster innovation with cloud-native technologies, automation, and scalable infrastructure management."
+        "text": "Innovate faster with cloud-native technology, automation and scalable cloud infrastructure management."
       }
     ]
   },
   "foundation": {
-    "title": "The Foundation for Future-Ready Enterprises",
-    "text": "Our enterprise cloud solutions modernize IT environments, unify applications, and deliver secure, scalable, resilient cloud ecosystems. We optimize infrastructure, strengthen security, improve performance, and enable agility for sustainable business growth.",
+    "title": "Enterprise Cloud Solutions: The Foundation for Future-Ready Businesses",
+    "text": "Our enterprise cloud solutions bring applications, data and security onto one resilient, well-governed platform. For enterprises across the US and UK, that means simpler IT, stronger protection, fewer outages, quicker scaling and a cloud foundation that keeps pace as your business grows.",
     "items": [
       {
         "title": "Cloud Architecture",
-        "text": "Design secure, scalable cloud environments aligned with evolving business objectives."
+        "text": "Secure, scalable cloud environments designed around your business goals and growth plans."
       },
       {
         "title": "Security & Zero-Trust",
-        "text": "Modernize legacy infrastructure to improve agility, performance, and operational efficiency."
+        "text": "Verify every user, device and request with zero-trust access and continuous monitoring."
       },
       {
         "title": "Applications & Microservices",
-        "text": "Optimize workloads for higher availability, reliability, and cost-effective resource utilization."
+        "text": "Break monoliths into microservices that deploy independently and scale on demand."
       },
       {
         "title": "Data & Telemetry",
-        "text": "Strengthen business continuity with resilient architectures and disaster recovery capabilities."
+        "text": "Real-time logs, metrics and traces that show how every workload performs."
       },
       {
         "title": "Infrastructure as Code",
-        "text": "Enhance security, governance, and compliance across cloud environments."
+        "text": "Repeatable, version-controlled environments built with Terraform for consistent, audit-ready deployments."
       },
       {
         "title": "Disaster Recovery & Integration",
-        "text": "Enable seamless integration between applications, data, and enterprise systems."
+        "text": "Tested failover, backups and seamless connections between applications, data and enterprise systems."
       }
     ]
   },
   "faq": {
-    "title": "Frequently Asked Questions About Cloud Infrastructure Services",
+    "title": "Cloud Infrastructure Services FAQs for US & UK Businesses",
     "items": [
       {
         "question": "What are cloud infrastructure services?",
-        "answer": "Cloud infrastructure services provide the computing resources required to run business applications, including servers, storage, networking, virtualization, security, and cloud management. These services help organizations modernize IT infrastructure, improve scalability, reduce operational costs, and support business continuity across public, private, and hybrid cloud environments.",
+        "answer": "Cloud infrastructure services provide the servers, storage, networking, virtual machines and security tools that run your applications over the internet instead of in your own server room. Providers such as AWS, Microsoft Azure and Google Cloud supply the platform, while a partner like Atlantech Global designs, migrates and manages it for your business.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "Why should businesses migrate to cloud infrastructure?",
-        "answer": "Migrating to cloud infrastructure enables businesses to improve agility, reduce hardware costs, enhance security, and scale resources on demand. Cloud adoption also increases application performance, simplifies disaster recovery, supports remote work, and accelerates digital transformation while reducing the complexity of managing on-premises infrastructure.",
+        "question": "Why should US and UK businesses migrate to cloud infrastructure?",
+        "answer": "Businesses move to cloud infrastructure to scale on demand, cut hardware spending and recover faster from outages. Instead of buying servers years in advance, you pay for what you use, add capacity in minutes and give remote teams secure access from anywhere, while your provider handles the physical hardware.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "What is the difference between public, private, and hybrid cloud?",
+        "question": "What is the difference between public, private and hybrid cloud?",
         "answer": "",
-        "listIntro": "The three cloud deployment models serve different business needs:",
-        "listItems": "Public Cloud: Infrastructure hosted by providers like AWS, Microsoft Azure, or Google Cloud with shared resources.\nPrivate Cloud: Dedicated cloud infrastructure designed exclusively for a single organization with greater control and security.\nHybrid Cloud: Combines public and private cloud environments, allowing businesses to balance flexibility, performance, and compliance.",
-        "outro": "The right choice depends on security requirements, workload demands, and business objectives."
+        "listIntro": "The difference is who shares the infrastructure and how much control you keep:",
+        "listItems": "Public cloud: Shared infrastructure from AWS, Microsoft Azure or Google Cloud.\nPrivate cloud: Dedicated infrastructure for one business, with tighter control.\nHybrid cloud: Combines both, balancing flexibility, cost and compliance.",
+        "outro": "The right choice depends on your workloads and on rules such as HIPAA or UK GDPR."
       },
       {
         "question": "How do cloud infrastructure services improve business security?",
-        "answer": "Cloud infrastructure services improve security through encryption, identity and access management (IAM), multi-factor authentication (MFA), continuous monitoring, automated backups, disaster recovery, network protection, and compliance controls. These capabilities help organizations protect critical data, minimize cyber risks, and maintain secure, resilient cloud environments.",
+        "answer": "Cloud infrastructure services improve security by layering encryption, identity and access management (IAM), multi-factor authentication (MFA), continuous monitoring and automated backups across every workload. A good partner also maps these controls to the standards you answer to, such as SOC 2 and HIPAA in the US or UK GDPR and Cyber Essentials in the UK.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
         "question": "How do enterprise cloud solutions support business growth?",
-        "answer": "Enterprise cloud solutions help businesses scale operations by providing flexible infrastructure, centralized management, automated resource provisioning, and seamless application integration. They improve operational efficiency, support business continuity, enable faster innovation, and allow organizations to adapt quickly to changing market demands without significant infrastructure investments.",
+        "answer": "Enterprise cloud solutions support growth by letting you add capacity, launch new services and enter new markets without large upfront hardware costs. Automated provisioning, central management and integrated applications mean teams spend less time maintaining systems and more time building products, which helps US and UK businesses respond quickly when demand changes.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
       },
       {
-        "question": "How do I choose the right cloud infrastructure partner?",
-        "answer": "Choose a cloud infrastructure partner with expertise in cloud strategy, migration, security, architecture, optimization, and ongoing managed services. The right provider should understand your business goals, recommend the most suitable cloud platform, ensure regulatory compliance, optimize costs, and deliver scalable infrastructure that supports long-term business growth.",
+        "question": "How do I choose the right cloud consulting company in the US or UK?",
+        "answer": "Choose a cloud consulting company with proven experience across AWS, Azure and Google Cloud, clear pricing and a track record in your industry. Check that it covers strategy, migration, security and ongoing cloud managed services, understands US and UK compliance rules and can support your teams during your working hours.",
         "listIntro": "",
         "listItems": "",
         "outro": ""
@@ -241,10 +241,10 @@
     ]
   },
   "contact": {
-    "title": "Design your cloud",
-    "titleAccent": "infrastructure",
+    "title": "Design Your Cloud",
+    "titleAccent": "Infrastructure",
     "titleAfter": "",
-    "text": "Let's discuss your migration roadmap and identify the fastest, safest path to a modern cloud platform.",
+    "text": "Talk to our cloud architects about your migration roadmap. Whether your team sits in New York, Austin, London or Manchester, we'll find the fastest, safest route to a modern cloud platform and show you where the savings are before any work begins.",
     "offerTitle": "Complimentary cloud readiness audit",
     "offerText": "We map your topology and cost drivers, then flag the quick wins before any change."
   }

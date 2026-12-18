@@ -211,10 +211,10 @@ export default async function HomePage() {
             <T k="platforms.text" />
           </p>
           <ul className={styles.platformGrid}>
-            {content.platforms.items.map((_, i) => (
+            {content.platforms.items.map((platform, i) => (
               <li className={styles.platform} key={i}>
                 <span className={styles.platformIcon}>
-                  <CmsImg k={`platforms.items.${i}.iconImage`} alt="" width={18} height={18} loading="lazy" decoding="async" />
+                  <CmsImg k={`platforms.items.${i}.iconImage`} alt={`${platform.text} platform`} width={18} height={18} loading="lazy" decoding="async" />
                 </span>
                 <T k={`platforms.items.${i}.text`} />
               </li>

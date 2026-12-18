@@ -9,10 +9,15 @@ import styles from "./page.module.css";
 
 export const generateMetadata = () =>
   pageMetadata("ai-automation-services", {
-    title: "AI & Automation Services",
+    title: { absolute: "AI Automation Services in the US & UK | Atlantech Global" },
     description:
-      "AI-powered automation for smarter growth: AI strategy and engineering, LLM-based solutions, process automation and ML-driven insights from Atlantech Global.",
-    alternates: { canonical: "/ai-automation/" },
+      "AI automation services for US and UK businesses: generative AI, machine learning and intelligent process automation that cut manual work and costs.",
+    alternates: { canonical: "/ai-automation-services/" },
+    openGraph: {
+      title: "AI Automation Services for US & UK Businesses | Atlantech Global",
+      description:
+        "Generative AI, machine learning and intelligent automation from an AI automation company that delivers pilot to production in 12 weeks.",
+    },
   });
 
 /** Dot colour of the two badges on the hero image, in order (texts: hero.badges). */

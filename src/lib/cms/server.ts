@@ -55,23 +55,31 @@ export async function getSiteSettings(): Promise<SiteSettings> {
 /**
  * Metadata of a page: the SEO saved in the admin (SEO menu) wins, otherwise the page's own values.
  *   export const generateMetadata = () => pageMetadata("contact", { title: "Contact Us", description: "…" });
+ * A page can give its share card its own text: openGraph: { title, description }. The admin has no field
+ * for these, so they stay as the page gives them, and the share image stays the site's (or the SEO menu's).
  */
 export async function pageMetadata(slug: string, fallback: Metadata): Promise<Metadata> {
   const seo = (await getCmsSite())?.seo?.[slug];
-  if (!seo?.title && !seo?.description && !seo?.ogImage) return fallback;
-  const description = seo.description || fallback.description;
-  const image = seo.ogImage ? cmsImageUrl(seo.ogImage) : "";
+  const own = fallback.openGraph as { title?: string; description?: string } | undefined;
+  if (!seo?.title && !seo?.description && !seo?.ogImage && !own) return fallback;
+  const description = seo?.description || fallback.description;
+  const ogDescription = own?.description || description;
+  const image = seo?.ogImage ? cmsImageUrl(seo.ogImage) : "";
   // A page's openGraph replaces the site's (layout.tsx) as a whole, so start from the site's.
   const site = await siteOpenGraph();
   return {
     ...fallback,
-    title: seo.title ? { absolute: seo.title } : fallback.title,
+    title: seo?.title ? { absolute: seo.title } : fallback.title,
     description,
     openGraph: {
       ...site,
-      ...(description ? { description } : {}),
+      ...(own?.title ? { title: own.title } : {}),
+      ...(ogDescription ? { description: ogDescription } : {}),
       ...(image ? { images: [{ url: image, alt: (await getSiteSettings()).siteName }] } : {}),
     },
+    ...(own?.title
+      ? { twitter: { card: "summary_large_image", title: own.title, ...(ogDescription ? { description: ogDescription } : {}) } }
+      : {}),
   };
 }
 

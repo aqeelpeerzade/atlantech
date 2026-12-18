@@ -2,16 +2,23 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { asset } from "@/lib/asset";
+import { siteOpenGraph } from "@/lib/cms/server";
 import ErpFaq, { type ErpFaqItem } from "./erpfaq";
 import styles from "./page.module.css";
 
-/* The content document has no meta title or description for this page, so these are drafted from its copy. */
-export const metadata: Metadata = {
-    title: "Enterprise Applications & ERP Solutions",
+const OG_TITLE = "Enterprise Application Services & ERP for US & UK Businesses";
+const OG_DESCRIPTION = "Connect ERP, CRM and custom applications into one ecosystem with Atlantech Global.";
+
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    title: { absolute: "Enterprise Application Services & ERP | US & UK | Atlantech" },
     description:
-        "Enterprise application development and ERP integration, modernization and customization from Atlantech Global. Connect people, processes, systems and data.",
-    alternates: { canonical: "/digital-transformation/enterprise-applications-erp/" },
-};
+        "Enterprise application services for US & UK businesses: custom application development, ERP integration and modernization that connect your systems and data.",
+    alternates: { canonical: "/digital-transformation-services/enterprise-applications-erp/" },
+    openGraph: { ...(await siteOpenGraph()), title: OG_TITLE, description: OG_DESCRIPTION },
+    twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION },
+  };
+}
 
 /** Hero image: public/images/google-cloud.jpg (as you named it). Change the file name here if you swap it. */
 const HERO_IMAGE = "/images/enterprise-erp.jpg";
@@ -169,11 +176,11 @@ const results = ["Connected data", "Smoother workflows", "Better visibility", "R
 
 /* ---- Section 3 ---- */
 const areas = [
-    { icon: icons.wallet, title: "Finance & Accounting", desc: "Improve financial workflows and system connectivity." },
-    { icon: icons.truck, title: "Supply Chain", desc: "Connect inventory, procurement and operational processes." },
-    { icon: icons.cog, title: "Operations", desc: "Digitize workflows and improve process visibility." },
-    { icon: icons.idCard, title: "Human Resources", desc: "Support employee-focused processes and enterprise workflows." },
-    { icon: icons.headset, title: "Customer Operations", desc: "Connect customer-facing applications with enterprise systems." },
+    { icon: icons.wallet, title: "Finance & Accounting", desc: "Automate financial workflows and connect reporting." },
+    { icon: icons.truck, title: "Supply Chain", desc: "Link inventory, procurement and logistics data." },
+    { icon: icons.cog, title: "Operations", desc: "Digitize workflows and improve operational visibility." },
+    { icon: icons.idCard, title: "Human Resources", desc: "Simplify hiring, payroll and employee processes." },
+    { icon: icons.headset, title: "Customer Operations", desc: "Connect customer-facing apps to core systems." },
 ];
 
 /* ---- Section 4 ---- */
@@ -192,12 +199,12 @@ const supportRight = [
 
 /* ---- Section 5 ---- */
 const steps = [
-    { title: "Understand", sub: "Business requirements" },
-    { title: "Design", sub: "Application architecture & user experience" },
-    { title: "Develop", sub: "Application & integrations" },
-    { title: "Test", sub: "Quality, security & performance" },
-    { title: "Deploy", sub: "Production implementation" },
-    { title: "Optimize", sub: "Continuous improvement" },
+    { title: "Understand", sub: "Map business requirements." },
+    { title: "Design", sub: "Plan architecture and user experience." },
+    { title: "Develop", sub: "Build applications and integrations." },
+    { title: "Test", sub: "Check quality, security and performance." },
+    { title: "Deploy", sub: "Release to production." },
+    { title: "Optimize", sub: "Improve continuously." },
 ];
 
 /* ---- Section 6 ---- */
@@ -214,16 +221,16 @@ const matters = [
 /* ---- Section 7 ---- */
 const faqs: ErpFaqItem[] = [
     {
-        q: "What is Enterprise Application Development?",
-        a: "It involves developing business applications designed to support enterprise processes, users, data and integrations at scale.",
+        q: "What is enterprise application development?",
+        a: "Enterprise application development is the design and building of software that supports business processes across a whole organization, such as finance, supply chain, HR and customer operations. Unlike everyday apps, enterprise applications handle large volumes of users and data, connect to systems like ERP and CRM, and meet strict security and compliance requirements.",
     },
     {
         q: "What is the role of ERP in digital transformation?",
-        a: "ERP connects core business functions and provides a common platform for managing important organizational processes and data.",
+        a: "An ERP application acts as the central system of record for finance, procurement, inventory, HR and operations. In digital transformation, it gives every team the same trusted data and standard processes. Once ERP is connected to CRM, analytics and digital platforms, it becomes the foundation for automation, reporting and growth.",
     },
     {
         q: "Can legacy ERP systems integrate with modern applications?",
-        a: "Yes. APIs, integration platforms and middleware can connect legacy ERP environments with modern applications and digital platforms.",
+        a: "Yes. Most legacy ERP systems can connect to modern cloud applications through APIs, middleware or integration platforms, without a full replacement. This lets US and UK businesses protect existing ERP investments while adding new capabilities. Where an older system has no usable interfaces, we assess whether integration or modernization offers better long-term value.",
     },
 ];
 
@@ -252,14 +259,15 @@ export default function EnterpriseApplicationsErpPage() {
                                 ENTERPRISE APPLICATIONS &amp; ERP
                             </span>
                             <h1 className={styles.heroTitle}>
-                                Enterprise Application Development for <span className={styles.accent}>Connected Business Operations</span>
+                                Enterprise Application Services for <span className={styles.accent}>Connected Business Operations in the US &amp; UK</span>
                             </h1>
                             <p className={styles.heroCopy}>
-                                Build enterprise applications that connect people, processes, systems and data. Our Enterprise
-                                Application Development capabilities help organizations create, integrate and modernize applications
-                                around their business requirements.
+                                Atlantech Global's enterprise application services help US and UK businesses connect people,
+                                processes, systems and data. As an end-to-end enterprise application company, we handle everything from
+                                custom development to ERP integration and modernization, building applications that cut manual work and
+                                scale with your operations.
                             </p>
-                            <h2 className={styles.deliverHead}>What we deliver</h2>
+                            <h2 className={styles.deliverHead}>What Our Enterprise Application Services Deliver</h2>
                             <ul className={styles.deliverGrid}>
                                 {deliver.map((d) => (
                                     <li key={d}>
@@ -273,7 +281,7 @@ export default function EnterpriseApplicationsErpPage() {
                         <div className={styles.heroArt}>
                             <img
                                 src={asset(HERO_IMAGE)}
-                                alt="Connected enterprise applications and ERP systems"
+                                alt="Connected enterprise applications and ERP systems for US and UK businesses"
                                 width={1200}
                                 height={680}
                                 fetchPriority="high"
@@ -287,8 +295,12 @@ export default function EnterpriseApplicationsErpPage() {
             <section className={`${styles.section} ${styles.paleSection}`}>
                 <div className="container">
                     <div className={styles.centerHead}>
-                        <h2 className={styles.title}>Connect Your Enterprise Systems</h2>
-                        <p className={styles.lead}>Instead of applications operating in silos, create a connected technology ecosystem.</p>
+                        <h2 className={styles.title}>Connect Your Enterprise Systems and ERP Applications</h2>
+                        <p className={styles.lead}>
+                            Most enterprises run ERP, CRM and specialist applications that were never designed to work together, which
+                            leaves data trapped in silos. We connect them into one ecosystem through APIs and integration layers, so
+                            information flows automatically between systems and teams across your US and UK operations.
+                        </p>
                     </div>
 
                     <ol className={styles.stack}>
@@ -326,8 +338,12 @@ export default function EnterpriseApplicationsErpPage() {
             <section className={styles.section}>
                 <div className="container">
                     <h2 className={styles.title}>Enterprise Applications Built Around Your Business</h2>
-                    <p className={styles.lead}>Different businesses need different applications.</p>
-                    <p className={styles.purpleLead}>We help address requirements across:</p>
+                    <p className={styles.lead}>
+                        Every business runs differently, so off-the-shelf software rarely fits perfectly. Our enterprise application
+                        development team designs and connects applications around the way your departments actually work, whether
+                        that means extending an existing ERP application or building something entirely new.
+                    </p>
+                    <p className={styles.purpleLead}>We support core business functions, including:</p>
 
                     <ul className={styles.areaGrid}>
                         {areas.map((a, i) => (
@@ -348,9 +364,13 @@ export default function EnterpriseApplicationsErpPage() {
             <section className={`${styles.section} ${styles.paleSection}`}>
                 <div className="container">
                     <div className={styles.centerHead}>
-                        <h2 className={styles.title}>ERP Modernization &amp; Integration</h2>
-                        <p className={styles.lead}>Your ERP should work as part of your wider digital ecosystem.</p>
-                        <p className={styles.purpleLead}>We can support:</p>
+                        <h2 className={styles.title}>ERP Modernization &amp; Integration for US &amp; UK Enterprises</h2>
+                        <p className={styles.lead}>
+                            ERP modernization and integration make sure your ERP application works as part of your wider digital
+                            ecosystem, not as an isolated system. That means connecting it to CRM, eCommerce and analytics platforms,
+                            updating outdated modules and tailoring workflows without creating upgrade problems later.
+                        </p>
+                        <p className={styles.purpleLead}>Our ERP services:</p>
                     </div>
 
                     <div className={styles.supportGrid}>
@@ -399,8 +419,12 @@ export default function EnterpriseApplicationsErpPage() {
             {/* ---------- Section 6: Why it matters ---------- */}
             <section className={`${styles.section} ${styles.paleSection}`}>
                 <div className="container">
-                    <h2 className={styles.title}>Why Enterprise Application Development Matters</h2>
-                    <p className={styles.lead}>Modern enterprise applications can help organizations:</p>
+                    <h2 className={styles.title}>Why Enterprise Application Development Matters for US &amp; UK Businesses</h2>
+                    <p className={styles.lead}>
+                        Enterprise application development matters because disconnected systems and manual workarounds quietly add
+                        cost, errors and delay to every process. Well-built enterprise applications give teams one reliable view of the
+                        business and the room to grow. For US and UK businesses, the benefits include the ability to:
+                    </p>
 
                     <ul className={styles.matterGrid}>
                         {matters.map((m, i) => (
@@ -417,12 +441,12 @@ export default function EnterpriseApplicationsErpPage() {
             <section className={styles.section} id="faq">
                 <div className={`container ${styles.faqGrid}`}>
                     <div>
-                        <h2 className={styles.title}>Frequently Asked Questions About Enterprise Application ERP</h2>
+                        <h2 className={styles.title}>Frequently Asked Questions About Enterprise Application Services &amp; ERP</h2>
                         <div className={styles.advisory}>
                             <span className={styles.advisoryIcon}>{icons.advisory}</span>
                             <p>
-                                Architecture &amp; Ecosystem Advisory: Strategic guidance to connect ERP, CRM, and bespoke digital
-                                platforms for enterprise scale.
+                                Architecture &amp; Ecosystem Advisory: As an enterprise application agency for US and UK businesses, we
+                                align ERP, CRM and custom platforms.
                             </p>
                         </div>
                     </div>

@@ -1,15 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { asset } from "@/lib/asset";
+import { siteOpenGraph } from "@/lib/cms/server";
 import CsFaq, { type CsFaqItem } from "./csfaq";
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
-    title: "Digital Transformation Consulting & Strategy | Atlantech Global",
+const OG_TITLE = "Digital Transformation Consulting for US & UK Enterprises";
+const OG_DESCRIPTION = "Turn business goals into a practical digital transformation strategy and roadmap with Atlantech Global.";
+
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    title: { absolute: "Digital Transformation Consulting | US & UK | Atlantech" },
     description:
-        "Digital transformation consulting that helps enterprises assess their technology landscape, prioritize initiatives and build a practical transformation roadmap with Atlantech Global.",
-    alternates: { canonical: "/digital-transformation/consulting-strategy/" },
-};
+        "Digital transformation consulting for US & UK enterprises. Assess your technology, prioritize high-impact initiatives and build a roadmap that delivers results.",
+    alternates: { canonical: "/digital-transformation-services/consulting-strategy/" },
+    openGraph: { ...(await siteOpenGraph()), title: OG_TITLE, description: OG_DESCRIPTION },
+    twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION },
+  };
+}
 
 /** Where the "Digital Transformation Services" breadcrumb links. Change if your parent page lives elsewhere. */
 const PARENT_HREF = "/digital-transformation-services";
@@ -75,9 +83,9 @@ const pad = (n: number) => String(n).padStart(2, "0");
 
 const achieve: string[] = [
     "Align technology with business objectives",
-    "Identify modernization opportunities",
+    "Identify modernization opportunities across legacy systems",
     "Improve operational efficiency",
-    "Build scalable technology foundations",
+    "Build scalable, secure technology foundations",
     "Prioritize high-impact initiatives",
     "Create a practical transformation roadmap",
 ];
@@ -85,29 +93,29 @@ const achieve: string[] = [
 const questions = ["Where are you today?", "Where do you want to go?", "How will you get there?"];
 
 const approach: { icon: IconName; title: string; desc: string }[] = [
-    { icon: "assess", title: "Assess", desc: "Evaluate your applications, infrastructure, processes, data and technology maturity." },
-    { icon: "identify", title: "Identify", desc: "Find technology gaps, inefficiencies and opportunities for improvement." },
-    { icon: "prioritize", title: "Prioritize", desc: "Determine which initiatives can create the greatest business impact." },
-    { icon: "plan", title: "Plan", desc: "Create a phased roadmap with priorities, timelines and measurable outcomes." },
-    { icon: "rocket", title: "Transform", desc: "Support implementation and continuous optimization." },
+    { icon: "assess", title: "Assess", desc: "Review your current systems, processes, data and digital maturity." },
+    { icon: "identify", title: "Identify", desc: "Pinpoint gaps, risks and the biggest opportunities for value." },
+    { icon: "prioritize", title: "Prioritize", desc: "Rank initiatives by business impact, cost, risk and effort." },
+    { icon: "plan", title: "Plan", desc: "Build a phased roadmap with clear owners, milestones and KPIs." },
+    { icon: "rocket", title: "Transform", desc: "Deliver, measure and keep improving." },
 ];
 
 const mapping: { from: string; fromIcon: IconName; to: string; toIcon: IconName }[] = [
     { from: "Legacy technology", fromIcon: "history", to: "Application modernization", toIcon: "apps" },
-    { from: "Manual processes", fromIcon: "hand", to: "Automation", toIcon: "bolt" },
-    { from: "Disconnected systems", fromIcon: "unlink", to: "Application integration", toIcon: "integrate" },
+    { from: "Manual processes", fromIcon: "hand", to: "Intelligent automation", toIcon: "bolt" },
+    { from: "Disconnected systems", fromIcon: "unlink", to: "Application & API integration", toIcon: "integrate" },
     { from: "Poor customer experience", fromIcon: "smile", to: "Digital experience transformation", toIcon: "experience" },
     { from: "Data silos", fromIcon: "archive", to: "Data & analytics modernization", toIcon: "analytics" },
     { from: "Complex IT environments", fromIcon: "device", to: "Cloud transformation", toIcon: "cloudOpt" },
 ];
 
 const focus: { icon: IconName; title: string; desc: string }[] = [
-    { icon: "flow", title: "Business Processes", desc: "Streamline workflows and eliminate unnecessary manual activities." },
-    { icon: "appWin", title: "Applications", desc: "Modernize legacy applications and improve integration." },
-    { icon: "cloud", title: "Cloud & Infrastructure", desc: "Build scalable and flexible technology environments." },
-    { icon: "dataAnalytics", title: "Data & Analytics", desc: "Create better access to business data and insights." },
-    { icon: "digitalExp", title: "Digital Experience", desc: "Improve customer and employee interactions across digital channels." },
-    { icon: "ai", title: "AI & Automation", desc: "Identify opportunities to automate processes and improve decision-making." },
+    { icon: "flow", title: "Business Processes", desc: "Streamline workflows and remove manual, error-prone steps." },
+    { icon: "appWin", title: "Applications", desc: "Modernize, integrate or replace outdated core applications." },
+    { icon: "cloud", title: "Cloud & Infrastructure", desc: "Move to secure, scalable and cost-efficient cloud platforms." },
+    { icon: "dataAnalytics", title: "Data & Analytics", desc: "Turn scattered data into trusted, decision-ready insight." },
+    { icon: "digitalExp", title: "Digital Experience", desc: "Create seamless journeys for customers and employees alike." },
+    { icon: "ai", title: "AI & Automation", desc: "Apply AI and automation where they deliver measurable value." },
 ];
 
 const roadmap = [
@@ -120,24 +128,24 @@ const roadmap = [
 ];
 
 const why: { icon: IconName; title: string; desc: string }[] = [
-    { icon: "building", title: "Business-first approach", desc: "Technology recommendations are connected to business objectives." },
-    { icon: "shieldCard", title: "Enterprise expertise", desc: "Solutions are designed for complex enterprise environments." },
-    { icon: "trend", title: "Scalable transformation", desc: "Roadmaps can evolve as business requirements change." },
-    { icon: "infinity", title: "End-to-end capabilities", desc: "From strategy and modernization to implementation and optimization." },
+    { icon: "building", title: "Business-first approach", desc: "We start with outcomes, not tools or vendors." },
+    { icon: "shieldCard", title: "Enterprise expertise", desc: "Experience across complex, multi-system US and UK environments." },
+    { icon: "trend", title: "Scalable transformation", desc: "Roadmaps that grow with your business and budget." },
+    { icon: "infinity", title: "End-to-end capabilities", desc: "One partner from strategy through delivery and optimization." },
 ];
 
 const faqs: CsFaqItem[] = [
     {
-        q: "What is Digital Transformation Consulting?",
-        a: "It helps organizations assess their current technology and business processes and create a roadmap for improving operations through digital technologies.",
+        q: "What is digital transformation consulting?",
+        a: "Digital transformation consulting is expert advisory that helps businesses use technology to improve how they operate, serve customers and grow. A consultant assesses your current systems and processes, identifies where digital change will create the most value, and builds a prioritized roadmap. For US and UK enterprises, it bridges business strategy and IT delivery.",
     },
     {
-        q: "What does a Digital Transformation Strategy include?",
-        a: "It can include technology assessment, digital maturity analysis, modernization priorities, technology recommendations, implementation planning and measurable business objectives.",
+        q: "What does a digital transformation strategy include?",
+        a: "A digital transformation strategy typically includes a current-state assessment, a digital maturity benchmark, a clear future-state vision, prioritized initiatives, a technology and data architecture plan, a phased roadmap, budget estimates, governance and KPIs. Good strategies also cover people and change management, because new technology only pays off when teams actually adopt it.",
     },
     {
-        q: "How does Business Transformation Consulting help enterprises?",
-        a: "It connects business objectives with technology initiatives to improve processes, efficiency, customer experience and scalability.",
+        q: "How does business transformation consulting help enterprises?",
+        a: "Business transformation consulting helps enterprises redesign processes, operating models and technology together, rather than in isolated projects. The result is lower operating costs, faster decision-making, better customer experience and less risk when modernizing legacy systems. For companies operating across the US and UK, it also brings consistency to processes, data and reporting across regions.",
     },
 ];
 
@@ -171,12 +179,13 @@ export default function ConsultingStrategyPage() {
                             <div>
                                 <span className={styles.eyebrowPill}>DIGITAL TRANSFORMATION SERVICES</span>
                                 <h1 className={styles.heroTitle}>
-                                    Digital Transformation Consulting for <span className={styles.gradText}>Future-Ready Enterprises</span>
+                                    Digital Transformation Consulting for <span className={styles.gradText}>Future-Ready Enterprises in the US &amp; UK</span>
                                 </h1>
                                 <p className={styles.heroCopy}>
-                                    Turn business challenges into a clear transformation roadmap. Our Digital Transformation Consulting
-                                    helps enterprises assess their technology landscape, identify opportunities and prioritize
-                                    initiatives that improve efficiency, agility and long-term growth.
+                                    Atlantech Global's digital transformation consulting helps US and UK enterprises turn complex
+                                    business challenges into a clear, prioritized roadmap. We assess where your technology stands today,
+                                    pinpoint the initiatives that will move the needle, and map a practical path from strategy to
+                                    measurable results.
                                 </p>
                                 <Link href="/contact" className={styles.solidBtn}>
                                     Build Your Transformation Roadmap
@@ -188,7 +197,7 @@ export default function ConsultingStrategyPage() {
                                 <img
                                     className={styles.heroImg}
                                     src={asset(HERO_IMAGE)}
-                                    alt="Isometric purple roadmap connecting business goals, technology and transformation milestones"
+                                    alt="Digital transformation consulting roadmap for US and UK enterprises – isometric illustration"
                                     width={892}
                                     height={496}
                                     fetchPriority="high"
@@ -196,7 +205,7 @@ export default function ConsultingStrategyPage() {
                             </div>
                         </div>
 
-                        <h2 className={styles.achieveHead}>What we help you achieve:</h2>
+                        <h2 className={styles.achieveHead}>What Our Digital Transformation Consulting Helps You Achieve</h2>
                         <ul className={styles.achieveGrid}>
                             {achieve.map((a) => (
                                 <li key={a}>
@@ -214,8 +223,8 @@ export default function ConsultingStrategyPage() {
                 <section className={styles.section}>
                     <Head
                         eyebrow="STRATEGIC ALIGNMENT"
-                        title="Turn Business Goals Into a Digital Transformation Strategy"
-                        lead="A transformation strategy should answer three simple questions:"
+                        title="Turn US & UK Business Goals Into a Digital Transformation Strategy"
+                        lead="A digital transformation strategy is a business-led plan that links your goals to the technology, data and processes needed to reach them. We start with three simple questions, then work with your leadership team to align on priorities, budgets and timelines that fit how your business runs on both sides of the Atlantic."
                     />
                     <ol className={styles.stateStrip}>
                         {questions.map((q, i) => (
@@ -233,7 +242,7 @@ export default function ConsultingStrategyPage() {
                         ))}
                     </ol>
 
-                    <h3 className={styles.subHead}>Our approach</h3>
+                    <h3 className={styles.subHead}>Our Approach</h3>
                     <ol className={styles.approachGrid}>
                         {approach.map((a, i) => (
                             <li key={a.title} className={i === approach.length - 1 ? styles.approachLast : undefined}>
@@ -255,7 +264,7 @@ export default function ConsultingStrategyPage() {
                     <Head
                         eyebrow="STRATEGIC IMPACT"
                         title="Business Transformation Consulting That Connects Technology & Business"
-                        lead="Technology transformation works best when it solves actual business problems."
+                        lead="Business transformation consulting connects technology decisions to commercial outcomes such as lower costs, faster delivery and better customer experience. For US and UK enterprises, that usually means tackling the same handful of blockers. The table below shows the challenges we see most often and the opportunity each one opens up."
                     />
                     <h3 className={styles.subHead}>We help enterprises address:</h3>
                     <div className={styles.mapHeader} aria-hidden="true">
@@ -286,8 +295,8 @@ export default function ConsultingStrategyPage() {
                 <section className={styles.section}>
                     <Head
                         eyebrow="CORE CAPABILITIES"
-                        title="Enterprise Digital Transformation Across the Business"
-                        lead="Transformation can impact multiple areas of an enterprise."
+                        title="Digital Transformation Consulting Services Across Your Enterprise"
+                        lead="Our digital transformation consulting services cover every layer of the enterprise, from day-to-day processes to the cloud platforms underneath them. Rather than treating each area as a separate project, we look at how they depend on one another, so investment in one area strengthens the rest instead of creating new silos."
                     />
                     <h3 className={styles.subHead}>Our focus areas</h3>
                     <ul className={styles.focusGrid}>
@@ -305,7 +314,11 @@ export default function ConsultingStrategyPage() {
 
                 {/* ---------- Roadmap ---------- */}
                 <section className={`${styles.section} ${styles.band}`}>
-                    <Head eyebrow="ROADMAP JOURNEY" title="From Strategy to Action" lead="Your transformation roadmap can include:" />
+                    <Head
+                        eyebrow="ROADMAP JOURNEY"
+                        title="From Digital Transformation Strategy to Action"
+                        lead="A digital transformation roadmap turns strategy into a sequenced plan of work. Ours follows six stages, each building on the last, so US and UK leadership teams can see what happens when, who owns it, what it will cost, and how success will be measured before committing to any major investment."
+                    />
                     <ol className={styles.roadGrid}>
                         {roadmap.map((step, i) => {
                             const last = i === roadmap.length - 1;
@@ -321,13 +334,13 @@ export default function ConsultingStrategyPage() {
                         })}
                     </ol>
                     <p className={styles.noteBar}>
-                        This approach helps organizations move from strategy discussions to measurable transformation initiatives.
+                        The result is a roadmap your board can approve and your teams can deliver.
                     </p>
                 </section>
 
                 {/* ---------- Why partner ---------- */}
                 <section className={styles.section}>
-                    <Head eyebrow="ENTERPRISE VALUE" title="Why Partner With Atlantech Global?" />
+                    <Head eyebrow="ENTERPRISE VALUE" title="Why Partner With Atlantech Global for Digital Transformation Consulting?" />
                     <ul className={styles.whyGrid}>
                         {why.map((w) => (
                             <li key={w.title}>
@@ -346,13 +359,13 @@ export default function ConsultingStrategyPage() {
                     <div className={styles.faqGrid}>
                         <div>
                             <p className={styles.eyebrow}>COMMON INQUIRIES</p>
-                            <h2 className={`${styles.title} ${styles.faqTitle}`}>Frequently Asked Questions About Consulting &amp; Strategy</h2>
+                            <h2 className={`${styles.title} ${styles.faqTitle}`}>Frequently Asked Questions About Digital Transformation Consulting</h2>
                             <aside className={styles.desk}>
                                 <h3>
                                     <Ic name="help" />
                                     Strategic Advisory
                                 </h3>
-                                <p>Create a practical transformation roadmap built around your business objectives.</p>
+                                <p>Straight answers to the questions US and UK leaders ask most.</p>
                             </aside>
                         </div>
                         <CsFaq items={faqs} />

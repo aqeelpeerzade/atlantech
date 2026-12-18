@@ -9,10 +9,15 @@ import styles from "./page.module.css";
 
 export const generateMetadata = () =>
   pageMetadata("product-engineering-services", {
-    title: "Product Engineering Services",
+    title: { absolute: "Product Engineering Services in US & UK | Atlantech Global" },
     description:
-      "Transform ideas into scalable digital products using AI, cloud, automation, and agile engineering. Product strategy, UI/UX, APIs and microservices, QA automation, and mobile, web and SaaS from Atlantech Global.",
-    alternates: { canonical: "/product-engineering/" },
+      "Product engineering services for US and UK businesses. We design, build and scale software products with AI, cloud and agile engineering. Talk to an expert.",
+    alternates: { canonical: "/product-engineering-services/" },
+    openGraph: {
+      title: "Product Engineering Services for US & UK Businesses",
+      description:
+        "From idea to launch and beyond: Atlantech Global builds secure, scalable software products for growing companies in the US and UK.",
+    },
   });
 
 /** Badges on the hero image, in order (texts: hero.badges). */
