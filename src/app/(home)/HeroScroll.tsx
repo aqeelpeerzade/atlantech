@@ -179,6 +179,7 @@ export default function HeroScroll() {
 
     return (
         <section ref={heroRef} className={styles.hero} style={{ height: "calc(100svh + 85px)" }}>
+            <h1 className="sr-only">{texts.h1}</h1>
             <div ref={stageRef} className={styles.heroStage}>
                 <LazyVideo
                     src={asset(texts.video || "/videos/hero.mp4")}

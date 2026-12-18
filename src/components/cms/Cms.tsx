@@ -99,7 +99,32 @@ const PageContext = createContext<CmsObject | null>(null);
 export function CmsPage({ slug, content, children }: { slug: string; content: CmsObject; children: ReactNode }) {
   const site = useContext(SiteContext);
   const fresh = site?.live?.pages?.[slug];
-  return <PageContext.Provider value={fresh ? shape(content, fresh) : content}>{children}</PageContext.Provider>;
+  return (
+    <PageContext.Provider value={fresh ? shape(content, fresh) : content}>
+      <LiveSeo slug={slug} />
+      {children}
+    </PageContext.Provider>
+  );
+}
+
+/**
+ * The page's title and description: the latest from the admin (SEO menu; home: Settings → SEO), so an
+ * SEO change shows in the browser and to Google without a new build. Link previews (WhatsApp, LinkedIn)
+ * read the built HTML and change with the next build.
+ */
+function LiveSeo({ slug }: { slug: string }) {
+  const site = useContext(SiteContext);
+  const seo = site?.live?.seo?.[slug];
+  const settings = site?.live?.settings;
+  const title = seo?.title?.trim() || (slug === "home" ? settings?.seoTitle?.trim() : "") || "";
+  const description = seo?.description?.trim() || (slug === "home" ? settings?.seoDescription?.trim() : "") || "";
+
+  useEffect(() => {
+    if (title) document.title = title;
+    if (description) document.head.querySelector('meta[name="description"]')?.setAttribute("content", description);
+  }, [slug, title, description]);
+
+  return null;
 }
 
 /** The whole content of the current page (for client components that render lists). */

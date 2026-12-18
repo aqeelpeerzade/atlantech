@@ -3,7 +3,8 @@ import ConsultationForm from "@/components/ConsultationForm/ConsultationForm";
 import { Accent, CmsImg, CmsPage, EmailLink, T } from "@/components/cms/Cms";
 import defaults from "@/content/pages/home.json";
 import { asset } from "@/lib/asset";
-import { getPageContent, pageMetadata } from "@/lib/cms/server";
+import type { Metadata } from "next";
+import { getPageContent, pageMetadata, siteOpenGraph } from "@/lib/cms/server";
 import { ArrowIcon, CheckIcon } from "@/lib/icons";
 import { PageFaq } from "./Faq";
 import HeroScroll from "./HeroScroll";
@@ -13,7 +14,19 @@ import TechTiles from "./TechTiles";
 import styles from "./page.module.css";
 
 // The home page keeps the site's title and description (Settings) unless the SEO menu sets its own.
-export const generateMetadata = () => pageMetadata("home", {});
+/** The home page's share card has its own title and text (US & UK content plan). */
+const OG_TITLE = "Atlantech Global – IT Consulting Services in the US & UK";
+const OG_DESCRIPTION =
+  "AI, cloud, data and digital transformation from a technology consulting firm that helps US and UK enterprises grow with confidence.";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const meta = await pageMetadata("home", {});
+  return {
+    ...meta,
+    openGraph: { ...(await siteOpenGraph()), ...meta.openGraph, title: OG_TITLE, description: OG_DESCRIPTION },
+    twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION },
+  };
+}
 
 /** Icons of the three delivery highlights, in order (texts: about.highlights). */
 const highlightIcons = [
