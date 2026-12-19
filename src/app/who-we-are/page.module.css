@@ -578,3 +578,13 @@
   }
 
 }
+
+/* Hover: the card lifts a little and gets the site purple outline. */
+.missionGrid .card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.missionGrid .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 1.5px #9b5cf0, 0 14px 30px -12px rgba(76, 29, 149, 0.28);
+}

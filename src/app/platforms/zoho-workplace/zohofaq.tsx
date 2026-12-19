@@ -33,11 +33,9 @@ export default function ZohoFaq({ items }: { items: ZohoFaqItem[] }) {
                                 onClick={() => setOpen(isOpen ? null : i)}
                             >
                                 <span className={styles.faqText}>{item.q}</span>
-                                {/* the plus loses its vertical stroke when open, leaving a minus */}
                                 <span className={styles.faqIconWrap}>
                                     <svg className={styles.faqIcon} viewBox="0 0 24 24" aria-hidden="true">
-                                        <path d="M6 12h12" />
-                                        <path className={styles.faqPlusV} d="M12 6v12" />
+                                        <path d="M6 9l6 6 6-6" />
                                     </svg>
                                 </span>
                             </button>

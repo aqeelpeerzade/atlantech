@@ -350,7 +350,7 @@ export default function ErpnextPage() {
                                 <p>ENTERPRISE FUNCTIONAL SPECTRUM</p>
                                 <ul>
                                     {modules.map((m) => (
-                                        <li key={m}>[ {m} ]</li>
+                                        <li key={m}>{m}</li>
                                     ))}
                                 </ul>
                             </div>

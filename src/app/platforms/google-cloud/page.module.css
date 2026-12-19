@@ -807,7 +807,7 @@
     justify-content: center;
     width: 28px;
     height: 28px;
-    border-radius: 6px;
+    border-radius: 50%;
     background: #ecebfc;
     color: var(--gc-violet);
 }
@@ -816,14 +816,12 @@
     width: 14px;
     height: 14px;
     stroke-width: 2.2;
+    transform: rotate(-90deg);
+    transition: transform 0.25s ease;
 }
 
-.faqPlusV {
-    transition: opacity 0.2s ease;
-}
-
-.faqOpen .faqPlusV {
-    opacity: 0;
+.faqOpen .faqIcon {
+    transform: rotate(0deg);
 }
 
 .faqItem:not(.faqOpen) .faqQ {
@@ -942,4 +940,28 @@
     .faqA p {
         padding: 0 18px 20px;
     }
+}
+
+/* Hover: the card lifts a little and gets the site purple outline. */
+.nodes li {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nodes li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 1.5px #9b5cf0, 0 14px 30px -12px rgba(76, 29, 149, 0.28);
+}
+
+/* Hover: the chip lifts a little and gets the site purple outline. */
+.chipAccent,
+.chipPlain,
+.chipSolid {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chipAccent:hover,
+.chipPlain:hover,
+.chipSolid:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 1.5px #9b5cf0, 0 8px 18px -8px rgba(76, 29, 149, 0.35);
 }

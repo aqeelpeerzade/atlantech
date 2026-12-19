@@ -976,3 +976,25 @@
         width: 100%;
     }
 }
+
+/* Hover: the chip lifts a little and gets the site purple outline. */
+.heroChips li {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.heroChips li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 1.5px #9b5cf0, 0 8px 18px -8px rgba(76, 29, 149, 0.35);
+}
+
+/* Hover: the card lifts a little and gets the site purple outline. */
+.serviceGrid li,
+.stepGrid li {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.serviceGrid li:hover,
+.stepGrid li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 1.5px #9b5cf0, 0 14px 30px -12px rgba(76, 29, 149, 0.28);
+}

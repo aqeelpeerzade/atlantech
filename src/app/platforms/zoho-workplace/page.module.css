@@ -757,14 +757,12 @@
     width: 14px;
     height: 14px;
     stroke-width: 2.2;
+    transform: rotate(-90deg);
+    transition: transform 0.25s ease;
 }
 
-.faqPlusV {
-    transition: opacity 0.2s ease;
-}
-
-.faqOpen .faqPlusV {
-    opacity: 0;
+.faqOpen .faqIcon {
+    transform: rotate(0deg);
 }
 
 .faqOpen .faqQ {
@@ -872,4 +870,16 @@
     .faqA p {
         padding: 0 18px 20px;
     }
+}
+
+/* Hover: the card lifts a little and gets the site purple outline. */
+.svcCard,
+.processCard {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.svcCard:hover,
+.processCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 1.5px #9b5cf0, 0 14px 30px -12px rgba(76, 29, 149, 0.28);
 }
